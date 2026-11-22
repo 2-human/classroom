@@ -487,6 +487,8 @@ __SHELL_CSS__
  .blank.lock{border-bottom-color:var(--accent);background:#e8f5ec;color:#13602c;cursor:default}
  .blank.bad{border-bottom-color:var(--edge);background:#fdecec;color:#8a2a22}
  .blank.rev{border-bottom-color:var(--warn);background:#fdf3e2;color:#8a5a14}
+ .blank .cue{color:#b9877f;font-weight:500}
+ .stanje{margin:0 0 10px;padding:7px 10px;border-radius:7px;background:#fdecec;color:#7a2a22;font-size:14px}
  .bank{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
  .bank button{padding:5px 12px;border-color:#6b6456;color:#3a3528;border-radius:16px}
  .bank button:hover{background:#f3ecd8;color:#3a3528}
@@ -1095,7 +1097,7 @@ function helpHTML(z, s, fresh) {
     return '<div class="hl"><h3>' + rez + '</h3><p>' + fmt(z.objasnjenje || '') + '</p>' + whyListHTML(z, s) +
       (osaEvents(z).length ? '<p class="placed">⟶ Na vremenskoj osi: ' + osaEvents(z).map(e => esc(e.naziv)).join(', ') + '</p>' : '') + moreHTML(z) + '</div>';
   }
-  const why = s.ui.why ? '<div class="why-box"><b>Zašto to nije tačno:</b> ' + fmt(s.ui.why) + '</div>' : '';
+  const why = (s.ui.stanje ? '<div class="stanje">' + esc(s.ui.stanje) + '</div>' : '') + (s.ui.why ? '<div class="why-box"><b>Zašto to nije tačno:</b> ' + fmt(s.ui.why) + '</div>' : '');
   if (CLUES[z.vrsta]) return '<div class="hl"><h3>Tragovi</h3>' + why + '<p class="placeholder">Tragovi se otkrivaju u zadatku. U rezultat ide tvoj prvi odgovor.</p></div>';
   if (!s.miss) return '<div class="hl"><h3>Kako se radi</h3><p class="placeholder">' + esc(UPUTSTVO[z.vrsta]) + '</p><p class="placeholder">U rezultat ide tvoj prvi odgovor. Posle greške ovde stiže pomoć, da nađeš tačan odgovor.</p></div>';
   const shown = (z.pomoc || []).slice(0, s.miss);
@@ -1336,9 +1338,10 @@ function renderCloze(z, s) {
     if (typeof p === 'string') return fmt(p);
     bi++;
     const val = done && !ui.lock[bi] ? p.answers[0] : (ui.val[bi] || '');
+    const cue = !done && ui.bad && ui.bad.includes(bi) && s.miss >= 2 ? p.answers[0].slice(0, Math.min(s.miss - 1, p.answers[0].length - 1)) + '…' : '';
     const cls = 'blank' + (ui.lock[bi] ? ' lock' : '') + (done && !ui.lock[bi] ? ' rev' : '') + (!done && ui.bad && ui.bad.includes(bi) ? ' bad' : '') + (!done && !bank && false ? '' : '') + (!done && bi === ui.cur && bank ? ' cur' : '');
-    return bank || done || ui.lock[bi] ? '<button type="button" class="' + cls + '" data-b="' + bi + '"' + (done || ui.lock[bi] ? ' disabled' : '') + '>' + (esc(val) || '&nbsp;') + '</button>'
-      : '<input class="' + cls + '" data-b="' + bi + '" value="' + esc(val) + '" autocomplete="off" spellcheck="false">';
+    return bank || done || ui.lock[bi] ? '<button type="button" class="' + cls + '" data-b="' + bi + '"' + (done || ui.lock[bi] ? ' disabled' : '') + '>' + (esc(val) || (cue ? '<span class="cue">' + esc(cue) + '</span>' : '&nbsp;')) + '</button>'
+      : '<input class="' + cls + '" data-b="' + bi + '" value="' + esc(val) + '"' + (cue ? ' placeholder="' + esc(cue) + '"' : '') + ' autocomplete="off" spellcheck="false">';
   }).join('');
   const used = Object.values(ui.val);
   main.innerHTML = frame(z, s, '<h2 class="q">' + fmt(z.pitanje || 'Dopuni rečenicu.') + '</h2><div class="cloze">' + html + '</div>' +
@@ -1368,6 +1371,9 @@ function renderCloze(z, s) {
       if (m.ok) { ui.lock[i] = true; if (m.note) notes.push(blanks[i].answers[0]); } else { ui.bad.push(i); delete ui.val[i]; }
     }
     ui.napomena = notes.length ? notes : null;
+    const pos = ui.bad.map(i => i + 1), ok = blanks.length - ui.bad.length;
+    ui.stanje = ui.bad.length && blanks.length > 1 ? 'Tačno: ' + ok + ' od ' + blanks.length + '. Ta polja ostaju; popravi ' + (pos.length === 1 ? pos[0] + '. polje' : pos.slice(0, -1).join('., ') + '. i ' + pos[pos.length - 1] + '. polje') +
+      ' (crveno).' + (s.miss === 0 ? ' Posle sledeće greške u polju vidiš početna slova.' : ' U crvenim poljima su početna slova.') : null;
     if (!ui.bad.length) succeed(z, given); else fail(z, ui.bad.length === 1 ? 'Jedna praznina nije tačna' : 'Neke praznine nisu tačne', given);
   });
   nextButton(z);

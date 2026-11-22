@@ -130,3 +130,9 @@ Zadatak `dopuni` može imati `oblici` (ostali padežni oblici odgovora) i `pribl
 slovnu grešku: 1 slovo za reč od 4–7 slova, 2 za duže; nikad ako je upisano bliže drugom elementu).
 Takav odgovor je tačan, a učenik dobija napomenu kako se piše u nominativu jednine. Odgovor bez kvačica
 (gvozdje) se i inače prihvata; uz `oblici`/`priblizno` dobija istu napomenu.
+
+## Dopuna sa više polja: posle greške
+
+Tačno popunjena polja ostaju zaključana (zelena); brišu se samo pogrešna (crvena). Pomoć kaže koliko je
+tačno i koja polja treba popraviti, a od druge greške pogrešno polje pokazuje početna slova svog
+odgovora (jedno slovo više posle svake sledeće greške).
