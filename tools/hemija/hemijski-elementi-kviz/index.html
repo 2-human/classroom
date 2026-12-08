@@ -656,7 +656,8 @@ function drawSession(n, seed) {
     for (const k of Object.keys(pools[t])) pools[t][k] = pools[t][k].filter(z => !z.element || !usedEl.has(z.element));
     const ks = Object.keys(pools[t]).filter(k => pools[t][k].length);
     if (!ks.length) return null;
-    const k = ks.reduce((a, x) => ((taken[x] || 0) + r()) / size[x] < ((taken[a] || 0) + r()) / size[a] ? x : a);
+    const score = Object.fromEntries(ks.map(x => [x, ((taken[x] || 0) + r()) / size[x]]));   // one draw per section, so no section is favoured by its place in the list
+    const k = ks.reduce((a, x) => score[x] < score[a] ? x : a);
     taken[k] = (taken[k] || 0) + 1;
     const z = pools[t][k].shift();
     if (z.element) usedEl.add(z.element);

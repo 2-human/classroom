@@ -45,7 +45,8 @@ Item types (`vrsta`):
 Understanding, not just recall: every wrong option (`odgovori`, `ispravke`, `uporedi.tvrdnje`) can have
 a `zasto` — shown in the drawer when it is chosen, and the option text is struck through.
 
-Timeline (optional): spec-level `osa: {od, do, trake: [{id, label, color}]}`; dated items (`datum`,
+Timeline (optional): spec-level `osa: {od, do, trake: [{id, label, color, obuhvata?}]}` (`obuhvata`: other
+lane ids folded into this one, for quizzes over several lessons); dated items (`datum`,
 `poredjaj` stavke, or any item with `osa: {naziv, od, do?, traka?, oznaka?}`) place their event on the
 pupil's "Vremenska osa" (_osa) when answered — one point per `naziv`, faded when the answer was revealed.
 `oznaka` ("kraj XVIII veka") = the book gives no years: drawn hatched with that label, od/do only place it.
@@ -129,6 +130,13 @@ def load_spec(path):
                     z["lekcija"] = broj
                 naslov = deo["naslov"] if len(spec["banka_lekcije"]) == 1 else f"{broj}. {deo['naslov']}"
                 spec["delovi"].append({"naslov": naslov, "zadaci": deo["zadaci"]})
+    alias = {a: t["id"] for t in ((spec.get("osa") or {}).get("trake") or []) for a in t.get("obuhvata") or []}
+    if alias:   # a quiz over several lessons folds their timeline lanes into fewer (`trake[].obuhvata`)
+        for deo in spec.get("delovi") or []:
+            for z in deo["zadaci"]:
+                for d in [z, z.get("osa") or {}] + list(z.get("stavke") or []):
+                    if d.get("traka") in alias:
+                        d["traka"] = alias[d["traka"]]
     if spec.get("karta"):
         spec["karta"]["_geo_data_resolved"] = str((path.parent / spec["karta"]["geo_data"]).resolve())
     return check_spec(spec)
@@ -926,7 +934,8 @@ function drawSession(n, seed) {
     for (const k of Object.keys(pools[t])) pools[t][k] = pools[t][k].filter(z => !z.element || !usedEl.has(z.element));
     const ks = Object.keys(pools[t]).filter(k => pools[t][k].length);
     if (!ks.length) return null;
-    const k = ks.reduce((a, x) => ((taken[x] || 0) + r()) / size[x] < ((taken[a] || 0) + r()) / size[a] ? x : a);
+    const score = Object.fromEntries(ks.map(x => [x, ((taken[x] || 0) + r()) / size[x]]));   // one draw per section, so no section is favoured by its place in the list
+    const k = ks.reduce((a, x) => score[x] < score[a] ? x : a);
     taken[k] = (taken[k] || 0) + 1;
     const z = pools[t][k].shift();
     if (z.element) usedEl.add(z.element);
