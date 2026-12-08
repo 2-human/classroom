@@ -1,0 +1,28 @@
+# Kviz za sve lekcije istorije za 7. razred, 1–7 (tip: lesson-quiz; vidi templates/lesson-quiz/README.md).
+# Bira lekcije iz banke pitanja predmeta (shared/banke/osnovna/7/istorija/) i sastav; zadaci nisu ovde.
+title: Istorija 7 — sve lekcije, kviz
+title_short: Sve lekcije (1–7)
+locale: sr
+nivo: osnovna
+razred: 7
+banka_lekcije: [1, 2, 3, 4, 5, 6, 7]
+description: >-
+  Kviz za svih sedam lekcija: osnovne odlike perioda 1780–1918, istorijski izvori, industrijska
+  revolucija, doba prosvetiteljstva, Engleska i Američka revolucija, Francuska revolucija i Napoleonovo
+  doba. Svaki kviz izvlači nova pitanja iz banke ovih lekcija, srazmerno njihovoj dužini.
+
+# Vremenska osa: rešeni zadaci sa datumom stavljaju svoj događaj na osu (kartica u Pregledu).
+# Trake lekcija se spajaju u pet (obuhvata).
+osa:
+  od: 1480
+  do: 1920
+  trake:
+    - {id: dogadjaji, label: Događaji, color: '#b1271f', obuhvata: [svet]}
+    - {id: vladari, label: Vladari i ličnosti, color: '#3a6ba5', obuhvata: [licnosti]}
+    - {id: ideje, label: Ideje, izvori i društvo, color: '#1f7a3a', obuhvata: [izvori, drustvo]}
+    - {id: pronalasci, label: Pronalasci i saobraćaj, color: '#9c5a2c', obuhvata: [otkrica, saobracaj]}
+    - {id: srbi, label: Srbi i Srbija, color: '#8a3b8f', obuhvata: [srbija]}
+
+sastav:
+  pitanja: 25
+  odnos: [40, 40, 20]
