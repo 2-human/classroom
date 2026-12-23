@@ -23,6 +23,7 @@ Prva instanca ovog šablona: `tools/geografija/evropa-kviz/`.
    - `ui` — svi vidljivi tekstovi na lokalu (lako je posrbiti ili prevesti)
    - `terms` — niz pojmova, svaki sa `id`, `name`, `label_at: [lon, lat]`; opciono `geometry` (planinski venac, reka)
    - za države: `country: TUR` (oznaka ADM0_A3 iz GeoJSON-a, ili spisak oznaka) — prihvata se svako mesto unutar granica i država se oboji; `capital: {name, at: [lon, lat], natpis: desno|levo|gore|dole}` — glavni grad na karti (vidi se tek posle prvog pitanja, zato prvo pitanje treba da bude o njemu); `pdf_label_at` — pomeren krug za male države. Primer: `tools/geografija/jugozapadna-i-juzna-azija-kviz/`
+   - `samo_glavni_grad: true` (na vrhu spec-a) — od pitanja se postavlja samo prvo, o glavnom gradu, bez bonusa
    - `map.islets` — ostrvca koja se u podacima karte ne vide
 
 3. Rebuild:

@@ -6,7 +6,8 @@ locale: sr
 nivo: osnovna
 razred: 7
 randomize_numbers: true
-description: 'Učenik prevlači 26 država Jugozapadne i Južne Azije na nemu kartu; za svaku zatim odgovara na pitanje o glavnom gradu i još dva pitanja.'
+description: 'Učenik prevlači 26 država Jugozapadne i Južne Azije na nemu kartu; za svaku zatim bira glavni grad od četiri ponuđena.'
+samo_glavni_grad: true   # od pitanja iz shared/znanje/{slug}/pitanja.yaml samo prvo, bez bonusa
 map:
   extent:
     lon: [24, 99]
@@ -28,13 +29,12 @@ style:
 ui:
   header_title: Jugozapadna i Južna Azija — države i glavni gradovi
   header_subtitle: "U svaki kvadrat na karti upiši <b>broj</b> države sa spiska."
-  header_subtitle_drag: "<b>Prevuci</b> svaku državu sa spiska na njeno mesto na karti: dovoljno je da je spustiš bilo gde unutar njenih granica. Kad pogodiš, država se oboji zeleno. Male države (Bahrein, Katar, Liban, Maldivi) lakše ćeš pogoditi ako <b>uvećaš kartu</b> dugmetom +. Kad državu tačno postaviš, dobijaš tri pitanja, od kojih je prvo uvek <b>glavni grad</b>: posle odgovora on se pojavi na karti. Posle sva tri pitanja otključava se i bonus. Kod nekih pitanja ima više tačnih odgovora. Broje se greške i za pogrešno mesto i za pogrešan odgovor."
+  header_subtitle_drag: "<b>Prevuci</b> svaku državu sa spiska na njeno mesto na karti: dovoljno je da je spustiš bilo gde unutar njenih granica. Kad pogodiš, država se oboji zeleno. Male države (Bahrein, Katar, Liban, Maldivi) lakše ćeš pogoditi ako <b>uvećaš kartu</b> dugmetom +. Kad državu tačno postaviš, dobijaš pitanje: koji je njen <b>glavni grad</b>? Jedan odgovor je tačan, a grad se posle toga pojavi na karti. Broje se greške i za pogrešno mesto i za pogrešan odgovor."
   list_heading: Spisak država
   legend_mountains: ▲ braon linije = planine
   legend_rivers: — plave linije = reke
   legend_circles: "▢ = mesto države"
   stat_correct: Mapa
-  stat_answers: Pitanja
   stat_miss: Greške
   btn_reset: Počni ispočetka
   btn_borders_on: 'Granice: uključene'
@@ -59,7 +59,11 @@ ui:
   pdf_legend_heading: "Upiši broj države u krug, a pored imena glavni grad:"
   pdf_legend_symbols: ○ mesto države
   filter_placeholder: Nađi državu
-  panel_idle: "Prevuci državu na kartu — ovde se otvaraju pitanja o njoj."
+  panel_idle: "Prevuci državu na kartu — ovde se otvara pitanje o glavnom gradu."
+  stat_answers: Glavni gradovi
+  m_next_q: "Dalje na pitanje ›"
+  res_questions: Glavni grad
+  res_summary: "Locirano {lok} od {lokUk} (iz prve: {prve}) · glavni gradovi tačno {pit} od {pitUk}, pogrešno {pog}"
   res_term: Država
 terms:
 - id: 0

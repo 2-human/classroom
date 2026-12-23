@@ -1220,8 +1220,9 @@ function applyAnswers(answers) {
     // Restore answered questions
     if (a.qz) {
       const qp = getQP(parseInt(inp.dataset.id, 10));
-      qp.solved = a.qz.slice();
-      qp.wrong = a.qw ? a.qw.slice() : new Array(qp.solved.length).fill(false);
+      const n = qp.solved.length;   // the quiz may ask fewer questions than when this was saved
+      qp.solved = a.qz.slice(0, n);
+      qp.wrong = a.qw ? a.qw.slice(0, n) : new Array(qp.solved.length).fill(false);
       qp.bonus = !!a.bn;
       qp.bonusWrong = !!a.bw;
     }
@@ -1779,6 +1780,7 @@ function demoZoomDemo() {
 }
 
 // --- demo step script ---
+const DEMO_QS = DEMO_TERM && DEMO_TERM.quiz ? DEMO_TERM.quiz.questions.length : 0;
 const DEMO_STEPS = [
   // --- podešavanja pre početka ---
   { l: 'Granice', t: 'Pre početka možeš <b>uključiti/isključiti državne granice</b> ovim dugmetom. To je moguće samo na startu — čim postaviš prvi pojam, opcija se zaključava.', a: demoFlashBorders, at: 'borders' },
@@ -1788,15 +1790,19 @@ const DEMO_STEPS = [
   // --- kviz ---
   { l: 'Greška', t: 'Prevlačim pojam <b>' + DEMO_NAME + '</b> na pogrešno mesto — broj <b>0</b> pada tu (crveno) i broji se greška.', a: () => demoDropWrongAt(MW * 0.22, MH * 0.30), at: 'map' },
   { l: 'Nova greška', t: 'Spuštam <b>0</b> na drugo pogrešno mesto. Posle 10 pokušaja mesto se samo otkriva.', a: () => demoDropWrongAt(MW * 0.33, MH * 0.58), at: 'map' },
-  { l: 'Tačno', t: 'Sad <b>0</b> ide na tačno mesto — pojam se iscrta na karti i otvaraju se <b>tri pitanja</b>.', a: demoDropCorrect, at: 'map' },
+  { l: 'Tačno', t: 'Sad <b>0</b> ide na tačno mesto — pojam se iscrta na karti i ' + (DEMO_QS === 1 ? 'otvara se <b>pitanje</b>.' : 'otvaraju se <b>tri pitanja</b>.'), a: demoDropCorrect, at: 'map' },
+  ...(DEMO_QS === 1 ? [
+  { l: 'Pitanje', t: 'Odgovaram tačno. Odgovor se daje <b>samo jednom</b>: posle greške pitanje se zaključa, tačan odgovor se označi zeleno i broji se greška.', a: () => demoAnswerQuestion(0, true), at: 'panel' },
+  ] : [
   { l: 'Pitanje 1', t: 'Prvo pitanje odgovaram tačno.', a: () => demoAnswerQuestion(0, true), at: 'panel' },
   { l: 'Pitanje 2', t: 'Drugo pitanje namerno pogrešim — pitanje se <b>zaključa</b>: pogrešan odgovor pocrveni, a tačni se označe zeleno. Ispravka nije moguća; broji se greška.', a: () => demoAnswerQuestion(1, false), at: 'panel' },
   { l: 'Pitanje 3', t: 'Treće pitanje odgovaram tačno. Sva tri su odgovorena — otključava se <b>bonus</b>.', a: () => demoAnswerQuestion(2, true), at: 'panel' },
   { l: 'Bonus', t: 'Za bonus treba istražiti <b>izvore</b> navedene na dnu fioke. Odgovaram tačno.', a: demoBonus, at: 'panel' },
+  ]),
   // --- alati posle kviza ---
   { l: 'Rezultati', t: 'Kartica <b>Rezultati</b> pokazuje, za svaki pojam, lociranje, greške i odgovore na pitanja. Po završetku tu je i dugme <b>Preuzmi rezultate (CSV)</b>.', a: null, at: 'analysis' },
   { l: 'Ispočetka', t: 'U meniju <b>⋯</b> je <b>Počni ispočetka</b> — briše sve i kreće iz početka.', a: null, at: 'reset' },
-  { l: 'Kraj', t: 'To je ceo tok — podešavanja, karta, pitanja, bonus i rezultati. ' + DEMO_NAME + ' sada nestaje sa spiska. Srećno!', a: null, at: 'map' },
+  { l: 'Kraj', t: 'To je ceo tok — podešavanja, karta, pitanja' + (DEMO_TERM && DEMO_TERM.quiz && DEMO_TERM.quiz.bonus ? ', bonus' : '') + ' i rezultati. ' + DEMO_NAME + ' sada nestaje sa spiska. Srećno!', a: null, at: 'map' },
 ];
 
 function demoPositionBubble(at) {
@@ -2093,11 +2099,12 @@ function renderResults() {
     return '<tr' + open + '><td>' + esc(t.naziv) + '</td><td>' + esc(t.vrsta) + '</td>' +
       '<td>' + lok + '</td><td class="num">' + t.greske_lociranja + '</td>' +
       '<td class="res-q">' + t.pitanja.map(q => resMark(q.status)).join('') + '</td>' +
-      '<td class="res-q">' + (t.bonus ? resMark(t.bonus) : '') + '</td></tr>';
+      (f.bonusUkupno ? '<td class="res-q">' + (t.bonus ? resMark(t.bonus) : '') + '</td>' : '') + '</tr>';
   }).join('');
   document.getElementById('resTable').innerHTML =
     '<thead><tr><th>' + RES_LBL.term + '</th><th>' + RES_LBL.kind + '</th><th>' + RES_LBL.located +
-    '</th><th class="num">' + RES_LBL.locMiss + '</th><th>' + RES_LBL.questions + '</th><th>' + RES_LBL.bonus +
+    '</th><th class="num">' + RES_LBL.locMiss + '</th><th>' + RES_LBL.questions +
+    (f.bonusUkupno ? '</th><th>' + RES_LBL.bonus : '') +
     '</th></tr></thead><tbody>' + rows + '</tbody>';
 }
 document.getElementById('resTable').addEventListener('click', e => {
@@ -2505,6 +2512,8 @@ def _term_questions(spec):
         if not questions:
             continue
         bonus = _conv(data["bonus"]) if data.get("bonus") else None
+        if spec.get("samo_glavni_grad"):   # only the capital: by convention the first question
+            questions, bonus = questions[:1], None
         result[t["id"]] = {"questions": questions, "bonus": bonus}
     return result
 

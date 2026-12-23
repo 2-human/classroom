@@ -101,3 +101,8 @@ Datum: 2026-10-24 · Status: **urađeno (nije commit-ovano)**
 - [x] Izvlačenje: udeo dela lekcije srazmeran njegovoj veličini u celoj banci (preko svih težina, uz slučajnost) — mali delovi više nisu prenaglašeni
 - [x] Zaštićene kopije za svih 11 (zasticeno/geografija/*/), katalog sa linkovima
 - Napomene agenata: brojevi strana u iz_udzbenika su procena gde beleška ne deli strane (Crna Gora, Italija, Španija); nesigurna mesta iz skenova izostavljena (Crna Gora: najviša planina, odsečen zadatak str. 23)
+
+## Za kasnije: biranje dodatnih pitanja u kvizovima sa kartom
+
+- [ ] Da se po kvizu bira šta ulazi u dodatna pitanja (glavni grad, reljef, susedi, bonus…) i koje težine.
+  Za sada postoji samo `samo_glavni_grad: true` u spec-u (Jugozapadna i Južna Azija, 23. 12. 2026).
