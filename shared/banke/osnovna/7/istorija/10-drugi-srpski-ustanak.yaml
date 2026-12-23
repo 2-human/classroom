@@ -1,0 +1,1910 @@
+# Banka zadataka — 3.3. Drugi srpski ustanak (istorija, 7. razred, str. 120–122).
+# Pitanja sopstvenim rečima na osnovu beleške tools/istorija/_source/lekcije-7/10-drugi-srpski-ustanak.md;
+# za poređenje sa Prvim ustankom i beleška 09-prvi-srpski-ustanak.md.
+# Svaki pogrešan ponuđeni odgovor ima `zasto` — greška treba da nauči, ne samo da kazni.
+# Vremenska osa — isti događaj uvek sa istim nazivom i godinama:
+#   Srpska revolucija 1804–1835 · Prvi srpski ustanak 1804–1813 · Seča knezova 1804 · Zbor u Orašcu 1804 ·
+#   Slom Prvog srpskog ustanka 1813 · Hadži Prodanova buna 1814 · Drugi srpski ustanak 1815 ·
+#   Sporazum Miloša i Marašli Ali-paše 1815 · Hatišerif o šest nahija 1833
+# Ne pitamo: dan turskog napada na Čačak i naziv šanca (snimak je mutan), sadržaj str. 123–124 (nisu snimljene).
+
+lekcija: 10
+naslov: "3.3. Drugi srpski ustanak"
+pojmovi:
+  drugi-srpski-ustanak: Drugi srpski ustanak
+  prvi-srpski-ustanak: Prvi srpski ustanak
+  srpska-revolucija: Srpska revolucija
+  beogradski-pasaluk: Beogradski pašaluk
+  sulejman-pasa-skopljak: Sulejman-paša Skopljak
+  milos-obrenovic: Miloš Obrenović
+  obrenovici: Obrenovići
+  karadjordje: Karađorđe
+  rudnicka-nahija: Rudnička nahija
+  kuluk: kuluk
+  dahije: dahije
+  hadzi-prodan-gligorijevic: Hadži Prodan Gligorijević
+  hadzi-prodanova-buna: Hadži Prodanova buna
+  stanoje-glavas: Stanoje Glavaš
+  takovo: Takovo
+  takovski-ustanak: Takovski ustanak
+  cveti: Cveti
+  boj-na-palezu: boj na Paležu
+  boj-na-ljubicu: boj na Ljubiću
+  cacak: Čačak
+  boj-na-dublju: boj na Dublju
+  pozarevac: Požarevac
+  tanasko-rajic: Tanasko Rajić
+  sima-milutinovic-sarajlija: Sima Milutinović Sarajlija
+  marasli-ali-pasa: Marašli Ali-paša
+  usmeni-sporazum: usmeni sporazum
+  dvovlasce: dvovlašće
+  carski-gradovi: carski gradovi
+  nahija: nahija
+  narodna-kancelarija: Narodna kancelarija
+  autonomija: autonomija
+  rusija: Rusija
+  porezi: porezi
+  paja-jovanovic: Paja Jovanović
+  vuk-karadzic: Vuk Karadžić
+delovi:
+  # ==========================================================================
+  - naslov: Obnova turske vlasti
+    zadaci:
+      - id: l10-obn-izbor-vezir
+        vrsta: izbor
+        tezina: lako
+        pojmovi: [sulejman-pasa-skopljak, beogradski-pasaluk]
+        pitanje: "Ko je postao beogradski vezir posle sloma Prvog srpskog ustanka?"
+        odgovori:
+          - {tekst: "Sulejman-paša Skopljak", tacan: true}
+          - {tekst: "Marašli Ali-paša", tacan: false, zasto: "Sa njim je Miloš pregovarao kasnije, u jesen 1815. godine."}
+          - {tekst: "Hadži Mustafa-paša", tacan: false, zasto: "On je upravljao pašalukom pre Prvog ustanka; dahije su ga ubile 1801. godine."}
+          - {tekst: "Imšir-paša", tacan: false, zasto: "On je branio Čačak kao izaslanik beogradskog vezira."}
+        pomoc:
+          - "Traži se čovek čija je vlast izazvala novi ustanak."
+          - "Nije to upravnik koga je narod zvao „srpska majka”, niti paša sa kojim je Miloš pregovarao."
+          - "Iz lekcije: posle 1813. pašalukom upravlja Skopljak, čije je ime Sulejman-paša."
+        objasnjenje: Kad je turska vlast obnovljena, beogradski vezir je postao Sulejman-paša Skopljak.
+        osa: {naziv: "Slom Prvog srpskog ustanka", od: 1813, traka: dogadjaji}
+        iz_udzbenika: {strana: 120, odeljak: Obnova turske vlasti, tekst: "Posle gušenja Prvog ustanka u jesen 1813. beogradski vezir postao je Sulejman-paša Skopljak."}
+
+      - id: l10-obn-datum-slom
+        vrsta: datum
+        tezina: lako
+        pojmovi: [prvi-srpski-ustanak, beogradski-pasaluk]
+        dogadjaj: "Slom Prvog srpskog ustanka"
+        pitanje: "Koje godine je ugušen Prvi srpski ustanak i obnovljena turska vlast?"
+        godina: 1813
+        traka: dogadjaji
+        pomoc:
+          - "Prvi ustanak je počeo 1804. i trajao je devet godina."
+          - "Bilo je to dve godine pre početka Drugog ustanka."
+          - "Iz lekcije: turska vlast je obnovljena u jesen 1813. godine."
+        objasnjenje: Prvi srpski ustanak je ugušen 1813. godine, i u jesen je u Beogradskom pašaluku obnovljena turska vlast.
+        iz_udzbenika: {strana: 120, odeljak: Obnova turske vlasti, tekst: "Prvi srpski ustanak je ugušen u jesen 1813. i obnovljena je turska vlast."}
+
+      - id: l10-obn-tn-raja
+        vrsta: tacno_netacno
+        tezina: lako
+        pojmovi: [beogradski-pasaluk]
+        tvrdnja: "Posle pljačke i nasilja Osmanlije su pozvale raju da se vrati u svoja sela."
+        tacno: true
+        pomoc:
+          - "Razmisli ko obrađuje zemlju i plaća dažbine."
+          - "Prazna sela vlasti ne donose nikakav prihod."
+          - "Iz lekcije: posle nasilja raja je pozvana da se vrati."
+        objasnjenje: Tačno — posle prvog talasa nasilja vlast je pozvala narod da se vrati u sela.
+        iz_udzbenika: {strana: 120, odeljak: Obnova turske vlasti, tekst: "Posle pljačke i nasilja Osmanlije su pozvale raju da se vrati u sela."}
+
+      - id: l10-obn-izbor-milos-polozaj
+        vrsta: izbor
+        tezina: lako
+        pojmovi: [milos-obrenovic, rudnicka-nahija]
+        pitanje: "Koji položaj su Turci dali Milošu Obrenoviću posle sloma Prvog ustanka?"
+        odgovori:
+          - {tekst: "Postavili su ga za kneza Rudničke nahije", tacan: true}
+          - {tekst: "Postavili su ga za upravnika Beograda", tacan: false, zasto: "U Beogradu je sedeo turski vezir, Sulejman-paša Skopljak."}
+          - {tekst: "Postavili su ga za zapovednika Čačka", tacan: false, zasto: "Čačak je 1815. branio turski zapovednik, a Miloš je bio na suprotnoj strani."}
+          - {tekst: "Postavili su ga za kneza svih nahija", tacan: false, zasto: "Dobio je samo jednu nahiju, a ne vlast u celom pašaluku."}
+        pomoc:
+          - "Bio je to položaj u jednom delu pašaluka."
+          - "Taj kraj nosi ime po planini; Miloš se kasnije u njega vratio iz Beograda."
+          - "Iz lekcije: Miloš je postao knez Rudničke nahije."
+        objasnjenje: Miloš je bio najugledniji među starešinama koje su ostale, pa su ga Turci postavili za kneza Rudničke nahije.
+        iz_udzbenika: {strana: 120, odeljak: Obnova turske vlasti, tekst: "Najugledniji starešina koji je ostao bio je vojvoda Miloš Obrenović; Turci su ga postavili za kneza Rudničke nahije."}
+
+      - id: l10-obn-izbor-kuluk
+        vrsta: izbor
+        tezina: lako
+        pojmovi: [kuluk]
+        pitanje: "Šta znači reč kuluk?"
+        odgovori:
+          - {tekst: "Prinudni rad", tacan: true}
+          - {tekst: "Porez u novcu", tacan: false, zasto: "Porez se plaća, a kuluk se odrađuje."}
+          - {tekst: "Vojna služba", tacan: false, zasto: "Ljudi na kuluku nisu ratovali, nego su, na primer, popravljali utvrđenja."}
+          - {tekst: "Seoski skup", tacan: false, zasto: "Skup na kome se odlučuje zove se zbor."}
+        pomoc:
+          - "Seljaci tu obavezu nisu mogli da odbiju."
+          - "Nije se davao novac, već snaga i vreme."
+          - "Iz lekcije: seljaci su na kuluku obnavljali utvrđenja, bez svoje volje."
+        objasnjenje: Kuluk je prinudni rad. Sulejman-paša ga je tražio za obnovu utvrđenja.
+        iz_udzbenika: {strana: 120, odeljak: Obnova turske vlasti, tekst: "Uveden je kuluk, prinudni rad za obnovu utvrđenja."}
+
+      - id: l10-obn-dopuni-kuluk
+        vrsta: dopuni
+        tezina: lako
+        pojmovi: [kuluk, sulejman-pasa-skopljak]
+        pitanje: "Dopuni rečenicu o Skopljakovoj vladavini."
+        tekst: "Raja je na prinudnom radu obnavljala {{utvrđenja|tvrđave}}, a srpski {{knezovi}} su od nje morali da skupe ogroman novac."
+        ponudjene: [utvrđenja, knezovi, škole, sveštenici]
+        pomoc:
+          - "Prvo upiši ono što je vojsci potrebno za odbranu."
+          - "Druga reč označava srpske starešine u nahijama i selima."
+          - "Iz lekcije: utvrđenja su bila oštećena u ratu, a novac su skupljali knezovi."
+        objasnjenje: Narod je kulučio na obnovi utvrđenja, a knezovi su morali da prikupe ogroman novac.
+        iz_udzbenika: {strana: 120, odeljak: Obnova turske vlasti, tekst: "Raja je morala da radi na obnovi utvrđenja, a knezovi da od naroda skupe ogroman novac."}
+
+      - id: l10-obn-tn-lakse
+        vrsta: tacno_netacno
+        tezina: lako
+        pojmovi: [dahije, sulejman-pasa-skopljak]
+        tvrdnja: "Početkom 1814. narodu u pašaluku bilo je lakše nego u vreme dahija."
+        tacno: false
+        ispravke:
+          - {tekst: "Bilo je teže nego u vreme dahija.", tacan: true}
+          - {tekst: "Bilo je isto kao u vreme Hadži Mustafa-paše.", tacan: false, zasto: "Hadži Mustafa-paša je bio pravičan i Srbi su tada imali povlastice."}
+          - {tekst: "Bilo je lakše nego za vreme Prvog ustanka.", tacan: false, zasto: "U Prvom ustanku Srbi su bili slobodni, a sada su opet pod surovom vlašću."}
+        pomoc:
+          - "Seti se šta je Sulejman-paša tražio od naroda."
+          - "Nove dažbine, kuluk i novac koji su skupljali knezovi — da li to olakšava život?"
+          - "Iz lekcije: režim iz 1814. bio je suroviji od dahijskog."
+        objasnjenje: Netačno — zbog novih dažbina, kuluka i nasilja bilo je teže nego u vreme dahija.
+        iz_udzbenika: {strana: 120, odeljak: Obnova turske vlasti, tekst: "Početkom 1814. položaj naroda bio je teži nego u vreme dahija."}
+
+      - id: l10-obn-izbor-mere
+        vrsta: izbor
+        tezina: srednje
+        pojmovi: [sulejman-pasa-skopljak, kuluk, porezi]
+        pitanje: "Koje mere je uveo Sulejman-paša Skopljak? Označi sve tačne odgovore."
+        odgovori:
+          - {tekst: "Nove dažbine", tacan: true}
+          - {tekst: "Kuluk za obnovu utvrđenja", tacan: true}
+          - {tekst: "Srpsku Narodnu kancelariju", tacan: false, zasto: "Nju su Srbi dobili tek sporazumom iz jeseni 1815, a ne od Skopljaka."}
+          - {tekst: "Pravo Srba da sami skupljaju porez", tacan: false, zasto: "To je dogovoreno sa Marašli Ali-pašom posle Drugog ustanka."}
+        pomoc:
+          - "Njegov režim je bio surov: traži ono što otežava život."
+          - "Dva odgovora su tačna: jedan je o davanjima, drugi o radu."
+          - "Iz lekcije: samouprava dolazi posle Drugog ustanka, pa ne može biti Skopljakova mera."
+        objasnjenje: Sulejman-paša je uveo nove dažbine i kuluk. Kancelarija i samostalno skupljanje poreza plod su kasnijeg sporazuma.
+        iz_udzbenika: {strana: 120, odeljak: Obnova turske vlasti, tekst: "Surov režim činili su nove dažbine, kuluk i veliki novac koji su knezovi skupljali."}
+
+      - id: l10-obn-zakljuci-zasto-milos
+        vrsta: zakljuci
+        tezina: srednje
+        pojmovi: [milos-obrenovic, rudnicka-nahija]
+        pitanje: "Zašto je turskoj vlasti koristilo da baš Miloša postavi za kneza?"
+        odgovori:
+          - {tekst: "Bio je ugledan, pa je narod mogao da ga sluša", tacan: true}
+          - {tekst: "Bio je stranac i nije poznavao narod u Srbiji", tacan: false, zasto: "Miloš je bio domaći vojvoda i dobro je poznavao taj kraj."}
+          - {tekst: "Nije učestvovao u Prvom srpskom ustanku", tacan: false, zasto: "Učestvovao je — bio je vojvoda i borio se u rudničkom kraju."}
+          - {tekst: "Pobedio je tursku vojsku i tražio taj položaj", tacan: false, zasto: "Prvi ustanak je završen porazom ustanika, a ne Miloševom pobedom."}
+        pomoc:
+          - "Korak 1: Većina starešina je otišla. Kakav je bio Miloš među onima koji su ostali?"
+          - "Korak 2: Vlasti treba neko preko koga će upravljati narodom. Kakav čovek je za to pogodan?"
+          - "Iz lekcije: Miloš je bio najugledniji vojvoda koji je ostao u pašaluku."
+        objasnjenje: Ugledan domaći starešina mogao je da smiri narod i prenosi naredbe, pa je vlasti bio koristan.
+        iz_udzbenika: {strana: 120, odeljak: Obnova turske vlasti, tekst: "Među nekoliko starešina koje su ostale najugledniji je bio Miloš Obrenović."}
+
+      - id: l10-obn-lanac-rezim
+        vrsta: lanac
+        tezina: lako
+        pojmovi: [sulejman-pasa-skopljak, kuluk]
+        karike:
+          - "Prvi srpski ustanak je ugušen"
+          - "?"
+          - "Narod trpi nove dažbine, kuluk i nasilje"
+        praznina: 1
+        odgovori:
+          - {tekst: "Novi beogradski vezir zavodi surov režim", tacan: true}
+          - {tekst: "Srbi dobijaju sopstvenu Narodnu kancelariju", tacan: false, zasto: "To se dogodilo tek posle Drugog ustanka i ne bi donelo kuluk."}
+          - {tekst: "Osmanska vojska napušta sve gradove", tacan: false, zasto: "Posle sloma ustanka turska vlast se vraća, a ne odlazi."}
+        pomoc:
+          - "Ko odlučuje o dažbinama kad je ustanak propao?"
+          - "Traži se promena koja objašnjava zašto narod više plaća i kuluči."
+          - "Iz lekcije: na čelo pašaluka dolazi Sulejman-paša Skopljak."
+        objasnjenje: Slom ustanka vratio je tursku vlast, a novi vezir Sulejman-paša zaveo je surov režim.
+        osa: {naziv: "Slom Prvog srpskog ustanka", od: 1813, traka: dogadjaji}
+        iz_udzbenika: {strana: 120, odeljak: Obnova turske vlasti, tekst: "Posle sloma ustanka Sulejman-paša Skopljak zavodi surov režim sa novim dažbinama i kulukom."}
+
+      - id: l10-obn-izvor-seljak
+        vrsta: izvor
+        tezina: tesko
+        pojmovi: [kuluk, sulejman-pasa-skopljak]
+        izvor:
+          autor: "Zamišljeno kazivanje seljaka"
+          naslov: "Kako se živelo u pašaluku (tekst napisan za vežbu)"
+          tekst: "Vratili smo se u selo jer su nas pozvali. Sad radimo na bedemima, a niko nas za to ne plaća. Knez je opet dolazio da skuplja novac, iako nije kriv — i njemu naređuju. Stariji kažu da ni pod dahijama nije bilo ovako."
+          napomena: "Ovo nije pravi istorijski izvor. Napisano je prema podacima iz lekcije; udžbenik, str. 120."
+        pitanje: "U koje vreme bi seljak mogao ovako da govori?"
+        odgovori:
+          - {tekst: "Početkom 1814, pod Sulejman-pašom", tacan: true}
+          - {tekst: "Oko 1795, pod Hadži Mustafa-pašom", tacan: false, zasto: "Hadži Mustafa-paša je bio pravičan, a dahije su prigrabile vlast tek posle toga."}
+          - {tekst: "Leta 1807, pod Karađorđem", tacan: false, zasto: "Tada je Beograd bio u srpskim rukama i narod je bio slobodan."}
+          - {tekst: "Krajem 1815, posle sporazuma", tacan: false, zasto: "Tada su porez skupljali izabrani srpski knezovi, bez mešanja turskih činovnika."}
+        pomoc:
+          - "Obrati pažnju na poslednju rečenicu: dahije su već prošlost."
+          - "Rad na bedemima bez plate ima svoje ime. Ko ga je uveo?"
+          - "Iz lekcije: posle sloma Prvog ustanka bilo je teže nego u vreme dahija."
+        objasnjenje: Povratak u sela, kuluk na utvrđenjima i poređenje sa dahijama ukazuju na početak 1814. i vlast Sulejman-paše.
+        iz_udzbenika: {strana: 120, odeljak: Obnova turske vlasti, tekst: "Raja se vraća u sela, kuluči na utvrđenjima i daje novac; teže je nego u vreme dahija."}
+
+      - id: l10-obn-povezi-pojmovi
+        vrsta: povezi
+        tezina: srednje
+        pojmovi: [kuluk, nahija, sulejman-pasa-skopljak, milos-obrenovic]
+        pitanje: "Poveži osobu ili pojam sa objašnjenjem."
+        parovi:
+          - ["Sulejman-paša Skopljak", "beogradski vezir od 1813."]
+          - ["Miloš Obrenović", "knez u rudničkom kraju"]
+          - ["kuluk", "prinudni rad"]
+          - ["nahija", "oblast u pašaluku"]
+        pomoc:
+          - "Prvo razdvoj ljude od pojmova."
+          - "Jedan pojam se odnosi na rad, a drugi na teritoriju."
+          - "Iz lekcije: pašaluk se delio na nahije, a jedna od njih bila je Rudnička."
+        objasnjenje: Skopljak je bio vezir, Miloš knez Rudničke nahije, kuluk prinudni rad, a nahija oblast u okviru pašaluka.
+        iz_udzbenika: {strana: 120, odeljak: Obnova turske vlasti, tekst: "Vezir Skopljak uvodi kuluk, a Miloš Obrenović je knez Rudničke nahije."}
+
+      - id: l10-obn-izbor-karta-boja
+        vrsta: izbor
+        slika_u_pitanju: true
+        tezina: lako
+        pojmovi: [beogradski-pasaluk]
+        pitanje: "Pogledaj kartu i njenu legendu. Šta je obojeno tamnijom narandžastom bojom?"
+        odgovori:
+          - {tekst: "Beogradski pašaluk", tacan: true}
+          - {tekst: "Habzburška monarhija", tacan: false, zasto: "Ona je severno od Save i Dunava i na karti je siva."}
+          - {tekst: "Nahije priključene 1833.", tacan: false, zasto: "One su obojene svetlijom bojom i nalaze se uz ivicu pašaluka."}
+          - {tekst: "Celo Osmansko carstvo", tacan: false, zasto: "Carstvo je bilo mnogo veće; na karti se širi ka jugu i obojeno je sivo."}
+        pomoc:
+          - "Legenda je u donjem levom uglu karte."
+          - "Uporedi prvi i drugi pravougaonik u legendi."
+          - "Iz lekcije: u toj oblasti je sedište vlasti bio Beograd."
+        objasnjenje: Tamnija boja označava Beogradski pašaluk, a svetlija šest nahija priključenih Srbiji 1833. godine.
+        iz_udzbenika: {strana: 120, odeljak: Karta Drugog srpskog ustanka, tekst: "Na karti je tamnijom bojom prikazan Beogradski pašaluk, a svetlijom šest nahija pripojenih kasnije.", slika: 10-drugi-srpski-ustanak/01-karta-drugog-srpskog-ustanka.jpg}
+
+      - id: l10-obn-ko-sam-skopljak
+        vrsta: ko_sam
+        tezina: srednje
+        pojmovi: [sulejman-pasa-skopljak]
+        tragovi:
+          - "Upravljao sam iz Beograda posle velikog srpskog poraza."
+          - "Tražio sam nove dažbine i rad na utvrđenjima."
+          - "Miloša Obrenovića sam na prevaru zadržao u Beogradu."
+        odgovori:
+          - {tekst: "Sulejman-paša Skopljak", tacan: true}
+          - {tekst: "Marašli Ali-paša", tacan: false, zasto: "On je sa Milošem sklopio sporazum, a nije ga zadržavao na prevaru."}
+          - {tekst: "Hadži Mustafa-paša", tacan: false, zasto: "On je upravljao pre Prvog ustanka i bio je poznat po pravičnosti."}
+          - {tekst: "Imšir-paša", tacan: false, zasto: "On je bio vezirov izaslanik koji je branio Čačak."}
+        objasnjenje: To je Sulejman-paša Skopljak, beogradski vezir čiji je surov režim izazvao novi ustanak.
+        iz_udzbenika: {strana: 120, odeljak: Obnova turske vlasti, tekst: "Beogradski vezir Sulejman-paša Skopljak zaveo je surov režim."}
+
+      - id: l10-obn-zakljuci-novac
+        vrsta: zakljuci
+        tezina: tesko
+        pojmovi: [porezi, sulejman-pasa-skopljak]
+        pitanje: "Novac od naroda morali su da skupljaju srpski knezovi. U kakav položaj ih je to dovelo?"
+        odgovori:
+          - {tekst: "Našli su se između vezirovih zahteva i osiromašenog naroda", tacan: true}
+          - {tekst: "Postali su nezavisni od vezira i sami određivali dažbine", tacan: false, zasto: "Iznos je tražio vezir; knezovi su samo morali da ga skupe."}
+          - {tekst: "Obogatili su se, pa im novi ustanak više nije bio potreban", tacan: false, zasto: "Lekcija to ne kaže; naprotiv, deo starešina je pripremao ustanak."}
+          - {tekst: "Oslobođeni su svake odgovornosti prema turskoj vlasti", tacan: false, zasto: "Obaveza da skupe novac činila ih je upravo odgovornim pred vlašću."}
+        pomoc:
+          - "Korak 1: Ko traži novac, a ko ga daje?"
+          - "Korak 2: Šta se dešava sa knezom ako ne skupi dovoljno, a šta ako narodu uzme previše?"
+          - "Iz lekcije: knezovi su bili obavezni da od naroda skupe ogroman novac."
+        objasnjenje: Knezovi su odgovarali veziru, a novac su uzimali od svog naroda, pa su bili pritisnuti sa obe strane.
+        iz_udzbenika: {strana: 120, odeljak: Obnova turske vlasti, tekst: "Knezovi su morali da od naroda skupe ogroman novac za vezira."}
+
+      - id: l10-obn-objasni-rezim
+        vrsta: objasni
+        tezina: srednje
+        pojmovi: [sulejman-pasa-skopljak, kuluk, dahije]
+        pitanje: "Objasni zašto je narodu početkom 1814. bilo teže nego u vreme dahija."
+        uzor: "Posle sloma Prvog ustanka vlast je preuzeo Sulejman-paša Skopljak i zaveo surov režim. Uveo je nove dažbine, a narod je morao da kuluči, to jest prinudno radi na obnovi utvrđenja. Knezovi su uz to morali da skupe ogroman novac od već opljačkanog naroda."
+        ideje:
+          - "Sulejman-paša Skopljak zavodi surov režim."
+          - "Uvedene su nove dažbine."
+          - "Narod kuluči na obnovi utvrđenja."
+          - "Knezovi skupljaju ogroman novac od naroda."
+        objasnjenje: Nove dažbine, kuluk i veliki novac koji se tražio od opljačkanog naroda učinili su život težim nego pod dahijama.
+        iz_udzbenika: {strana: 120, odeljak: Obnova turske vlasti, tekst: "Zbog novih dažbina, kuluka i velikog novca bilo je teže nego u vreme dahija."}
+
+  # ==========================================================================
+  - naslov: Hadži Prodanova buna
+    zadaci:
+      - id: l10-hpb-datum-buna
+        vrsta: datum
+        tezina: lako
+        pojmovi: [hadzi-prodanova-buna]
+        dogadjaj: "Hadži Prodanova buna"
+        pitanje: "Koje godine je izbila Hadži Prodanova buna?"
+        godina: 1814
+        traka: dogadjaji
+        pomoc:
+          - "Izbila je između sloma Prvog i početka Drugog ustanka."
+          - "Prvi ustanak je ugušen 1813, a Drugi je počeo 1815. godine."
+          - "Iz lekcije: buna je počela u septembru, manje od godinu dana posle sloma Prvog ustanka."
+        objasnjenje: Hadži Prodanova buna izbila je u septembru 1814. godine.
+        iz_udzbenika: {strana: 121, odeljak: Hadži Prodanova buna, tekst: "Buna je izbila u septembru 1814. u okolini Čačka."}
+
+      - id: l10-hpb-izbor-mesto
+        vrsta: izbor
+        tezina: lako
+        pojmovi: [hadzi-prodanova-buna, cacak]
+        pitanje: "U okolini kog grada je izbila Hadži Prodanova buna?"
+        odgovori:
+          - {tekst: "Čačka", tacan: true}
+          - {tekst: "Beograda", tacan: false, zasto: "U Beogradu je sedeo vezir; buna je izbila u unutrašnjosti pašaluka."}
+          - {tekst: "Šapca", tacan: false, zasto: "Šabac je na severozapadu, a buna je izbila južnije, u kraju oko Zapadne Morave."}
+          - {tekst: "Požarevca", tacan: false, zasto: "Požarevac je na istoku; predao se ustanicima 1815. godine."}
+        pomoc:
+          - "Grad leži na Zapadnoj Moravi."
+          - "Isti grad su ustanici dugo opsedali sledeće godine."
+          - "Iz lekcije: njegova opsada je završena posle boja na Ljubiću."
+        objasnjenje: Buna je izbila u okolini Čačka, u septembru 1814. godine.
+        osa: {naziv: "Hadži Prodanova buna", od: 1814, traka: dogadjaji}
+        iz_udzbenika: {strana: 121, odeljak: Hadži Prodanova buna, tekst: "U septembru 1814. u okolini Čačka izbila je buna."}
+
+      - id: l10-hpb-izbor-ko-je-bio
+        vrsta: izbor
+        slika_u_pitanju: true
+        tezina: lako
+        pojmovi: [hadzi-prodan-gligorijevic]
+        pitanje: "Na crtežu je vođa bune iz septembra 1814. Šta je on bio u Prvom srpskom ustanku?"
+        odgovori:
+          - {tekst: "Vojvoda", tacan: true}
+          - {tekst: "Ministar prosvete", tacan: false, zasto: "To je bio Dositej Obradović, a čovek na crtežu nosi oružje."}
+          - {tekst: "Turski izaslanik", tacan: false, zasto: "Borio se na strani ustanika, protiv turske vlasti."}
+          - {tekst: "Vođa celog ustanka", tacan: false, zasto: "Vođa Prvog ustanka bio je Karađorđe."}
+        pomoc:
+          - "Pogledaj šta drži u ruci i šta mu je za pojasom."
+          - "Naoružan je, dakle predvodio je borce, ali nije bio na čelu cele zemlje."
+          - "Iz lekcije: tako su se zvale vojne starešine ustanika."
+        objasnjenje: Na crtežu je Hadži Prodan Gligorijević, vojvoda iz Prvog srpskog ustanka.
+        iz_udzbenika: {strana: 121, odeljak: Hadži Prodanova buna, tekst: "Hadži Prodan Gligorijević bio je vojvoda i učesnik Prvog srpskog ustanka.", slika: 10-drugi-srpski-ustanak/02-hadzi-prodan.jpg}
+
+      - id: l10-hpb-tn-milos-podrzao
+        vrsta: tacno_netacno
+        tezina: lako
+        pojmovi: [milos-obrenovic, hadzi-prodanova-buna]
+        tvrdnja: "Miloš Obrenović se odmah pridružio Hadži Prodanovoj buni."
+        tacno: false
+        ispravke:
+          - {tekst: "Miloš je odbio da se pridruži buni.", tacan: true}
+          - {tekst: "Miloš je sam podigao i predvodio tu bunu.", tacan: false, zasto: "Bunu je predvodio Hadži Prodan Gligorijević, po kome je i dobila ime."}
+          - {tekst: "Miloš je tada bio izbeglica u Austriji.", tacan: false, zasto: "Miloš je ostao u pašaluku kao knez; u Austriju je posle bune pobegao Hadži Prodan."}
+        pomoc:
+          - "Miloš je procenio da li buna može da uspe."
+          - "Smatrao je da nije pravo vreme."
+          - "Iz lekcije: neke starešine, među njima i Miloš, nisu želele da učestvuju."
+        objasnjenje: Netačno — Miloš je smatrao da je buna preuranjena i loše pripremljena, pa joj se nije pridružio.
+        iz_udzbenika: {strana: 121, odeljak: Hadži Prodanova buna, tekst: "Miloš i još nekoliko starešina odbili su da se pridruže buni."}
+
+      - id: l10-hpb-izbor-zasto-odbio
+        vrsta: izbor
+        tezina: lako
+        pojmovi: [milos-obrenovic, hadzi-prodanova-buna]
+        pitanje: "Kako su Miloš i još neke starešine ocenili Hadži Prodanovu bunu?"
+        odgovori:
+          - {tekst: "Da je preuranjena i loše pripremljena", tacan: true}
+          - {tekst: "Da je nepotrebna, jer su Srbi već slobodni", tacan: false, zasto: "Srbi su 1814. trpeli surovu vlast Sulejman-paše."}
+          - {tekst: "Da je pravi početak velikog ustanka", tacan: false, zasto: "Da su tako mislili, pridružili bi joj se."}
+          - {tekst: "Da je delo ruskih i austrijskih špijuna", tacan: false, zasto: "Lekcija ne pominje strane špijune; bunu je podigao domaći vojvoda."}
+        pomoc:
+          - "Njihova ocena objašnjava zašto se nisu pridružili."
+          - "Razmisli o vremenu i o pripremama."
+          - "Iz lekcije: buna je brzo ugušena, što pokazuje da se nije dovoljno planirala."
+        objasnjenje: Smatrali su da buna dolazi prerano i da nije dobro pripremljena.
+        osa: {naziv: "Hadži Prodanova buna", od: 1814, traka: dogadjaji}
+        iz_udzbenika: {strana: 121, odeljak: Hadži Prodanova buna, tekst: "Starešine su smatrale da je buna loše pripremljena i prerano podignuta."}
+
+      - id: l10-hpb-izbor-bekstvo
+        vrsta: izbor
+        tezina: lako
+        pojmovi: [hadzi-prodan-gligorijevic]
+        pitanje: "Šta je uradio Hadži Prodan kad je buna ugušena?"
+        odgovori:
+          - {tekst: "Pobegao je u Austriju", tacan: true}
+          - {tekst: "Pobegao je u Rusiju", tacan: false, zasto: "U Rusiju je 1814. otišao Karađorđe, a Hadži Prodan je prešao u drugu susednu državu."}
+          - {tekst: "Postao je knez Rudničke nahije", tacan: false, zasto: "Taj položaj je imao Miloš Obrenović."}
+          - {tekst: "Sklopio je sporazum sa vezirom", tacan: false, zasto: "Nije bilo sporazuma; vezir se svetio narodu."}
+        pomoc:
+          - "Nije ostao u pašaluku."
+          - "Otišao je u državu severno od Save i Dunava."
+          - "Iz lekcije: tamo je 1813. prešao i Karađorđe sa mnogo naroda."
+        objasnjenje: Buna je brzo ugušena, a Hadži Prodan je pobegao u Austriju.
+        iz_udzbenika: {strana: 121, odeljak: Hadži Prodanova buna, tekst: "Posle gušenja bune Hadži Prodan je pobegao u Austriju."}
+
+      - id: l10-hpb-dopuni-glavas
+        vrsta: dopuni
+        tezina: srednje
+        pojmovi: [stanoje-glavas, sulejman-pasa-skopljak]
+        pitanje: "Dopuni rečenicu o osveti posle bune."
+        tekst: "Posle bune Sulejman-paša je pokrenuo novi talas {{terora}}, u kome je stradao i knez {{Stanoje Glavaš}}."
+        ponudjene: [terora, reformi, Stanoje Glavaš, Tanasko Rajić, Lazar Mutap]
+        pomoc:
+          - "Prva reč znači zastrašivanje nasiljem."
+          - "Drugi čovek je u Orašcu odbio da bude vođa Prvog ustanka."
+          - "Iz lekcije: Tanasko Rajić i Lazar Mutap učestvuju tek u Drugom ustanku, 1815."
+        objasnjenje: U novom talasu terora ubijeno je više stotina ljudi, među njima i knez Stanoje Glavaš.
+        iz_udzbenika: {strana: 121, odeljak: Hadži Prodanova buna, tekst: "Skopljak se svetio novim terorom; među više stotina ubijenih bio je i knez Stanoje Glavaš."}
+
+      - id: l10-hpb-tn-pomogao-gusenje
+        vrsta: tacno_netacno
+        tezina: srednje
+        pojmovi: [milos-obrenovic, hadzi-prodanova-buna]
+        tvrdnja: "Na zahtev Turaka, Miloš i još neke starešine pomogli su da se buna uguši."
+        tacno: true
+        pomoc:
+          - "Seti se kakav položaj je Miloš tada imao."
+          - "Kao knez, bio je pod pritiskom vlasti da pokaže poslušnost."
+          - "Iz lekcije: starešine koje su odbile da se pridruže nisu ostale sasvim po strani."
+        objasnjenje: Tačno — Miloš i još neke starešine pomogli su, na zahtev Turaka, u gušenju bune.
+        iz_udzbenika: {strana: 121, odeljak: Hadži Prodanova buna, tekst: "Na zahtev Turaka, starešine koje nisu prišle buni pomogle su u njenom gušenju."}
+
+      - id: l10-hpb-izbor-milos-zadrzan
+        vrsta: izbor
+        tezina: srednje
+        pojmovi: [milos-obrenovic, sulejman-pasa-skopljak]
+        pitanje: "Šta je Sulejman-paša posle bune učinio sa Milošem Obrenovićem?"
+        odgovori:
+          - {tekst: "Na prevaru ga je zadržao u Beogradu", tacan: true}
+          - {tekst: "Proterao ga je u Austriju", tacan: false, zasto: "U Austriju je pobegao Hadži Prodan, i to sam."}
+          - {tekst: "Dao mu je vlast nad celim pašalukom", tacan: false, zasto: "Iako je Miloš pomogao u gušenju bune, vezir mu nije verovao."}
+          - {tekst: "Poslao ga je na pregovore u Carigrad", tacan: false, zasto: "Lekcija ne govori o takvom putu; Miloš je bio u Beogradu protiv svoje volje."}
+        pomoc:
+          - "Vezir ni Milošu nije verovao."
+          - "Miloš je kasnije morao da smisli kako da ode."
+          - "Iz lekcije: Miloš se izvukao iz grada u kome je sedeo vezir."
+        objasnjenje: Skopljak je Miloša na prevaru zadržao u Beogradu, iz kojeg se ovaj kasnije izvukao.
+        iz_udzbenika: {strana: 121, odeljak: Hadži Prodanova buna, tekst: "Miloša Obrenovića je Skopljak na prevaru zadržao u Beogradu."}
+
+      - id: l10-hpb-povezi-licnosti
+        vrsta: povezi
+        tezina: srednje
+        pojmovi: [hadzi-prodan-gligorijevic, stanoje-glavas, milos-obrenovic, sulejman-pasa-skopljak]
+        pitanje: "Poveži ličnost sa onim što joj se dogodilo ili što je uradila u vezi sa bunom 1814."
+        parovi:
+          - ["Hadži Prodan Gligorijević", "podigao bunu i pobegao"]
+          - ["Miloš Obrenović", "odbio da se pridruži buni"]
+          - ["Stanoje Glavaš", "ubijen u talasu osvete"]
+          - ["Sulejman-paša Skopljak", "pokrenuo novi teror"]
+        pomoc:
+          - "Počni od čoveka po kome je buna dobila ime."
+          - "Osvetu sprovodi onaj ko ima vlast."
+          - "Iz lekcije: Miloš je bunu smatrao preuranjenom, a Glavaš je bio jedna od žrtava."
+        objasnjenje: Hadži Prodan je podigao bunu, Miloš joj nije prišao, Skopljak se svetio, a Glavaš je bio među žrtvama.
+        iz_udzbenika: {strana: 121, odeljak: Hadži Prodanova buna, tekst: "Bunu je podigao Hadži Prodan, Miloš je odbio da učestvuje, a u Skopljakovoj osveti je stradao Stanoje Glavaš."}
+
+      - id: l10-hpb-lanac-teror
+        vrsta: lanac
+        tezina: srednje
+        pojmovi: [hadzi-prodanova-buna, sulejman-pasa-skopljak, drugi-srpski-ustanak]
+        karike:
+          - "Hadži Prodanova buna je brzo ugušena"
+          - "Sulejman-paša pokreće novi talas terora"
+          - "?"
+          - "Deo starešina počinje da priprema ustanak"
+        praznina: 2
+        odgovori:
+          - {tekst: "Postaje jasno da se veziru ne može verovati", tacan: true}
+          - {tekst: "Vezir se izvinjava i ukida dažbine", tacan: false, zasto: "Da je popustio, ne bi bilo razloga za novi ustanak."}
+          - {tekst: "Karađorđe se vraća i preuzima vlast", tacan: false, zasto: "Karađorđe se vratio tek 1817; vođstvo 1815. preuzima Miloš."}
+          - {tekst: "Rusija šalje vojsku u Beograd", tacan: false, zasto: "Lekcija ne pominje rusku vojsku; ustanak su pripremale domaće starešine."}
+        pomoc:
+          - "Kakav zaključak starešine izvlače iz terora?"
+          - "Traži se misao koja vodi od straha ka odluci da se deluje."
+          - "Iz lekcije: stradalo je više stotina ljudi, pa poverenja više nije bilo."
+        objasnjenje: Teror je pokazao da se Skopljaku ne može verovati, pa su starešine počele da pripremaju ustanak.
+        osa: {naziv: "Drugi srpski ustanak", od: 1815, traka: dogadjaji}
+        iz_udzbenika: {strana: 121, odeljak: Drugi srpski ustanak, tekst: "Posle terora bilo je jasno da se Skopljaku ne može verovati, pa je počela priprema ustanka."}
+
+      - id: l10-hpb-zakljuci-posledica
+        vrsta: zakljuci
+        tezina: tesko
+        pojmovi: [hadzi-prodanova-buna, drugi-srpski-ustanak]
+        pitanje: "Buna iz 1814. nije uspela. Zašto je ipak važna za početak Drugog ustanka?"
+        odgovori:
+          - {tekst: "Osveta posle nje uverila je starešine da mira pod Skopljakom nema", tacan: true}
+          - {tekst: "Ustanici su u njoj oslobodili Čačak i otuda nastavili borbu", tacan: false, zasto: "Buna je brzo ugušena; Čačak je oslobođen tek 1815. posle duge opsade."}
+          - {tekst: "Posle nje je sultan smenio Sulejman-pašu i dao Srbima oružje", tacan: false, zasto: "Skopljak je ostao na vlasti i pojačao teror."}
+          - {tekst: "Hadži Prodan je iz Austrije doveo novu vojsku i predvodio ustanak", tacan: false, zasto: "Drugi ustanak je predvodio Miloš Obrenović."}
+        pomoc:
+          - "Korak 1: Šta je Sulejman-paša uradio kad je bunu ugušio?"
+          - "Korak 2: Kako je to delovalo na starešine koje su do tada čekale?"
+          - "Iz lekcije: posle terora vladalo je uverenje da veziru ne treba verovati."
+        objasnjenje: Neuspela buna izazvala je teror, a teror je uverio starešine da moraju da pripreme novi, bolji ustanak.
+        osa: {naziv: "Hadži Prodanova buna", od: 1814, traka: dogadjaji}
+        iz_udzbenika: {strana: 121, odeljak: Drugi srpski ustanak, tekst: "Skopljakov teror posle bune uverio je starešine da mu se ne može verovati."}
+
+      - id: l10-hpb-uporedi-prodan-milos
+        vrsta: uporedi
+        tezina: srednje
+        pojmovi: [hadzi-prodan-gligorijevic, milos-obrenovic]
+        a: "Hadži Prodan Gligorijević"
+        b: "Miloš Obrenović"
+        pitanje: "Na koga se odnosi tvrdnja — na Hadži Prodana, na Miloša, na obojicu ili ni na jednog?"
+        tvrdnje:
+          - {tekst: "Bio je vojvoda u Prvom ustanku.", odgovor: oba, zasto: "Obojica su bili vojvode u Prvom srpskom ustanku."}
+          - {tekst: "Podigao je bunu u septembru 1814.", odgovor: a, zasto: "Bunu kod Čačka podigao je Hadži Prodan."}
+          - {tekst: "Procenio je da vreme za bunu još nije došlo.", odgovor: b, zasto: "Miloš je bunu smatrao preuranjenom."}
+          - {tekst: "Bio je knez Rudničke nahije.", odgovor: b, zasto: "Taj položaj Turci su dali Milošu."}
+          - {tekst: "Pobegao je u Austriju.", odgovor: a, zasto: "Hadži Prodan je pobegao posle sloma bune, a Miloš je ostao."}
+          - {tekst: "Bio je beogradski vezir.", odgovor: nijedan, zasto: "Vezir je bio Sulejman-paša Skopljak."}
+        pomoc:
+          - "Prvo odredi ko je od njih 1814. digao bunu, a ko čekao."
+          - "Obojica su se borila i pre 1813. godine."
+          - "Iz lekcije: posle poraza bune jedan je otišao iz zemlje, a drugi zadržan u Beogradu."
+        objasnjenje: Obojica su bili vojvode, ali je Hadži Prodan digao bunu 1814, dok je Miloš čekao povoljniji trenutak.
+        iz_udzbenika: {strana: 121, odeljak: Hadži Prodanova buna, tekst: "Hadži Prodan je poveo bunu, a Miloš joj se nije pridružio jer ju je smatrao preuranjenom."}
+
+      - id: l10-hpb-poredjaj-buna
+        vrsta: poredjaj
+        tezina: srednje
+        pojmovi: [hadzi-prodanova-buna, sulejman-pasa-skopljak, drugi-srpski-ustanak]
+        pitanje: "Poređaj događaje od najranijeg do najkasnijeg."
+        stavke:
+          - {tekst: "Turska vlast je obnovljena posle sloma ustanka", godina: 1813, naziv: "Slom Prvog srpskog ustanka", traka: dogadjaji}
+          - {tekst: "Hadži Prodan podiže bunu kod Čačka", godina: 1814, naziv: "Hadži Prodanova buna", traka: dogadjaji}
+          - {tekst: "Sulejman-paša se sveti novim terorom", godina: 1814}
+          - {tekst: "Miloš prihvata vođstvo novog ustanka", godina: 1815, naziv: "Drugi srpski ustanak", traka: dogadjaji}
+        pomoc:
+          - "Potraži događaj koji je omogućio Sulejman-paši da vlada."
+          - "Osveta uvek dolazi posle događaja zbog kojeg se neko sveti."
+          - "Iz lekcije: slom 1813, buna i teror 1814, ustanak 1815."
+        objasnjenje: Slom Prvog ustanka (1813) → Hadži Prodanova buna → teror (1814) → Miloš na čelu Drugog ustanka (1815).
+        iz_udzbenika: {strana: 121, odeljak: Hadži Prodanova buna, tekst: "Posle bune iz 1814. usledio je teror, a zatim priprema i početak Drugog ustanka."}
+
+      - id: l10-hpb-ko-sam-prodan
+        vrsta: ko_sam
+        tezina: lako
+        pojmovi: [hadzi-prodan-gligorijevic]
+        tragovi:
+          - "Bio sam vojvoda u Prvom srpskom ustanku."
+          - "Podigao sam bunu u kojoj mi se Miloš nije pridružio."
+          - "Kad je propala, spas sam potražio u Austriji."
+        odgovori:
+          - {tekst: "Hadži Prodan Gligorijević", tacan: true}
+          - {tekst: "Stanoje Glavaš", tacan: false, zasto: "On nije predvodio bunu, a ubijen je u Skopljakovoj osveti."}
+          - {tekst: "Tanasko Rajić", tacan: false, zasto: "On je bio Karađorđev barjaktar i poginuo je 1815. braneći topove."}
+          - {tekst: "Lazar Mutap", tacan: false, zasto: "On je 1815. sa Jovanom Obrenovićem opsedao Čačak."}
+        objasnjenje: To je Hadži Prodan Gligorijević, po kome je buna iz 1814. dobila ime.
+        iz_udzbenika: {strana: 121, odeljak: Hadži Prodanova buna, tekst: "Bunu je poveo bivši vojvoda Hadži Prodan Gligorijević; posle sloma pobegao je u Austriju."}
+
+      - id: l10-hpb-objasni-milos
+        vrsta: objasni
+        tezina: tesko
+        pojmovi: [milos-obrenovic, hadzi-prodanova-buna]
+        pitanje: "Zašto Miloš nije podržao Hadži Prodanovu bunu, a sledeće godine je ipak prihvatio da vodi ustanak? Objasni šta se promenilo."
+        uzor: "Miloš je 1814. smatrao da je buna preuranjena i loše pripremljena, pa joj se nije pridružio. Posle bune Sulejman-paša je pojačao teror, ubijeno je više stotina ljudi, a i sam Miloš je na prevaru zadržan u Beogradu. Bilo je jasno da se veziru ne može verovati. Zato su starešine pripremale ustanak i Miloš je prihvatio ponuđeno vođstvo."
+        ideje:
+          - "Miloš je bunu smatrao preuranjenom i loše pripremljenom."
+          - "Posle bune usledio je novi teror sa mnogo žrtava."
+          - "I Miloš je zadržan u Beogradu, pa veziru više nije moglo da se veruje."
+          - "Ustanak su starešine pripremale i ponudile su mu vođstvo."
+        objasnjenje: Buna je bila nespremna, a teror posle nje pokazao je da se Skopljaku ne može verovati i da je novi ustanak neophodan.
+        iz_udzbenika: {strana: 121, odeljak: Drugi srpski ustanak, tekst: "Miloš je bunu smatrao preuranjenom, a posle terora i izlaska iz Beograda prihvatio je vođstvo ustanka."}
+
+  # ==========================================================================
+  - naslov: Drugi srpski ustanak
+    zadaci:
+      - id: l10-dsu-datum-ustanak
+        vrsta: datum
+        tezina: lako
+        pojmovi: [drugi-srpski-ustanak]
+        dogadjaj: "Drugi srpski ustanak"
+        pitanje: "Koje godine je podignut Drugi srpski ustanak?"
+        godina: 1815
+        traka: dogadjaji
+        pomoc:
+          - "Počeo je u proleće, posle zime ispunjene terorom."
+          - "Usledio je godinu dana posle Hadži Prodanove bune."
+          - "Iz lekcije: od sloma Prvog ustanka (1813) prošle su manje od dve godine."
+        objasnjenje: Drugi srpski ustanak podignut je u aprilu 1815. godine.
+        iz_udzbenika: {strana: 121, odeljak: Drugi srpski ustanak, tekst: "Ustanak je podignut 11/23. aprila 1815. godine."}
+
+      - id: l10-dsu-izbor-mesto
+        vrsta: izbor
+        slika_u_pitanju: true
+        tezina: lako
+        pojmovi: [takovo, drugi-srpski-ustanak]
+        pitanje: "Na karti pronađi znak plamena. U kom mestu je podignut Drugi srpski ustanak?"
+        odgovori:
+          - {tekst: "U Takovu", tacan: true}
+          - {tekst: "Na Ljubiću", tacan: false, zasto: "Ljubić je na karti označen ukrštenim mačevima, što znači bitku."}
+          - {tekst: "Na Dublju", tacan: false, zasto: "Dublje je na severozapadu; tu je ustanicima pripala jedna od pobeda."}
+          - {tekst: "U Užicu", tacan: false, zasto: "Užice nema znak plamena; posle sporazuma u njemu ostaje osmanska vojska."}
+        pomoc:
+          - "U legendi potraži šta znači plamen."
+          - "Znak je severno od Čačka, blizu sredine karte."
+          - "Iz lekcije: po tom mestu ustanak ima i drugi naziv."
+        objasnjenje: Plamen na karti označava Takovo, mesto podizanja Drugog srpskog ustanka.
+        osa: {naziv: "Drugi srpski ustanak", od: 1815, traka: dogadjaji}
+        iz_udzbenika: {strana: 120, odeljak: Karta Drugog srpskog ustanka, tekst: "Na karti je posebnim znakom označeno mesto podizanja ustanka, 1815.", slika: 10-drugi-srpski-ustanak/01-karta-drugog-srpskog-ustanka.jpg}
+
+      - id: l10-dsu-izbor-praznik
+        vrsta: izbor
+        tezina: lako
+        pojmovi: [cveti, drugi-srpski-ustanak]
+        pitanje: "Na koji crkveni praznik je počeo Drugi srpski ustanak?"
+        odgovori:
+          - {tekst: "Na Cveti", tacan: true}
+          - {tekst: "Na Sretenje", tacan: false, zasto: "Na Sretenje 1804. počeo je Prvi srpski ustanak, u Orašcu."}
+          - {tekst: "Na Vidovdan", tacan: false, zasto: "Vidovdan je u junu, a ustanak je počeo u aprilu."}
+          - {tekst: "Na Božić", tacan: false, zasto: "Božić je zimi, a ustanak je počeo u proleće."}
+        pomoc:
+          - "Praznik je u proleće."
+          - "Nije to praznik na koji je počeo Prvi ustanak."
+          - "Iz lekcije: bio je 11/23. april, a ime praznika podseća na cveće."
+        objasnjenje: Ustanak je dignut na Cveti, 11/23. aprila 1815. godine.
+        osa: {naziv: "Drugi srpski ustanak", od: 1815, traka: dogadjaji}
+        iz_udzbenika: {strana: 121, odeljak: Drugi srpski ustanak, tekst: "Ustanak je podignut na crkveni praznik Cveti, 11/23. aprila 1815."}
+
+      - id: l10-dsu-izbor-vodja
+        vrsta: izbor
+        tezina: lako
+        pojmovi: [milos-obrenovic, drugi-srpski-ustanak]
+        pitanje: "Ko je predvodio Drugi srpski ustanak?"
+        odgovori:
+          - {tekst: "Miloš Obrenović", tacan: true}
+          - {tekst: "Karađorđe", tacan: false, zasto: "Karađorđe je predvodio Prvi ustanak, a 1815. nije bio u Srbiji."}
+          - {tekst: "Hadži Prodan Gligorijević", tacan: false, zasto: "On je vodio bunu 1814, a zatim pobegao u Austriju."}
+          - {tekst: "Stanoje Glavaš", tacan: false, zasto: "On je ubijen u talasu terora posle bune 1814."}
+        pomoc:
+          - "Vođa je pre toga bio knez jedne nahije."
+          - "Posle bune ga je vezir zadržao u Beogradu, ali se izvukao."
+          - "Iz lekcije: njegov brat Jovan opsedao je Čačak."
+        objasnjenje: Ustanak je predvodio Miloš Obrenović, koji je prihvatio ponuđeno vođstvo.
+        iz_udzbenika: {strana: 121, odeljak: Drugi srpski ustanak, tekst: "Po dolasku u rudnički kraj Miloš je prihvatio ponuđeno vođstvo u ustanku."}
+
+      - id: l10-dsu-dopuni-naziv
+        vrsta: dopuni
+        tezina: lako
+        pojmovi: [takovski-ustanak, takovo]
+        pitanje: "Upiši drugi naziv ustanka iz 1815."
+        tekst: "Po mestu u kome je podignut, Drugi srpski ustanak zove se i {{Takovski|takovski}} ustanak."
+        ponudjene: [Takovski, Orašački, Rudnički, Čačanski]
+        pomoc:
+          - "Naziv je pridev izveden od imena mesta."
+          - "Nije to mesto u kome je 1804. izabran Karađorđe, ni grad na Moravi."
+          - "Iz lekcije: isti naziv nosi i poznata slika Paje Jovanovića."
+        objasnjenje: Ustanak je podignut u Takovu, pa se zove i Takovski ustanak.
+        iz_udzbenika: {strana: 121, odeljak: Drugi srpski ustanak, tekst: "Zbog mesta podizanja često se koristi i naziv Takovski ustanak."}
+
+      - id: l10-dsu-tn-palez
+        vrsta: tacno_netacno
+        tezina: lako
+        pojmovi: [boj-na-palezu]
+        tvrdnja: "Palež, gde je Miloš odneo prvu pobedu, danas se zove Obrenovac."
+        tacno: true
+        pomoc:
+          - "Na karti je Palež blizu Save, jugozapadno od Beograda."
+          - "Današnje ime grada podseća na jednu srpsku dinastiju."
+          - "Iz lekcije: kod Paleža su zaplenjena i dva topa."
+        objasnjenje: Tačno — nekadašnji Palež je današnji Obrenovac.
+        iz_udzbenika: {strana: 121, odeljak: Drugi srpski ustanak, tekst: "Miloš je prvo pobedio kod Paleža, današnjeg Obrenovca."}
+
+      - id: l10-dsu-izbor-plen
+        vrsta: izbor
+        tezina: srednje
+        pojmovi: [boj-na-palezu]
+        pitanje: "Šta je Miloš zaplenio posle pobede kod Paleža?"
+        odgovori:
+          - {tekst: "Dva topa", tacan: true}
+          - {tekst: "Ključeve Beograda", tacan: false, zasto: "Beograd u ovom ustanku nije oslobođen; u njemu je ostao turski paša."}
+          - {tekst: "Vezirovu riznicu", tacan: false, zasto: "Vezirova riznica nije bila u Paležu i lekcija je ne pominje."}
+          - {tekst: "Dva ratna broda", tacan: false, zasto: "Ustanici su dobili oružje za opsadu na kopnu, a ne brodove."}
+        pomoc:
+          - "Plen je bio važan za opsadu gradova."
+          - "To je teško oružje kakvo ustanici nisu lako mogli da nabave."
+          - "Iz lekcije: takvo oružje je čuvao i Tanasko Rajić."
+        objasnjenje: Kod Paleža su ustanici zaplenili dva topa, dragocena za opsadu utvrđenih gradova.
+        osa: {naziv: "Drugi srpski ustanak", od: 1815, traka: dogadjaji}
+        iz_udzbenika: {strana: 121, odeljak: Drugi srpski ustanak, tekst: "U pobedi kod Paleža Miloš je došao do dva topa."}
+
+      - id: l10-dsu-zakljuci-topovi
+        vrsta: zakljuci
+        tezina: tesko
+        pojmovi: [boj-na-palezu, drugi-srpski-ustanak]
+        pitanje: "Zašto su dva zaplenjena topa ustanicima bila mnogo vrednija nego što zvuči?"
+        odgovori:
+          - {tekst: "Turci su se držali u utvrđenjima, koja se puškama teško osvajaju", tacan: true}
+          - {tekst: "Mogli su da ih prodaju i od tog novca plate porez veziru", tacan: false, zasto: "Ustanici su se borili protiv vezira i oružje im je trebalo za borbu."}
+          - {tekst: "Topovi su bili jedino oružje koje su ustanici imali", tacan: false, zasto: "Imali su i puške, pištolje i sablje; topova im je nedostajalo."}
+          - {tekst: "Bez topova po zakonu nisu smeli da objave rat", tacan: false, zasto: "Takav zakon nije postojao; ustanak je već bio počeo."}
+        pomoc:
+          - "Korak 1: Gde su se nalazili turski vojnici i muslimansko stanovništvo?"
+          - "Korak 2: Koje oružje može da ošteti zidine?"
+          - "Iz lekcije: ustanici su opsedali utvrđenja i gradove."
+        objasnjenje: Ustanici su opsedali utvrđene gradove, a za opsadu zidina topovi su mnogo korisniji od pušaka.
+        iz_udzbenika: {strana: 121, odeljak: Drugi srpski ustanak, tekst: "Ustanici su opseli utvrđenja i gradove, a kod Paleža su zaplenili dva topa."}
+
+      - id: l10-dsu-povezi-bitke
+        vrsta: povezi
+        tezina: srednje
+        pojmovi: [boj-na-palezu, boj-na-ljubicu, pozarevac, boj-na-dublju]
+        pitanje: "Poveži mesto sa onim što se tamo dogodilo 1815."
+        parovi:
+          - ["Palež", "prva Miloševa pobeda i zaplena topova"]
+          - ["Ljubić", "boj posle kojeg je okončana opsada Čačka"]
+          - ["Požarevac", "grad koji se predao ustanicima"]
+          - ["Dublje", "pobeda u Mačvi"]
+        pomoc:
+          - "Na karti proveri koje je mesto najbliže Čačku."
+          - "Mačva je na severozapadu, između Save i Drine."
+          - "Iz lekcije: niz pobeda počinje kod današnjeg Obrenovca, a završava se u Mačvi."
+        objasnjenje: Palež je prva pobeda, Ljubić je vezan za Čačak, Požarevac se predao, a Dublje je u Mačvi.
+        iz_udzbenika: {strana: 121, odeljak: Drugi srpski ustanak, tekst: "Posle Paleža usledili su Ljubić i kraj opsade Čačka, predaja Požarevca i pobeda na Dublju u Mačvi."}
+
+      - id: l10-dsu-poredjaj-pobede
+        vrsta: poredjaj
+        tezina: srednje
+        pojmovi: [takovo, boj-na-palezu, boj-na-ljubicu, boj-na-dublju]
+        pitanje: "Poređaj događaje iz 1815. onim redom kojim ih opisuje lekcija."
+        stavke:
+          - {tekst: "Podizanje ustanka u Takovu", godina: 1815, naziv: "Drugi srpski ustanak", traka: dogadjaji}
+          - {tekst: "Pobeda kod Paleža", godina: 1815}
+          - {tekst: "Boj na Ljubiću i kraj opsade Čačka", godina: 1815}
+          - {tekst: "Predaja Požarevca i pobeda na Dublju", godina: 1815}
+        pomoc:
+          - "Prvo je ustanak morao da počne."
+          - "Kod prve pobede zaplenjena su dva topa."
+          - "Iz lekcije: niz pobeda završava se u Mačvi."
+        objasnjenje: Takovo → Palež → Ljubić i Čačak → Požarevac i Dublje. Sve se odigralo 1815. godine.
+        iz_udzbenika: {strana: 121, odeljak: Drugi srpski ustanak, tekst: "Miloš je prvo pobedio kod Paleža, zatim okončao opsadu Čačka, a niz pobeda završen je na Dublju."}
+
+      - id: l10-dsu-izbor-karta-istok
+        vrsta: izbor
+        slika_u_pitanju: true
+        tezina: srednje
+        pojmovi: [drugi-srpski-ustanak]
+        pitanje: "Na karti pronađi veće bitke. Koja od njih se odigrala najdalje na istoku?"
+        odgovori:
+          - {tekst: "Poreč", tacan: true}
+          - {tekst: "Dublje", tacan: false, zasto: "Dublje je na suprotnoj strani — na severozapadu, u Mačvi."}
+          - {tekst: "Palež", tacan: false, zasto: "Palež je zapadno od Beograda, uz Savu."}
+          - {tekst: "Požarevac", tacan: false, zasto: "Požarevac je na istoku, ali na karti postoji znak bitke još istočnije, na Dunavu."}
+        pomoc:
+          - "Bitke su označene ukrštenim mačevima u žutom krugu."
+          - "Istok je na desnoj strani karte."
+          - "Iz lekcije: mesto leži na Dunavu, uzvodno od Kladova."
+        objasnjenje: Najistočnija bitka označena na karti je Poreč, na Dunavu.
+        osa: {naziv: "Drugi srpski ustanak", od: 1815, traka: dogadjaji}
+        iz_udzbenika: {strana: 120, odeljak: Karta Drugog srpskog ustanka, tekst: "Na karti su kao veće bitke označeni Dublje, Palež, Požarevac, Poreč, Ljubić i Čačak.", slika: 10-drugi-srpski-ustanak/01-karta-drugog-srpskog-ustanka.jpg}
+
+      - id: l10-dsu-izbor-opsade
+        vrsta: izbor
+        tezina: lako
+        pojmovi: [drugi-srpski-ustanak]
+        pitanje: "Ko se 1815. sklonio u utvrđenja i gradove koje su ustanici opsedali?"
+        odgovori:
+          - {tekst: "Muslimansko stanovništvo", tacan: true}
+          - {tekst: "Srpski seljaci iz okolnih sela", tacan: false, zasto: "Srpski seljaci su podržavali ustanak; opsednuti su bili oni koji su se od njega sklonili."}
+          - {tekst: "Ruski vojnici", tacan: false, zasto: "Ruska vojska nije učestvovala u borbama Drugog ustanka."}
+          - {tekst: "Izbeglice iz Austrije", tacan: false, zasto: "U Austriju su bežali Srbi posle 1813, a lekcija ne pominje izbeglice iz nje."}
+        pomoc:
+          - "Opsada znači da se neko brani unutra, iza zidina."
+          - "Ko bi u srpskom ustanku tražio zaštitu turske vojske?"
+          - "Iz lekcije: posle sporazuma isti ljudi ostaju da žive u carskim gradovima."
+        objasnjenje: U utvrđene gradove sklonilo se muslimansko stanovništvo, a ustanici su ih opseli, slično kao u Prvom ustanku.
+        iz_udzbenika: {strana: 121, odeljak: Drugi srpski ustanak, tekst: "Kao i u Prvom ustanku, opsednuti su utvrđenja i gradovi u koje se sklonilo muslimansko stanovništvo."}
+
+      - id: l10-dsu-tn-niz-pobeda
+        vrsta: tacno_netacno
+        tezina: srednje
+        pojmovi: [drugi-srpski-ustanak, boj-na-dublju]
+        tvrdnja: "U Drugom ustanku Srbi su posle prve pobede nanizali samo poraze."
+        tacno: false
+        ispravke:
+          - {tekst: "Nanizali su desetak pobeda.", tacan: true}
+          - {tekst: "Nisu imali nijednu pobedu.", tacan: false, zasto: "Pobedili su kod Paleža, na Ljubiću, na Dublju i drugde."}
+          - {tekst: "Pobedili su samo na Mišaru i Deligradu.", tacan: false, zasto: "To su pobede iz Prvog ustanka, 1806. godine."}
+        pomoc:
+          - "Seti se mesta: Palež, Ljubić, Dublje."
+          - "Niz se završio pobedom u Mačvi."
+          - "Iz lekcije: vojni uspesi su Milošu omogućili da pregovara."
+        objasnjenje: Netačno — od Paleža do Dublja ustanici su ostvarili desetak pobeda.
+        iz_udzbenika: {strana: 121, odeljak: Drugi srpski ustanak, tekst: "Predajom Požarevca i pobedom na Dublju završen je niz od desetak pobeda."}
+
+      - id: l10-dsu-izbor-reci-milosa
+        vrsta: izbor
+        tezina: lako
+        pojmovi: [milos-obrenovic, vuk-karadzic, takovski-ustanak]
+        pitanje: "Ko je zapisao čuvene reči kojima je Miloš u Takovu objavio rat?"
+        odgovori:
+          - {tekst: "Vuk Karadžić", tacan: true}
+          - {tekst: "Paja Jovanović", tacan: false, zasto: "On je taj događaj prikazao na slici, a ne u spisu."}
+          - {tekst: "Petar Ubavkić", tacan: false, zasto: "On je bio vajar, autor kompozicije Takovski ustanak."}
+          - {tekst: "Sima Milutinović Sarajlija", tacan: false, zasto: "On je pisao o pogibiji Tanaska Rajića."}
+        pomoc:
+          - "Jedan od ponuđenih je slikar, a jedan vajar."
+          - "Od dvojice pisaca, jedan je opisao događaj kod Čačka."
+          - "Iz lekcije o Prvom ustanku: isti čovek je pisao i o Praviteljstvujuščem sovjetu."
+        objasnjenje: Miloševe reči iz Takova poznate su iz zapisa Vuka Karadžića.
+        osa: {naziv: "Drugi srpski ustanak", od: 1815, traka: dogadjaji}
+        iz_udzbenika: {strana: 121, odeljak: Takovski ustanak u umetnosti, tekst: "Prema zapisu Vuka Karadžića, Miloš je u Takovu pozvao okupljene u rat protiv Turaka."}
+
+      - id: l10-dsu-izbor-spomenik
+        vrsta: izbor
+        slika_u_pitanju: true
+        tezina: lako
+        pojmovi: [takovski-ustanak, milos-obrenovic]
+        pitanje: "Spomenik prikazuje početak ustanka u Takovu. Šta poručuje podignuta sablja?"
+        odgovori:
+          - {tekst: "Poziv na borbu", tacan: true}
+          - {tekst: "Predaju oružja", tacan: false, zasto: "Pri predaji se oružje spušta ili polaže, a ovde je visoko podignuto."}
+          - {tekst: "Sklapanje mira", tacan: false, zasto: "Mir je sklopljen tek u jesen 1815, posle borbi."}
+          - {tekst: "Žalost zbog poraza", tacan: false, zasto: "Prikazan je početak ustanka, a ne poraz."}
+        pomoc:
+          - "Zamisli vođu koji tako stoji pred okupljenim narodom."
+          - "Seti se da je tog dana ustanak tek počinjao."
+          - "Iz lekcije: Miloš je tada, prema Vukovom zapisu, objavio rat."
+        objasnjenje: Miloš podignutom sabljom poziva narod u ustanak; pored njega je arhimandrit Melentije.
+        iz_udzbenika: {strana: 121, odeljak: Takovski ustanak u umetnosti, tekst: "Kompozicija Petra Ubavkića prikazuje kneza Miloša i arhimandrita Melentija.", slika: 10-drugi-srpski-ustanak/03-kompozicija-takovski-ustanak.jpg}
+
+      - id: l10-dsu-zakljuci-spomenik-crkva
+        vrsta: zakljuci
+        slika_u_pitanju: true
+        tezina: srednje
+        pojmovi: [takovski-ustanak, cveti]
+        pitanje: "Pored Miloša na spomeniku stoji arhimandrit Melentije. Na šta nas vajar time podseća?"
+        odgovori:
+          - {tekst: "Da je i sveštenstvo podržalo ustanak", tacan: true}
+          - {tekst: "Da je ustanak bio usmeren protiv crkve", tacan: false, zasto: "Arhimandrit stoji uz Miloša, a ustanak je počeo na crkveni praznik."}
+          - {tekst: "Da je ustanak predvodio jedan sveštenik", tacan: false, zasto: "Sablju je podigao Miloš, koji je bio vođa ustanka."}
+          - {tekst: "Da je Miloš pre ustanka bio kaluđer", tacan: false, zasto: "Miloš je bio vojvoda i knez Rudničke nahije."}
+        pomoc:
+          - "Korak 1: Arhimandrit je visoki monaški čin. Koga on predstavlja?"
+          - "Korak 2: Da li figure stoje jedna uz drugu ili jedna protiv druge?"
+          - "Iz lekcije: ustanak je dignut na Cveti, crkveni praznik."
+        objasnjenje: Arhimandrit uz vođu pokazuje da je i crkva stala uz ustanak, koji je počeo na Cveti.
+        iz_udzbenika: {strana: 121, odeljak: Takovski ustanak u umetnosti, tekst: "Na kompoziciji su prikazani knez Miloš i arhimandrit Melentije.", slika: 10-drugi-srpski-ustanak/03-kompozicija-takovski-ustanak.jpg}
+
+      - id: l10-dsu-izvor-slika-takovo
+        vrsta: izvor
+        slika_u_pitanju: true
+        tezina: srednje
+        pojmovi: [takovski-ustanak, paja-jovanovic, milos-obrenovic]
+        izvor:
+          autor: "Paja Jovanović"
+          naslov: "Istorijska slika (opis)"
+          tekst: "U sredini stoji čovek u svečanoj narodnoj nošnji i drži belu zastavu sa crvenim krstom. Oko njega je mnoštvo naroda: jedni dižu ruke, drugi sablje. U pozadini se vide drveni krov i drveće."
+          napomena: "Opis slike je napisan za ovaj zadatak; udžbenik, str. 121."
+        pitanje: "Po čemu se na slici najlakše prepoznaje vođa ustanka?"
+        odgovori:
+          - {tekst: "Stoji u sredini sa zastavom, a narod je okrenut njemu", tacan: true}
+          - {tekst: "Jedini na slici ima oružje, dok su ostali goloruki", tacan: false, zasto: "Mnogi oko njega drže podignute sablje."}
+          - {tekst: "Sedi na prestolu sa krunom i vladarskim plaštom", tacan: false, zasto: "On stoji među narodom, u narodnoj nošnji i bez krune."}
+          - {tekst: "Stoji sam, daleko od okupljenog naroda", tacan: false, zasto: "Narod je svuda oko njega."}
+        pomoc:
+          - "Pogledaj šta je slikar stavio u središte slike."
+          - "Prati kuda su okrenuti ljudi i podignute ruke."
+          - "Iz lekcije: na slici je Miloš Obrenović u Takovu."
+        objasnjenje: Slikar je vođu, Miloša, stavio u sredinu sa zastavom, a narod oko njega pozdravlja početak ustanka.
+        iz_udzbenika: {strana: 121, odeljak: Takovski ustanak u umetnosti, tekst: "Slika Paje Jovanovića prikazuje Miloša među ustanicima u Takovu.", slika: 10-drugi-srpski-ustanak/04-takovski-ustanak-slika.jpg}
+
+      - id: l10-dsu-povezi-umetnost
+        vrsta: povezi
+        tezina: tesko
+        pojmovi: [paja-jovanovic, vuk-karadzic, sima-milutinovic-sarajlija]
+        pitanje: "Poveži stvaraoca sa njegovim delom o Drugom ustanku."
+        parovi:
+          - ["Paja Jovanović", "slika Takovski ustanak"]
+          - ["Petar Ubavkić", "kompozicija (skulptura) Takovski ustanak"]
+          - ["Vuk Karadžić", "zapis Miloševih reči u Takovu"]
+          - ["Sima Milutinović Sarajlija", "zapis o pogibiji Tanaska Rajića"]
+        pomoc:
+          - "Prvo razdvoj pisce od likovnih umetnika."
+          - "Jovanović je radio bojama, a Ubavkić je oblikovao likove u prostoru."
+          - "Iz lekcije: Sarajlija je pisao o borcu koji je ostao uz topove."
+        objasnjenje: Jovanović je slikar, Ubavkić vajar, a Vuk i Sarajlija su ostavili pisane beleške o ustanku.
+        iz_udzbenika: {strana: 121, odeljak: Takovski ustanak u umetnosti, tekst: "Takovski ustanak su prikazali vajar Petar Ubavkić i slikar Paja Jovanović, a Miloševe reči zapisao je Vuk Karadžić."}
+
+      - id: l10-dsu-zakljuci-spomenik-izvor
+        vrsta: zakljuci
+        tezina: tesko
+        pojmovi: [takovski-ustanak, drugi-srpski-ustanak]
+        pitanje: "Kompozicija Takovski ustanak rađena je za izložbu u Parizu 1900. Kako istoričar treba da je koristi?"
+        odgovori:
+          - {tekst: "Kao svedočanstvo o tome kako su se ustanka sećali kasnije", tacan: true}
+          - {tekst: "Kao tačan snimak onoga što se u Takovu videlo 1815.", tacan: false, zasto: "Nastala je oko 85 godina posle događaja, pa ne može biti neposredan snimak."}
+          - {tekst: "Kao dokaz da je ustanak podignut tek 1900. godine", tacan: false, zasto: "Tada je nastalo umetničko delo, a ustanak je podignut 1815."}
+          - {tekst: "Ne treba da je koristi, jer umetnost nikad nije izvor", tacan: false, zasto: "I umetničko delo je izvor: govori o vremenu i ljudima koji su ga stvorili."}
+        pomoc:
+          - "Korak 1: Izračunaj koliko je godina prošlo od ustanka do nastanka dela."
+          - "Korak 2: O kom vremenu delo više govori: o 1815. ili o vremenu kad je stvoreno?"
+          - "Iz lekcije: vajar nije bio očevidac, ali je delo spremao za svetsku izložbu."
+        objasnjenje: Delo je nastalo mnogo kasnije, pa pre svega pokazuje kako su se ljudi krajem XIX veka sećali ustanka i ponosili njime.
+        iz_udzbenika: {strana: 121, odeljak: Takovski ustanak u umetnosti, tekst: "Kompozicija je rađena za svetsku izložbu u Parizu 1900, a u Beogradu je postavljena 2004."}
+
+      - id: l10-dsu-lanac-vodjstvo
+        vrsta: lanac
+        tezina: srednje
+        pojmovi: [milos-obrenovic, takovo, rudnicka-nahija]
+        karike:
+          - "Vezir drži Miloša u Beogradu, a starešine pripremaju ustanak"
+          - "?"
+          - "Miloš prihvata ponuđeno vođstvo"
+          - "U Takovu je podignut ustanak"
+        praznina: 1
+        odgovori:
+          - {tekst: "Miloš uspeva da ode u rudnički kraj", tacan: true}
+          - {tekst: "Miloš beži u Austriju kod Hadži Prodana", tacan: false, zasto: "Miloš nije napustio zemlju; otišao je u svoj, rudnički kraj."}
+          - {tekst: "Miloš osvaja Beograd i zarobljava vezira", tacan: false, zasto: "Beograd u ovom ustanku nije osvojen."}
+        pomoc:
+          - "Čovek zadržan u Beogradu ne može da povede ustanak u unutrašnjosti."
+          - "Gde je Miloš bio knez?"
+          - "Iz lekcije: vođstvo mu je ponuđeno kad je stigao među svoje ljude."
+        objasnjenje: Miloš se izvukao iz Beograda, stigao u rudnički kraj i tamo prihvatio vođstvo ustanka.
+        osa: {naziv: "Drugi srpski ustanak", od: 1815, traka: dogadjaji}
+        iz_udzbenika: {strana: 121, odeljak: Drugi srpski ustanak, tekst: "Miloš je uspeo da izađe iz Beograda i u rudničkom kraju prihvatio vođstvo."}
+
+      - id: l10-dsu-ko-sam-milos
+        vrsta: ko_sam
+        tezina: lako
+        pojmovi: [milos-obrenovic, obrenovici]
+        tragovi:
+          - "Turci su me postavili za kneza jedne nahije."
+          - "Smatrao sam da je buna iz 1814. preuranjena."
+          - "Na Cveti 1815. stao sam na čelo ustanka."
+        odgovori:
+          - {tekst: "Miloš Obrenović", tacan: true}
+          - {tekst: "Karađorđe", tacan: false, zasto: "On je izabran na Sretenje 1804, na zboru u Orašcu."}
+          - {tekst: "Jovan Obrenović", tacan: false, zasto: "Jovan je Milošev brat; opsedao je Čačak, ali nije bio vođa ustanka."}
+          - {tekst: "Hadži Prodan Gligorijević", tacan: false, zasto: "On je bunu iz 1814. podigao, a ne kritikovao."}
+        objasnjenje: To je Miloš Obrenović, knez Rudničke nahije i vođa Drugog srpskog ustanka.
+        iz_udzbenika: {strana: 121, odeljak: Drugi srpski ustanak, tekst: "Miloš Obrenović je predvodio ustanak podignut u Takovu na Cveti 1815."}
+
+      - id: l10-dsu-objasni-pocetak
+        vrsta: objasni
+        tezina: srednje
+        pojmovi: [drugi-srpski-ustanak, takovo, milos-obrenovic]
+        pitanje: "Ispričaj ukratko kako je počeo Drugi srpski ustanak: zašto, kada, gde i ko ga je vodio."
+        uzor: "Posle Hadži Prodanove bune Sulejman-paša je pojačao teror, pa su starešine shvatile da mu se ne može verovati i počele su da pripremaju ustanak. Miloš Obrenović se izvukao iz Beograda, stigao u rudnički kraj i prihvatio vođstvo. Ustanak je podignut u Takovu, na Cveti, 11/23. aprila 1815. godine."
+        ideje:
+          - "Uzrok je surova vlast i teror Sulejman-paše."
+          - "Vođstvo je prihvatio Miloš Obrenović."
+          - "Ustanak je podignut u Takovu."
+          - "Počeo je na Cveti, u aprilu 1815."
+        objasnjenje: Zbog Skopljakovog terora ustanak je podignut u Takovu na Cveti 1815, a predvodio ga je Miloš Obrenović.
+        osa: {naziv: "Drugi srpski ustanak", od: 1815, traka: dogadjaji}
+        iz_udzbenika: {strana: 121, odeljak: Drugi srpski ustanak, tekst: "Starešine su pripremile ustanak, a Miloš ga je poveo iz Takova na Cveti 1815."}
+
+  # ==========================================================================
+  - naslov: Tanasko Rajić i opsada Čačka
+    zadaci:
+      - id: l10-raj-izbor-opsadjivaci
+        vrsta: izbor
+        tezina: tesko
+        pojmovi: [cacak]
+        pitanje: "Ko je predvodio ustanike u opsadi Čačka?"
+        odgovori:
+          - {tekst: "Jovan Obrenović i Lazar Mutap", tacan: true}
+          - {tekst: "Hadži Prodan i Stanoje Glavaš", tacan: false, zasto: "Hadži Prodan je 1814. pobegao, a Glavaš je iste godine stradao u teroru."}
+          - {tekst: "Karađorđe i prota Mateja", tacan: false, zasto: "Oni su ličnosti Prvog ustanka; Karađorđe 1815. nije bio u Srbiji."}
+          - {tekst: "Imšir-paša i Skopljak", tacan: false, zasto: "Oni su bili na turskoj strani; Imšir-paša je branio grad."}
+        pomoc:
+          - "Jedan od njih je bio Milošev brat."
+          - "Isključi one koji su stradali ili otišli pre 1815, kao i one koji su bili na turskoj strani."
+          - "Iz lekcije: Miloševog brata zvali su Jovan."
+        objasnjenje: Čačak su opsedali Milošev brat Jovan i Lazar Mutap.
+        osa: {naziv: "Drugi srpski ustanak", od: 1815, traka: dogadjaji}
+        iz_udzbenika: {strana: 122, odeljak: "Svedočanstvo: Tanasko Rajić", tekst: "Grad su opsedali Milošev brat Jovan i Lazar Mutap."}
+
+      - id: l10-raj-izbor-branilac
+        vrsta: izbor
+        tezina: tesko
+        pojmovi: [cacak, sulejman-pasa-skopljak]
+        pitanje: "Ko je branio Čačak od ustanika?"
+        odgovori:
+          - {tekst: "Imšir-paša", tacan: true}
+          - {tekst: "Marašli Ali-paša", tacan: false, zasto: "On je bio rumelijski beglerbeg i sa Milošem je pregovarao kod Ćuprije."}
+          - {tekst: "Tanasko Rajić", tacan: false, zasto: "Rajić je bio ustanik; branio je srpske topove, a ne grad."}
+          - {tekst: "Bosanski paša", tacan: false, zasto: "On je spremao vojsku na Srbiju i tražio bezuslovnu predaju."}
+        pomoc:
+          - "Bio je izaslanik beogradskog vezira."
+          - "Isključi ustanike i one koji su došli tek na pregovore."
+          - "Iz lekcije: ime mu počinje slovom I."
+        objasnjenje: Čačak je branio Imšir-paša, izaslanik Sulejman-paše Skopljaka.
+        iz_udzbenika: {strana: 122, odeljak: "Svedočanstvo: Tanasko Rajić", tekst: "Grad je branio Skopljakov izaslanik Imšir-paša."}
+
+      - id: l10-raj-izbor-rajic-ranije
+        vrsta: izbor
+        tezina: lako
+        pojmovi: [tanasko-rajic, karadjordje]
+        pitanje: "Šta je Tanasko Rajić bio pre Drugog ustanka?"
+        odgovori:
+          - {tekst: "Karađorđev barjaktar", tacan: true}
+          - {tekst: "Knez Rudničke nahije", tacan: false, zasto: "Taj položaj je imao Miloš Obrenović."}
+          - {tekst: "Pisac i pesnik", tacan: false, zasto: "Pisac je bio Sima Milutinović Sarajlija, koji je zabeležio Rajićev podvig."}
+          - {tekst: "Popečitelj prosvete", tacan: false, zasto: "To je bio Dositej Obradović u vreme Prvog ustanka."}
+        pomoc:
+          - "Služio je uz vođu Prvog ustanka."
+          - "Barjak je drugo ime za zastavu."
+          - "Iz lekcije: nosio je zastavu voždu."
+        objasnjenje: Tanasko Rajić je bio barjaktar, odnosno zastavnik, kod Karađorđa.
+        iz_udzbenika: {strana: 122, odeljak: "Svedočanstvo: Tanasko Rajić", tekst: "Rajić je bio bivši Karađorđev barjaktar."}
+
+      - id: l10-raj-izbor-podvig-slika
+        vrsta: izbor
+        slika_u_pitanju: true
+        tezina: lako
+        pojmovi: [tanasko-rajic]
+        pitanje: "Na slici je borac sa sabljom u ruci kraj drvenog zaklona. Šta je Tanasko Rajić branio sam?"
+        odgovori:
+          - {tekst: "Srpske topove", tacan: true}
+          - {tekst: "Beogradsku tvrđavu", tacan: false, zasto: "U Beogradu je sedeo turski vezir; Rajić se borio kod Čačka."}
+          - {tekst: "Crkvu u Takovu", tacan: false, zasto: "U Takovu je ustanak počeo, ali se Rajićev podvig odigrao kod Čačka."}
+          - {tekst: "Most na Dunavu", tacan: false, zasto: "Borba je bila kraj Morave, u šancu, a ne na mostu."}
+        pomoc:
+          - "Zaklon od kolja i zemlje zove se šanac. Šta se u njega postavlja?"
+          - "Bilo je to vredno oružje koje nije hteo da prepusti neprijatelju."
+          - "Iz lekcije: takvo oružje ustanici su zaplenili kod Paleža."
+        objasnjenje: Kad su se ostali povukli, Rajić je ostao da brani srpske topove i kraj njih je poginuo.
+        iz_udzbenika: {strana: 122, odeljak: "Svedočanstvo: Tanasko Rajić", tekst: "Na slici Riharda Puhte iz 1862. prikazan je Rajić kako sa sabljom u ruci brani srpski položaj.", slika: 10-drugi-srpski-ustanak/05-tanasko-rajic-na-topu.jpg}
+
+      - id: l10-raj-tn-sam
+        vrsta: tacno_netacno
+        tezina: lako
+        pojmovi: [tanasko-rajic]
+        tvrdnja: "Kad je u šancu nastala panika, Tanasko Rajić se povukao zajedno sa ostalima."
+        tacno: false
+        ispravke:
+          - {tekst: "Rajić je jedini ostao na položaju.", tacan: true}
+          - {tekst: "Rajić se prvi povukao i pozvao ostale.", tacan: false, zasto: "Naprotiv, on je borce pozivao da ne beže."}
+          - {tekst: "Rajić se predao Imšir-paši.", tacan: false, zasto: "Nije se predao; poginuo je u borbi."}
+        pomoc:
+          - "Seti se zašto je baš on ostao upamćen."
+          - "Pozivao je druge da se ne povlače."
+          - "Iz lekcije: niko ga nije poslušao, ali on odluku nije promenio."
+        objasnjenje: Netačno — ostali su se povukli, a Rajić je sam ostao na položaju i poginuo.
+        iz_udzbenika: {strana: 122, odeljak: "Svedočanstvo: Tanasko Rajić", tekst: "Kad su ostali pobegli iz šanca, Rajić je jedini ostao."}
+
+      - id: l10-raj-dopuni-barjaktar
+        vrsta: dopuni
+        tezina: srednje
+        pojmovi: [tanasko-rajic, karadjordje]
+        pitanje: "Dopuni rečenicu."
+        tekst: "Čovek koji u vojsci nosi zastavu zove se {{barjaktar|zastavnik}}, a rov ili nasip iza kojeg se borci brane zove se {{šanac}}."
+        ponudjene: [barjaktar, šanac, vezir, kuluk]
+        pomoc:
+          - "Prva reč dolazi od reči barjak."
+          - "Kuluk je prinudni rad, a vezir visoki turski upravnik."
+          - "Iz lekcije: srpski položaji na obali Morave bili su šančevi."
+        objasnjenje: Barjaktar nosi zastavu, a šanac je utvrđen poljski položaj.
+        iz_udzbenika: {strana: 122, odeljak: "Svedočanstvo: Tanasko Rajić", tekst: "Bivši barjaktar Rajić ostao je u srpskom šancu na levoj obali Morave."}
+
+      - id: l10-raj-dopuni-opsada
+        vrsta: dopuni
+        tezina: lako
+        pojmovi: [cacak, boj-na-ljubicu]
+        pitanje: "Dopuni rečenicu o kraju opsade."
+        tekst: "Duga opsada grada {{Čačka|Čačak}} uspešno je završena posle boja na {{Ljubiću|Ljubić}}."
+        ponudjene: [Čačka, Ljubiću, Šapca, Mišaru, Dublju]
+        pomoc:
+          - "Grad je na Zapadnoj Moravi, a bojište tik uz njega."
+          - "Mišar je bitka iz Prvog ustanka."
+          - "Iz lekcije: Dublje je u Mačvi, daleko od ovog grada."
+        objasnjenje: Posle boja na Ljubiću ustanici su uspešno okončali dugu opsadu Čačka.
+        iz_udzbenika: {strana: 121, odeljak: Drugi srpski ustanak, tekst: "Opsada Čačka okončana je uspešno posle boja na Ljubiću."}
+
+      - id: l10-raj-tn-promenljiva
+        vrsta: tacno_netacno
+        tezina: lako
+        pojmovi: [cacak]
+        tvrdnja: "Ustanici su Čačak zauzeli prvog dana, bez ozbiljnog otpora."
+        tacno: false
+        ispravke:
+          - {tekst: "Opsada je bila duga, a uspeh neizvestan.", tacan: true}
+          - {tekst: "Ustanici nikada nisu ni pokušali da zauzmu grad.", tacan: false, zasto: "Pokušali su: grad su opsedali Jovan Obrenović i Lazar Mutap."}
+          - {tekst: "Grad su sami predali njegovi branioci pre opsade.", tacan: false, zasto: "Imšir-paša je grad branio, pa je opsada potrajala."}
+        pomoc:
+          - "Seti se turskog napada na srpske šančeve."
+          - "Tokom borbi jedan šanac je pao, a ipak su ustanici na kraju uspeli."
+          - "Iz lekcije: opsada je tekla sa promenljivom srećom."
+        objasnjenje: Netačno — opsada je bila duga i tekla je sa promenljivom srećom sve do boja na Ljubiću.
+        iz_udzbenika: {strana: 122, odeljak: "Svedočanstvo: Tanasko Rajić", tekst: "Opsada Čačka, jedan od ključnih događaja ustanka, tekla je sa promenljivom srećom."}
+
+      - id: l10-raj-izvor-sarajlija
+        vrsta: izvor
+        tezina: srednje
+        pojmovi: [tanasko-rajic, sima-milutinovic-sarajlija]
+        izvor:
+          autor: "Sima Milutinović Sarajlija"
+          naslov: "O pogibiji Tanaska Rajića (prepričano)"
+          tekst: "Kad je video da borci beže, Rajić ih je dozivao da stanu i podsećao ih koliko su im topovi potrebni. Niko ga nije poslušao. Tada je rekao da će on ostati kraj topova, pa je sam dočekao Turke, sa sabljom u jednoj i pištoljem u drugoj ruci, i poginuo."
+          napomena: "Prepričano prema odlomku u udžbeniku, str. 122."
+        pitanje: "Kako pisac gleda na Rajićev postupak?"
+        odgovori:
+          - {tekst: "Sa divljenjem, kao na junaštvo", tacan: true}
+          - {tekst: "Sa podsmehom, kao na ludost", tacan: false, zasto: "Pisac ističe hrabrost i vernost, a ne ruga se Rajiću."}
+          - {tekst: "Ravnodušno, kao na običnu vest", tacan: false, zasto: "Pisac prenosi reči i svaki pokret junaka — stalo mu je do utiska."}
+          - {tekst: "Sa osudom, kao na neposlušnost", tacan: false, zasto: "Neposlušni su bili oni koji su bežali; Rajić je ostao na dužnosti."}
+        pomoc:
+          - "Uporedi kako su opisani borci koji beže, a kako Rajić."
+          - "Obrati pažnju na to šta pisac bira da ispriča o poslednjim trenucima."
+          - "Iz lekcije: Rajićeva smrt je u ovom izvoru prikazana kao podvig."
+        objasnjenje: Sarajlija ističe Rajićevu hrabrost i vernost, pa njegov opis slavi junaka.
+        iz_udzbenika: {strana: 122, odeljak: "Svedočanstvo: Tanasko Rajić", tekst: "Sarajlija beleži da je Rajić pozivao borce da ostanu, a zatim sam poginuo braneći topove."}
+
+      - id: l10-raj-izvor-pouzdanost
+        vrsta: izvor
+        tezina: tesko
+        pojmovi: [tanasko-rajic, sima-milutinovic-sarajlija]
+        izvor:
+          autor: "Sima Milutinović Sarajlija"
+          naslov: "O istom događaju (prepričano)"
+          tekst: "Pisac navodi reči kojima je Rajić dozivao borce, a zatim i ono što je uzviknuo kad je ostao potpuno sam u šancu, neposredno pre nego što je poginuo."
+          napomena: "Prepričano prema odlomku u udžbeniku, str. 122."
+        pitanje: "Zašto istoričar treba da bude oprezan kad čita Rajićeve poslednje reči?"
+        odgovori:
+          - {tekst: "Jer ih je pisac mogao ulepšati ili sam sastaviti", tacan: true}
+          - {tekst: "Jer je Rajić ličnost iz narodne bajke", tacan: false, zasto: "Rajić je stvarna ličnost — Karađorđev barjaktar i ustanik."}
+          - {tekst: "Jer pisana svedočanstva nemaju nikakvu vrednost", tacan: false, zasto: "Pisana svedočanstva su važni izvori, samo ih treba proveravati."}
+          - {tekst: "Jer opsade Čačka u stvarnosti nije ni bilo", tacan: false, zasto: "Opsada je jedan od ključnih događaja Drugog ustanka."}
+        pomoc:
+          - "Ostao je sam u šancu. Ko je onda mogao tačno da čuje njegove reči?"
+          - "Pisac je i umetnik: želi da ostavi snažan utisak."
+          - "Iz lekcije: događaj je stvaran, ali je zapis delo pisca koji slavi junaka."
+        objasnjenje: Rajić je bio sam kad je poginuo, pa su mu poslednje reči verovatno oblikovali drugi. Događaj je stvaran, ali pojedinosti treba proveriti.
+        iz_udzbenika: {strana: 122, odeljak: "Svedočanstvo: Tanasko Rajić", tekst: "O Rajićevoj pogibiji govori zapis pisca Sime Milutinovića Sarajlije."}
+
+      - id: l10-raj-zakljuci-zasto-ostao
+        vrsta: zakljuci
+        tezina: srednje
+        pojmovi: [tanasko-rajic]
+        pitanje: "Zašto Rajić nije hteo da se povuče bez topova?"
+        odgovori:
+          - {tekst: "Topovi bi pali u ruke Turaka i okrenuli se protiv ustanika", tacan: true}
+          - {tekst: "Miloš mu je obećao da će topovi posle rata biti njegovi", tacan: false, zasto: "Takvo obećanje lekcija ne pominje; Rajić je mislio na zajedničku borbu."}
+          - {tekst: "Nadao se da će ga Turci zbog topova pustiti i nagraditi", tacan: false, zasto: "Rajić se borio protiv Turaka i nije pokušao da se nagodi."}
+          - {tekst: "Nije primetio da su ostali borci napustili šanac", tacan: false, zasto: "Primetio je: dozivao ih je da ne beže."}
+        pomoc:
+          - "Korak 1: Koliko je topova ustanicima bilo lako da nabave?"
+          - "Korak 2: Šta se dešava sa oružjem koje ostane na napuštenom položaju?"
+          - "Iz lekcije: Rajić je podsećao borce koliko su im topovi potrebni."
+        objasnjenje: Topovi su ustanicima bili retki i dragoceni, a napušteni bi ojačali protivnika.
+        iz_udzbenika: {strana: 122, odeljak: "Svedočanstvo: Tanasko Rajić", tekst: "Rajić je pozivao borce da ne ostave topove koji su im svuda potrebni."}
+
+      - id: l10-raj-lanac-sanac
+        vrsta: lanac
+        tezina: srednje
+        pojmovi: [tanasko-rajic, cacak]
+        karike:
+          - "Turci iz opsednutog Čačka napadaju srpske šančeve"
+          - "?"
+          - "Jedan šanac popušta, a kraj topova ostaje samo Rajić"
+        praznina: 1
+        odgovori:
+          - {tekst: "Među borcima nastaje panika i oni beže", tacan: true}
+          - {tekst: "Ustanici sklapaju primirje i odlaze kućama", tacan: false, zasto: "Primirja nije bilo; položaj je pao usred borbe."}
+          - {tekst: "Imšir-paša naređuje predaju grada", tacan: false, zasto: "Tada Turci napadaju, a grad je pao tek posle boja na Ljubiću."}
+        pomoc:
+          - "Zašto bi na položaju ostao samo jedan čovek?"
+          - "Traži se nešto što se dogodilo među borcima, a ne odluka komandanata."
+          - "Iz lekcije: Rajić je borce dozivao da se vrate."
+        objasnjenje: Turski napad je izazvao paniku, borci su pobegli i u šancu je ostao samo Rajić.
+        iz_udzbenika: {strana: 122, odeljak: "Svedočanstvo: Tanasko Rajić", tekst: "Jedan šanac je popustio zbog panike i bekstva boraca; ostao je samo Rajić."}
+
+      - id: l10-raj-ko-sam-rajic
+        vrsta: ko_sam
+        tezina: lako
+        pojmovi: [tanasko-rajic]
+        tragovi:
+          - "U Prvom ustanku nosio sam Karađorđevu zastavu."
+          - "Godine 1815. borio sam se kod Čačka."
+          - "Nisam ostavio topove ni kad su svi drugi pobegli."
+        odgovori:
+          - {tekst: "Tanasko Rajić", tacan: true}
+          - {tekst: "Lazar Mutap", tacan: false, zasto: "On je bio jedan od vođa opsade Čačka, a ne barjaktar koji je ostao sam u šancu."}
+          - {tekst: "Stevan Sinđelić", tacan: false, zasto: "On je junak boja na Čegru iz 1809, u Prvom ustanku."}
+          - {tekst: "Hajduk Veljko Petrović", tacan: false, zasto: "On je poginuo 1813. braneći Negotin."}
+        objasnjenje: To je Tanasko Rajić, Karađorđev barjaktar koji je poginuo braneći topove kod Čačka.
+        osa: {naziv: "Drugi srpski ustanak", od: 1815, traka: dogadjaji}
+        iz_udzbenika: {strana: 122, odeljak: "Svedočanstvo: Tanasko Rajić", tekst: "Bivši Karađorđev barjaktar Tanasko Rajić ostao je sam da čuva topove."}
+
+      - id: l10-raj-ko-sam-sarajlija
+        vrsta: ko_sam
+        tezina: srednje
+        pojmovi: [sima-milutinovic-sarajlija]
+        tragovi:
+          - "Moje oružje bilo je pero."
+          - "Zapisao sam kako je jedan borac dozivao druge da ne beže."
+          - "Bio sam pisac, a zvali su me Sarajlija."
+        odgovori:
+          - {tekst: "Sima Milutinović", tacan: true}
+          - {tekst: "Vuk Karadžić", tacan: false, zasto: "Vuk je zapisao Miloševe reči u Takovu, a ne Rajićev podvig."}
+          - {tekst: "Paja Jovanović", tacan: false, zasto: "On je slikar; njegovo delo je slika Takovski ustanak."}
+          - {tekst: "Rihard Puhta", tacan: false, zasto: "On je 1862. naslikao Rajića, a nije pisao o njemu."}
+        objasnjenje: To je pisac Sima Milutinović Sarajlija, koji je zabeležio pogibiju Tanaska Rajića.
+        iz_udzbenika: {strana: 122, odeljak: "Svedočanstvo: Tanasko Rajić", tekst: "Pisac Sima Milutinović Sarajlija zabeležio je događaj u šancu kod Čačka."}
+
+      - id: l10-raj-uporedi-rajic-sindjelic
+        vrsta: uporedi
+        tezina: tesko
+        pojmovi: [tanasko-rajic, prvi-srpski-ustanak, drugi-srpski-ustanak]
+        a: "Stevan Sinđelić"
+        b: "Tanasko Rajić"
+        pitanje: "Na koga se odnosi tvrdnja — na Sinđelića, na Rajića, na obojicu ili ni na jednog?"
+        tvrdnje:
+          - {tekst: "Poginuo je u Prvom srpskom ustanku.", odgovor: a, zasto: "Sinđelić je poginuo na Čegru 1809. godine."}
+          - {tekst: "Poginuo je u Drugom srpskom ustanku.", odgovor: b, zasto: "Rajić je poginuo 1815. tokom opsade Čačka."}
+          - {tekst: "Zapalio je barut u svom šancu.", odgovor: a, zasto: "Sinđelić je zapalio barut kad je video da je bitka izgubljena."}
+          - {tekst: "Ostao je da čuva topove.", odgovor: b, zasto: "Rajić nije hteo da topove prepusti Turcima."}
+          - {tekst: "Nije napustio položaj ni kad je bio u bezizlaznoj situaciji.", odgovor: oba, zasto: "Obojica su ostala na položaju i poginula."}
+          - {tekst: "Bio je vođa celog ustanka.", odgovor: nijedan, zasto: "Prvi ustanak je vodio Karađorđe, a Drugi Miloš Obrenović."}
+        pomoc:
+          - "Jedan je poginuo kod Niša, a drugi kod Čačka."
+          - "Razdvoj barut od topova."
+          - "Iz lekcija: Čegar je 1809, a opsada Čačka 1815. godine."
+        objasnjenje: Obojica su ostala na položaju do smrti — Sinđelić na Čegru 1809, a Rajić kod Čačka 1815.
+        iz_udzbenika: {strana: 122, odeljak: "Svedočanstvo: Tanasko Rajić", tekst: "Rajić je ostao sam u šancu da čuva topove i poginuo braneći ih."}
+
+      - id: l10-raj-objasni-podvig
+        vrsta: objasni
+        tezina: srednje
+        pojmovi: [tanasko-rajic]
+        pitanje: "Zašto je Tanasko Rajić odbio da se povuče i šta misliš o njegovom postupku?"
+        uzor: "Rajić je znao koliko su topovi važni ustanicima i nije hteo da ih prepusti Turcima. Pozivao je borce da ne beže, a kad ga niko nije poslušao, ostao je sam i poginuo braneći topove. Njegov postupak može da se vidi kao junaštvo i vernost zajedničkoj borbi, mada neko može reći da bi preživeo da se povukao."
+        ideje:
+          - "Topovi su bili važni za ustanike."
+          - "Nije hteo da ih prepusti neprijatelju."
+          - "Pozivao je druge da ostanu, ali je ostao sam."
+          - "Izneto je i obrazloženo sopstveno mišljenje o postupku."
+        objasnjenje: Rajić je ostao zbog topova, važnih za ustanak. Lično mišljenje može biti različito, ali treba da bude obrazloženo.
+        iz_udzbenika: {strana: 122, odeljak: "Svedočanstvo: Tanasko Rajić", tekst: "Udžbenik traži da se objasni zašto se Rajić nije povukao i da se iznese mišljenje o njegovom postupku."}
+
+  # ==========================================================================
+  - naslov: Sporazum i dvovlašće
+    zadaci:
+      - id: l10-spo-izbor-sa-kim
+        vrsta: izbor
+        tezina: lako
+        pojmovi: [marasli-ali-pasa, usmeni-sporazum, milos-obrenovic]
+        pitanje: "Sa kim je Miloš Obrenović sklopio sporazum u jesen 1815?"
+        odgovori:
+          - {tekst: "Sa Marašli Ali-pašom", tacan: true}
+          - {tekst: "Sa Sulejman-pašom Skopljakom", tacan: false, zasto: "Protiv njegove surove vlasti ustanak je i podignut."}
+          - {tekst: "Sa bosanskim pašom", tacan: false, zasto: "Bosanski paša je tražio bezuslovnu predaju, pa sa njim nije bilo dogovora."}
+          - {tekst: "Sa Imšir-pašom", tacan: false, zasto: "On je branio Čačak i nije odlučivao o miru."}
+        pomoc:
+          - "Bio je to visoki turski zapovednik spreman za pregovore."
+          - "Nije branio Čačak, nije bio vezir u Beogradu i nije tražio predaju."
+          - "Iz lekcije: bio je rumelijski beglerbeg."
+        objasnjenje: Miloš se dogovorio sa rumelijskim beglerbegom Marašli Ali-pašom.
+        osa: {naziv: "Sporazum Miloša i Marašli Ali-paše", od: 1815, traka: dogadjaji}
+        iz_udzbenika: {strana: 122, odeljak: Sporazum Miloša i Marašli Ali-paše, tekst: "Miloš se sastao sa rumelijskim beglerbegom Marašli Ali-pašom, spremnijim za pregovore."}
+
+      - id: l10-spo-datum-sporazum
+        vrsta: datum
+        tezina: lako
+        pojmovi: [usmeni-sporazum, marasli-ali-pasa]
+        dogadjaj: "Sporazum Miloša i Marašli Ali-paše"
+        pitanje: "Koje godine su se dogovorili Miloš i Marašli Ali-paša?"
+        godina: 1815
+        traka: dogadjaji
+        pomoc:
+          - "Miloš nije čekao: hteo je dogovor odmah posle pobeda."
+          - "Borbe su počele u proleće, a dogovor je postignut iste jeseni."
+          - "Iz lekcije: ustanak u Takovu podignut je u aprilu 1815."
+        objasnjenje: Sporazum je postignut u jesen 1815, iste godine kad je ustanak i počeo.
+        iz_udzbenika: {strana: 122, odeljak: Sporazum Miloša i Marašli Ali-paše, tekst: "Posle pobeda Miloš je želeo što brži sporazum i postigao ga je sa Marašli Ali-pašom."}
+
+      - id: l10-spo-izbor-mesto
+        vrsta: izbor
+        tezina: srednje
+        pojmovi: [marasli-ali-pasa, usmeni-sporazum]
+        pitanje: "Kod kog mesta se Miloš sastao sa Marašli Ali-pašom?"
+        odgovori:
+          - {tekst: "Kod Ćuprije", tacan: true}
+          - {tekst: "Kod Kladova", tacan: false, zasto: "Kladovo je bilo jedan od gradova u kojima je ostala osmanska vojska."}
+          - {tekst: "Kod Takova", tacan: false, zasto: "U Takovu je ustanak počeo, a pregovori su vođeni na drugom mestu."}
+          - {tekst: "Kod Obrenovca", tacan: false, zasto: "Kod Paleža, današnjeg Obrenovca, Miloš je izvojevao prvu pobedu."}
+        pomoc:
+          - "Mesto nije ni početak ustanka, ni jedno od bojišta iz ove lekcije."
+          - "U blizini je 1805. bio boj na Ivankovcu."
+          - "Iz lekcije: ime grada počinje slovom Ć."
+        objasnjenje: Miloš i Marašli Ali-paša sastali su se kod Ćuprije.
+        osa: {naziv: "Sporazum Miloša i Marašli Ali-paše", od: 1815, traka: dogadjaji}
+        iz_udzbenika: {strana: 122, odeljak: Sporazum Miloša i Marašli Ali-paše, tekst: "Miloš je požurio da se kod Ćuprije sastane sa Marašli Ali-pašom."}
+
+      - id: l10-spo-tn-pisani
+        vrsta: tacno_netacno
+        tezina: lako
+        pojmovi: [usmeni-sporazum]
+        tvrdnja: "Sporazum Miloša i Marašli Ali-paše bio je usmen."
+        tacno: true
+        pomoc:
+          - "Razmisli da li lekcija pominje neki potpisani dokument."
+          - "Dogovor se zasnivao na datoj reči."
+          - "Iz lekcije: Srbi su kasnije još dugo morali da se bore da svoja prava osiguraju."
+        objasnjenje: Tačno — dogovor je bio usmen, bez pisanog ugovora.
+        osa: {naziv: "Sporazum Miloša i Marašli Ali-paše", od: 1815, traka: dogadjaji}
+        iz_udzbenika: {strana: 122, odeljak: Sporazum Miloša i Marašli Ali-paše, tekst: "Usmenim sporazumom u Beogradskom pašaluku je uvedeno dvovlašće."}
+
+      - id: l10-spo-izbor-dvovlasce
+        vrsta: izbor
+        tezina: lako
+        pojmovi: [dvovlasce]
+        pitanje: "Šta znači da je u Beogradskom pašaluku uvedeno dvovlašće?"
+        odgovori:
+          - {tekst: "Uporedo su postojale turska i srpska vlast", tacan: true}
+          - {tekst: "Pašalukom su vladala dvojica turskih paša", tacan: false, zasto: "Jednu stranu vlasti činili su izabrani srpski knezovi."}
+          - {tekst: "Vlast su delili Miloš i Karađorđe", tacan: false, zasto: "Karađorđe 1815. nije bio u Srbiji; vlast su delili Srbi i Turci."}
+          - {tekst: "Vladali su zajedno sultan i ruski car", tacan: false, zasto: "Rusija nije upravljala pašalukom; Turci su se samo bojali rata sa njom."}
+        pomoc:
+          - "Rastavi reč na dva dela."
+          - "Ko je ostao u gradovima, a ko je odlučivao u nahijama?"
+          - "Iz lekcije: paša ostaje u Beogradu, a van gradova odlučuju knezovi."
+        objasnjenje: Dvovlašće znači da uporedo postoje dve vlasti — turska i srpska.
+        iz_udzbenika: {strana: 122, odeljak: Sporazum Miloša i Marašli Ali-paše, tekst: "U pašaluku je uvedeno dvovlašće: naporedo su postojale turska i srpska vlast."}
+
+      - id: l10-spo-izbor-kancelarija
+        vrsta: izbor
+        tezina: lako
+        pojmovi: [narodna-kancelarija]
+        pitanje: "Šta je bila Narodna kancelarija?"
+        odgovori:
+          - {tekst: "Srpsko upravno telo od 12 knezova", tacan: true}
+          - {tekst: "Turski sud za pobunjenu raju", tacan: false, zasto: "Bila je to srpska ustanova, dobijena sporazumom."}
+          - {tekst: "Škola za buduće srpske činovnike", tacan: false, zasto: "Ona je upravljala; škola za obrazovanje ljudi bila je Velika škola iz 1808."}
+          - {tekst: "Vlada sa šest ministarstava", tacan: false, zasto: "To je bio Praviteljstvujušči sovjet posle Karađorđeve reforme 1811."}
+        pomoc:
+          - "Reč narodna govori čija je to ustanova bila."
+          - "Činili su je knezovi i bavila se upravljanjem."
+          - "Iz lekcije: knezova je bilo koliko i meseci u godini."
+        objasnjenje: Narodna kancelarija je bila srpsko upravno telo sastavljeno od 12 knezova.
+        iz_udzbenika: {strana: 122, odeljak: Sporazum Miloša i Marašli Ali-paše, tekst: "Srbima je dopuštena Narodna kancelarija, upravno telo od 12 knezova."}
+
+      - id: l10-spo-dopuni-carski
+        vrsta: dopuni
+        tezina: srednje
+        pojmovi: [carski-gradovi, usmeni-sporazum]
+        pitanje: "Dopuni rečenicu brojem i rečju."
+        tekst: "Osmanska vojska je, pored Beograda, ostala u još {{pet|5}} gradova, koji su se zvali {{carski}} gradovi."
+        ponudjene: [pet, dvanaest, carski, slobodni]
+        pomoc:
+          - "Dvanaest je broj knezova u Narodnoj kancelariji."
+          - "Naziv gradova je u vezi sa carstvom kome su pripadali."
+          - "Iz lekcije: nabroj ih — Šabac, Smederevo, Kladovo, Užice i Soko."
+        objasnjenje: Osim u Beogradu, osmanska vojska je ostala u još pet carskih gradova.
+        iz_udzbenika: {strana: 122, odeljak: Sporazum Miloša i Marašli Ali-paše, tekst: "Osmanska vojska i muslimansko stanovništvo ostali su u još pet carskih gradova."}
+
+      - id: l10-spo-izbor-carski-gradovi
+        vrsta: izbor
+        tezina: tesko
+        pojmovi: [carski-gradovi]
+        pitanje: "Koji od ovih gradova su bili carski gradovi u kojima je ostala osmanska vojska? Označi sve tačne odgovore."
+        odgovori:
+          - {tekst: "Smederevo", tacan: true}
+          - {tekst: "Kladovo", tacan: true}
+          - {tekst: "Užice", tacan: true}
+          - {tekst: "Čačak", tacan: false, zasto: "Čačak su ustanici oslobodili posle duge opsade; nije među carskim gradovima."}
+          - {tekst: "Požarevac", tacan: false, zasto: "Požarevac se predao ustanicima i nije među carskim gradovima."}
+        pomoc:
+          - "Isključi gradove koje su ustanici zauzeli u borbama 1815."
+          - "Tačna su tri odgovora: dva grada su na Dunavu, a jedan na zapadu."
+          - "Iz lekcije: među carskim gradovima bili su i Šabac i Soko."
+        objasnjenje: Carski gradovi, pored Beograda, bili su Šabac, Smederevo, Kladovo, Užice i Soko.
+        iz_udzbenika: {strana: 122, odeljak: Sporazum Miloša i Marašli Ali-paše, tekst: "Osmanska vojska ostala je u Šapcu, Smederevu, Kladovu, Užicu i Sokolu."}
+
+      - id: l10-spo-tn-porez
+        vrsta: tacno_netacno
+        tezina: srednje
+        pojmovi: [porezi, nahija, dvovlasce]
+        tvrdnja: "Posle sporazuma porez od raje i dalje su skupljali turski činovnici."
+        tacno: false
+        ispravke:
+          - {tekst: "Porez su skupljali izabrani srpski knezovi.", tacan: true}
+          - {tekst: "Porez je potpuno ukinut.", tacan: false, zasto: "Porez se i dalje plaćao, samo se promenilo ko ga skuplja."}
+          - {tekst: "Porez su skupljali austrijski poslanici.", tacan: false, zasto: "Austrija nije učestvovala u upravljanju pašalukom."}
+        pomoc:
+          - "Ko je sada imao vlast u nahijama?"
+          - "Cilj je bio da se spreče zloupotrebe turskih činovnika."
+          - "Iz lekcije: van gradova upravljaju srpski predstavnici."
+        objasnjenje: Netačno — porez su skupljali izabrani srpski knezovi, bez mešanja turskih činovnika.
+        iz_udzbenika: {strana: 122, odeljak: Sporazum Miloša i Marašli Ali-paše, tekst: "Knezovi su od raje sami skupljali porez, bez mešanja i zloupotreba turskih činovnika."}
+
+      - id: l10-spo-uporedi-vlasti
+        vrsta: uporedi
+        tezina: srednje
+        pojmovi: [dvovlasce, nahija, carski-gradovi, narodna-kancelarija]
+        a: "Turska vlast"
+        b: "Srpska vlast"
+        pitanje: "Kako je vlast podeljena sporazumom iz 1815? Odredi na koga se odnosi tvrdnja."
+        tvrdnje:
+          - {tekst: "Njen predstavnik sedi u Beogradu kao paša.", odgovor: a, zasto: "U Beogradu je ostao turski paša."}
+          - {tekst: "Ima vojsku u carskim gradovima.", odgovor: a, zasto: "U carskim gradovima je ostala osmanska vojska."}
+          - {tekst: "Upravlja nahijama van gradova.", odgovor: b, zasto: "Vlast u nahijama dobili su izabrani srpski knezovi."}
+          - {tekst: "Skuplja porez od raje.", odgovor: b, zasto: "Porez su skupljali srpski knezovi, bez mešanja turskih činovnika."}
+          - {tekst: "Ima Narodnu kancelariju.", odgovor: b, zasto: "Narodna kancelarija je bila srpsko upravno telo."}
+          - {tekst: "Postoji u Beogradskom pašaluku.", odgovor: oba, zasto: "Zato se i kaže dvovlašće: obe vlasti su postojale naporedo."}
+        pomoc:
+          - "Zamisli dva prostora: gradove i sela u nahijama."
+          - "Gde je ostala vojska, a gde su upravljali izabrani ljudi?"
+          - "Iz lekcije: knezovi su skupljali porez, a paša je ostao u Beogradu."
+        objasnjenje: Turci su zadržali pašu i vojsku u gradovima, a Srbi su upravljali nahijama, skupljali porez i imali Narodnu kancelariju.
+        iz_udzbenika: {strana: 122, odeljak: Sporazum Miloša i Marašli Ali-paše, tekst: "Paša i vojska ostaju u gradovima, a van njih vlast imaju izabrani srpski knezovi."}
+
+      - id: l10-spo-izbor-bosanski
+        vrsta: izbor
+        tezina: srednje
+        pojmovi: [milos-obrenovic, marasli-ali-pasa]
+        pitanje: "Zašto Miloš nije mogao da se dogovori sa bosanskim pašom?"
+        odgovori:
+          - {tekst: "Tražio je od Srba bezuslovnu predaju", tacan: true}
+          - {tekst: "Odbio je da dođe u Srbiju", tacan: false, zasto: "Naprotiv, turske vojske su se spremale da krenu na Srbiju."}
+          - {tekst: "Bio je saveznik Rusije", tacan: false, zasto: "Bosanski paša je bio turski zapovednik, a Turci su se bojali rata sa Rusijom."}
+          - {tekst: "Već je bio poražen na Mišaru", tacan: false, zasto: "Boj na Mišaru bio je 1806, u Prvom ustanku."}
+        pomoc:
+          - "Bio je ratoboran i nije nudio nikakav dogovor."
+          - "Šta traži onaj ko ne želi da pregovara o uslovima?"
+          - "Iz lekcije: Miloš je zato izabrao drugog zapovednika, spremnijeg na razgovor."
+        objasnjenje: Bosanski paša je tražio bezuslovnu predaju, pa je Miloš potražio Marašli Ali-pašu.
+        iz_udzbenika: {strana: 122, odeljak: Sporazum Miloša i Marašli Ali-paše, tekst: "Ratoborni bosanski paša tražio je od Srba bezuslovnu predaju."}
+
+      - id: l10-spo-izbor-turski-interes
+        vrsta: izbor
+        tezina: lako
+        pojmovi: [rusija, usmeni-sporazum]
+        pitanje: "Čega su se Turci plašili, pa im je mir u pašaluku odgovarao?"
+        odgovori:
+          - {tekst: "Novog rata sa Rusijom", tacan: true}
+          - {tekst: "Napada Napoleona na Beograd", tacan: false, zasto: "Lekcija ne pominje takvu opasnost; Napoleon nije ratovao u Srbiji."}
+          - {tekst: "Povratka dahija na vlast", tacan: false, zasto: "Dahije su uklonjene još 1804, na početku Prvog ustanka."}
+          - {tekst: "Ustanka u samoj Austriji", tacan: false, zasto: "Austrija je druga država i njeni nemiri ne bi terali Turke na sporazum."}
+        pomoc:
+          - "Traži veliku silu sa kojom su Turci već ratovali u vreme Prvog ustanka."
+          - "Ta sila je bila saveznik srpskih ustanika od 1806."
+          - "Iz lekcije: sa njom je 1812. sklopljen Bukureški mir."
+        objasnjenje: Turci su strepeli od novog rata sa Rusijom, pa im je bilo u interesu da smire pašaluk.
+        osa: {naziv: "Sporazum Miloša i Marašli Ali-paše", od: 1815, traka: dogadjaji}
+        iz_udzbenika: {strana: 122, odeljak: Sporazum Miloša i Marašli Ali-paše, tekst: "Turci su se pribojavali novog rata sa Rusijom, pa im je mir u pašaluku bio u interesu."}
+
+      - id: l10-spo-zakljuci-zasto-zuri
+        vrsta: zakljuci
+        tezina: srednje
+        pojmovi: [milos-obrenovic, usmeni-sporazum]
+        pitanje: "Miloš je nizao pobede, a ipak je žurio da pregovara. Zašto je to bilo mudro?"
+        odgovori:
+          - {tekst: "Pretile su dve velike vojske, a iz pobede se bolje pregovara", tacan: true}
+          - {tekst: "Ustanici su već oslobodili sve gradove, pa nije bilo za šta da se bore", tacan: false, zasto: "Beograd i još pet gradova ostali su pod osmanskom vojskom."}
+          - {tekst: "Želeo je da vlast u pašaluku ponovo dobije Sulejman-paša", tacan: false, zasto: "Ustanak je i podignut protiv njegove vlasti."}
+          - {tekst: "Ruski car mu je naredio da odmah prekine sve borbe", tacan: false, zasto: "Lekcija ne govori o takvoj naredbi; Miloš je sam procenio trenutak."}
+        pomoc:
+          - "Korak 1: Šta se spremalo na granicama pašaluka?"
+          - "Korak 2: Kada možeš više da tražiš: dok pobeđuješ ili pošto izgubiš?"
+          - "Iz lekcije: Prvi ustanak je 1813. propao pred velikim turskim napadom."
+        objasnjenje: Miloš je hteo da iskoristi pobede pre nego što stignu dve velike turske vojske.
+        osa: {naziv: "Sporazum Miloša i Marašli Ali-paše", od: 1815, traka: dogadjaji}
+        iz_udzbenika: {strana: 122, odeljak: Sporazum Miloša i Marašli Ali-paše, tekst: "Na Srbiju su se spremale dve velike turske vojske, pa je Miloš posle pobeda želeo brz sporazum."}
+
+      - id: l10-spo-zakljuci-milost
+        vrsta: zakljuci
+        tezina: srednje
+        pojmovi: [milos-obrenovic]
+        pitanje: "Miloš je javno pokazivao milost prema poraženima, naročito civilima. Kako mu je to moglo pomoći?"
+        odgovori:
+          - {tekst: "Ostavio je otvorena vrata za dogovor sa Turcima", tacan: true}
+          - {tekst: "Naveo je Turke da odmah napuste Beograd", tacan: false, zasto: "Turski paša je i posle sporazuma ostao u Beogradu."}
+          - {tekst: "Privukao je bosanskog pašu na svoju stranu", tacan: false, zasto: "Bosanski paša je i dalje tražio bezuslovnu predaju."}
+          - {tekst: "Pokazao je da ustanici ne umeju da ratuju", tacan: false, zasto: "Ustanici su imali desetak pobeda, a milost pokazuje pobednik."}
+        pomoc:
+          - "Korak 1: Sa kim će Miloš uskoro sesti da pregovara?"
+          - "Korak 2: Da li je lakše dogovoriti se sa nekim ko je bio surov ili sa nekim ko je bio uzdržan?"
+          - "Iz lekcije: Miloš je hteo sporazum, a ne rat do uništenja."
+        objasnjenje: Milost prema poraženima smanjivala je mržnju i olakšavala pregovore koje je Miloš želeo.
+        iz_udzbenika: {strana: 122, odeljak: Sporazum Miloša i Marašli Ali-paše, tekst: "Miloš je javno pokazivao milost prema poraženim Turcima, posebno prema civilima."}
+
+      - id: l10-spo-lanac-izbor-pregovaraca
+        vrsta: lanac
+        tezina: srednje
+        pojmovi: [marasli-ali-pasa, usmeni-sporazum, dvovlasce]
+        karike:
+          - "Bosanski paša traži bezuslovnu predaju"
+          - "?"
+          - "Postignut je usmeni sporazum"
+          - "U pašaluku nastaje dvovlašće"
+        praznina: 1
+        odgovori:
+          - {tekst: "Miloš se sastaje sa Marašli Ali-pašom", tacan: true}
+          - {tekst: "Miloš prihvata uslove bosanskog paše", tacan: false, zasto: "Posle bezuslovne predaje Srbi ne bi dobili svoj deo vlasti."}
+          - {tekst: "Ustanici prenose rat u Bosnu", tacan: false, zasto: "Borbe se 1815. nisu vodile van Beogradskog pašaluka."}
+          - {tekst: "Karađorđe obnavlja Praviteljstvujušči sovjet", tacan: false, zasto: "Sovjet pripada Prvom ustanku, a Karađorđe 1815. nije bio u Srbiji."}
+        pomoc:
+          - "Da bi dogovora bilo, trebalo je naći drugog sagovornika."
+          - "Dve turske vojske imale su različite zapovednike."
+          - "Iz lekcije: sastanak je bio kod Ćuprije."
+        objasnjenje: Pošto bosanski paša nije hteo dogovor, Miloš se sastao sa Marašli Ali-pašom i postigao usmeni sporazum.
+        osa: {naziv: "Sporazum Miloša i Marašli Ali-paše", od: 1815, traka: dogadjaji}
+        iz_udzbenika: {strana: 122, odeljak: Sporazum Miloša i Marašli Ali-paše, tekst: "Miloš nije mogao da se sporazume sa bosanskim pašom, pa se sastao sa Marašli Ali-pašom."}
+
+      - id: l10-spo-izvor-dogovor
+        vrsta: izvor
+        tezina: tesko
+        pojmovi: [usmeni-sporazum, dvovlasce, autonomija]
+        izvor:
+          autor: "Zamišljeno pismo srpskog kneza"
+          naslov: "Vesti posle dogovora (tekst napisan za vežbu)"
+          tekst: "Paša ostaje u Beogradu, ali kod nas u nahiju njegovi ljudi više ne dolaze po porez. Skupljamo ga sami. Izabrali su i ljude za Kancelariju. Ipak, brinem: sve je dogovoreno rečju, a papira nemamo."
+          napomena: "Ovo nije pravi istorijski izvor. Napisano je prema podacima iz lekcije; udžbenik, str. 122."
+        pitanje: "Zbog čega je knez zabrinut?"
+        odgovori:
+          - {tekst: "Obećana prava nisu potvrđena pisanim aktom", tacan: true}
+          - {tekst: "Turski činovnici opet dolaze po porez", tacan: false, zasto: "On piše suprotno: porez sada skupljaju Srbi."}
+          - {tekst: "Paša je napustio Beograd bez dogovora", tacan: false, zasto: "U pismu piše da paša ostaje u Beogradu."}
+          - {tekst: "Srbi nemaju svoje ljude u upravi", tacan: false, zasto: "Imaju ih: pominje se Kancelarija i samostalno skupljanje poreza."}
+        pomoc:
+          - "Pročitaj još jednom poslednju rečenicu."
+          - "Šta se može desiti ako druga strana kaže da se dogovora ne seća?"
+          - "Iz lekcije: posle ovog dogovora počinje duga borba da se prava osiguraju."
+        objasnjenje: Usmeni dogovor je lako prekršiti, pa su Srbi još dugo morali da se bore za sigurnu autonomiju.
+        iz_udzbenika: {strana: 122, odeljak: Sporazum Miloša i Marašli Ali-paše, tekst: "Dogovor je bio usmen, a posle njega počinje duga borba da se obezbedi autonomija Srbije."}
+
+      - id: l10-spo-dopuni-autonomija
+        vrsta: dopuni
+        tezina: tesko
+        pojmovi: [autonomija, usmeni-sporazum]
+        pitanje: "Dopuni rečenicu o tome šta je usledilo posle sporazuma."
+        tekst: "Sporazumom iz 1815. završen je Drugi srpski ustanak i počela je duga borba za {{autonomiju|samoupravu}} Srbije."
+        pomoc:
+          - "To nije potpuna nezavisnost, jer Srbija ostaje u okviru Osmanskog carstva."
+          - "Reč znači pravo naroda ili oblasti da samostalno uređuje svoje unutrašnje poslove."
+          - "Iz lekcije: strana reč za samoupravu."
+        objasnjenje: Posle sporazuma Srbi su počeli dugu borbu za autonomiju, to jest samoupravu.
+        iz_udzbenika: {strana: 122, odeljak: Sporazum Miloša i Marašli Ali-paše, tekst: "Posle sporazuma počela je duga borba za obezbeđivanje autonomije i širenje srpskih prava."}
+
+      - id: l10-spo-izbor-karta-plavi
+        vrsta: izbor
+        slika_u_pitanju: true
+        tezina: tesko
+        pojmovi: [carski-gradovi]
+        pitanje: "Plavim tačkama na karti označeni su gradovi koje je osmanska vojska napustila 1867. Koja dva carska grada nisu tako označena?"
+        odgovori:
+          - {tekst: "Užice i Soko", tacan: true}
+          - {tekst: "Šabac i Kladovo", tacan: false, zasto: "Oba grada na karti imaju plavu tačku."}
+          - {tekst: "Smederevo i Užice", tacan: false, zasto: "Užice nema plavu tačku, ali Smederevo je ima."}
+          - {tekst: "Beograd i Soko", tacan: false, zasto: "Soko nema plavu tačku, ali Beograd je ima."}
+        pomoc:
+          - "Prvo se seti svih gradova u kojima je 1815. ostala osmanska vojska."
+          - "Zatim proveri na karti svaki od njih: plava ili bela tačka?"
+          - "Iz lekcije: carski gradovi su Beograd, Šabac, Smederevo, Kladovo, Užice i Soko."
+        objasnjenje: Plavu tačku imaju Beograd, Šabac, Smederevo i Kladovo, a Užice i Soko je nemaju.
+        iz_udzbenika: {strana: 120, odeljak: Karta Drugog srpskog ustanka, tekst: "Plavim tačkama su na karti označeni gradovi koje je osmanska vojska napustila 1867.", slika: 10-drugi-srpski-ustanak/01-karta-drugog-srpskog-ustanka.jpg}
+
+      - id: l10-spo-ko-sam-marasli
+        vrsta: ko_sam
+        tezina: lako
+        pojmovi: [marasli-ali-pasa]
+        tragovi:
+          - "Bio sam rumelijski beglerbeg."
+          - "Više mi je odgovarao razgovor nego rat."
+          - "Kod Ćuprije sam se sastao sa Milošem."
+        odgovori:
+          - {tekst: "Marašli Ali-paša", tacan: true}
+          - {tekst: "Sulejman-paša Skopljak", tacan: false, zasto: "On je bio beogradski vezir poznat po surovoj vlasti."}
+          - {tekst: "Imšir-paša", tacan: false, zasto: "On je bio vezirov izaslanik u opsednutom Čačku."}
+          - {tekst: "Selim III", tacan: false, zasto: "On je bio sultan do 1807. godine."}
+        objasnjenje: To je Marašli Ali-paša, sa kojim je Miloš postigao usmeni sporazum.
+        iz_udzbenika: {strana: 122, odeljak: Sporazum Miloša i Marašli Ali-paše, tekst: "Rumelijski beglerbeg Marašli Ali-paša bio je spremniji za pregovore od bosanskog paše."}
+
+      - id: l10-spo-objasni-dvovlasce
+        vrsta: objasni
+        tezina: srednje
+        pojmovi: [dvovlasce, carski-gradovi, narodna-kancelarija, nahija]
+        pitanje: "Objasni kako je izgledalo dvovlašće u Beogradskom pašaluku posle 1815."
+        uzor: "Dvovlašće znači da su naporedo postojale turska i srpska vlast. Turski paša je ostao u Beogradu, a osmanska vojska i muslimansko stanovništvo u još pet carskih gradova. Van gradova, u nahijama, vlast su imali izabrani srpski knezovi, koji su sami skupljali porez. Srbi su imali i Narodnu kancelariju od 12 knezova."
+        ideje:
+          - "Naporedo postoje turska i srpska vlast."
+          - "Paša i osmanska vojska ostaju u gradovima."
+          - "U nahijama vlast imaju izabrani srpski knezovi."
+          - "Knezovi sami skupljaju porez."
+          - "Srbi imaju Narodnu kancelariju."
+        objasnjenje: Turci su zadržali gradove, a Srbi su dobili upravu u nahijama, skupljanje poreza i Narodnu kancelariju.
+        osa: {naziv: "Sporazum Miloša i Marašli Ali-paše", od: 1815, traka: dogadjaji}
+        iz_udzbenika: {strana: 122, odeljak: Sporazum Miloša i Marašli Ali-paše, tekst: "Dvovlašće: turski paša u Beogradu i vojska u gradovima, a u nahijama vlast izabranih srpskih knezova."}
+
+  # ==========================================================================
+  - naslov: Poređenje ustanaka i povezivanje
+    zadaci:
+      - id: l10-por-uporedi-ustanci
+        vrsta: uporedi
+        tezina: lako
+        pojmovi: [prvi-srpski-ustanak, drugi-srpski-ustanak]
+        a: "Prvi srpski ustanak"
+        b: "Drugi srpski ustanak"
+        pitanje: "Na koji ustanak se odnosi tvrdnja — na Prvi, na Drugi, na oba ili ni na jedan?"
+        tvrdnje:
+          - {tekst: "Podignut je u Orašcu.", odgovor: a, zasto: "U Orašcu je 1804. podignut Prvi ustanak."}
+          - {tekst: "Podignut je u Takovu.", odgovor: b, zasto: "U Takovu je 1815. podignut Drugi ustanak."}
+          - {tekst: "Počeo je na Sretenje.", odgovor: a, zasto: "Na Sretenje je počeo Prvi, a na Cveti Drugi ustanak."}
+          - {tekst: "Predvodio ga je Miloš Obrenović.", odgovor: b, zasto: "Prvi ustanak je vodio Karađorđe, a Drugi Miloš."}
+          - {tekst: "Bio je otpor turskom nasilju.", odgovor: oba, zasto: "Prvi je izazvao zulum dahija, a Drugi teror Sulejman-paše."}
+          - {tekst: "Podignut je u Beču.", odgovor: nijedan, zasto: "Oba ustanka su podignuta u Beogradskom pašaluku."}
+        pomoc:
+          - "Za svaki ustanak prvo zapiši godinu, mesto i vođu."
+          - "Jedan je počeo u februaru, a drugi u aprilu."
+          - "Iz lekcija: 1804 — Karađorđe; 1815 — Miloš."
+        objasnjenje: Prvi ustanak su obeležili Orašac, Sretenje i Karađorđe, a Drugi Takovo, Cveti i Miloš. Oba su bila odgovor na nasilje.
+        iz_udzbenika: {strana: 121, odeljak: Drugi srpski ustanak, tekst: "Drugi ustanak je podignut u Takovu na Cveti, a po načinu borbe ličio je na Prvi."}
+
+      - id: l10-por-uporedi-tok
+        vrsta: uporedi
+        tezina: tesko
+        pojmovi: [prvi-srpski-ustanak, drugi-srpski-ustanak, usmeni-sporazum]
+        a: "Prvi srpski ustanak"
+        b: "Drugi srpski ustanak"
+        pitanje: "Uporedi tok i završetak ustanaka. Na koji se odnosi tvrdnja?"
+        tvrdnje:
+          - {tekst: "Trajao je devet godina.", odgovor: a, zasto: "Prvi ustanak je trajao od 1804. do 1813. godine."}
+          - {tekst: "Borbe su se širile i van pašaluka.", odgovor: a, zasto: "U Prvom ustanku se ratovalo i van pašaluka, a u Drugom nije."}
+          - {tekst: "Ustanici su opsedali gradove i utvrđenja.", odgovor: oba, zasto: "Način ratovanja bio je sličan u oba ustanka."}
+          - {tekst: "Završio se sporazumom sa Turcima.", odgovor: b, zasto: "Drugi se završio usmenim sporazumom, a Prvi vojnim slomom."}
+          - {tekst: "Završio se vojnim porazom.", odgovor: a, zasto: "Prvi ustanak je ugušen 1813. godine."}
+          - {tekst: "Doneo je Srbiji punu nezavisnost.", odgovor: nijedan, zasto: "Posle Prvog je vraćena turska vlast, a posle Drugog je nastalo dvovlašće."}
+        pomoc:
+          - "Uporedi godine početka i kraja."
+          - "Jedan vođa je odmah posle pobeda tražio dogovor."
+          - "Iz lekcije: Drugi ustanak se nije širio van pašaluka."
+        objasnjenje: Prvi ustanak je bio dug, širio se i vojno je propao. Drugi je bio kratak, ostao u pašaluku i završio se sporazumom.
+        iz_udzbenika: {strana: 122, odeljak: Sporazum Miloša i Marašli Ali-paše, tekst: "Za razliku od Prvog ustanka, borbe se nisu vodile van pašaluka, a završene su sporazumom."}
+
+      - id: l10-por-uporedi-vodje
+        vrsta: uporedi
+        tezina: srednje
+        pojmovi: [karadjordje, milos-obrenovic, obrenovici]
+        a: "Karađorđe"
+        b: "Miloš Obrenović"
+        pitanje: "Na koga se odnosi tvrdnja — na Karađorđa, na Miloša, na obojicu ili ni na jednog?"
+        tvrdnje:
+          - {tekst: "Izabran je za vođu na zboru u Orašcu.", odgovor: a, zasto: "U Orašcu je 1804. izabran Karađorđe."}
+          - {tekst: "Posle sloma 1813. ostao je u pašaluku.", odgovor: b, zasto: "Miloš je ostao, a Karađorđe je prešao u Austriju."}
+          - {tekst: "Učestvovao je u Prvom ustanku.", odgovor: oba, zasto: "Karađorđe je bio vođa, a Miloš jedan od vojvoda."}
+          - {tekst: "Dogovorio se sa Marašli Ali-pašom.", odgovor: b, zasto: "Sporazum iz 1815. postigao je Miloš."}
+          - {tekst: "Slabije se snalazio u diplomatiji.", odgovor: a, zasto: "Karađorđe je bio odličan vojskovođa, ali slabiji diplomata; Miloš je umeo da pregovara."}
+          - {tekst: "Osnivač je dinastije Nemanjića.", odgovor: nijedan, zasto: "Od njih potiču Karađorđevići i Obrenovići, a Nemanjići su srednjovekovna dinastija."}
+        pomoc:
+          - "Jedan je vođa iz 1804, a drugi iz 1815."
+          - "Ko je postao knez Rudničke nahije?"
+          - "Iz lekcija: posle 1813. jedan je otišao u Austriju, a drugi nije."
+        objasnjenje: Karađorđe je bio vođa Prvog, a Miloš Drugog ustanka; Miloš je više polagao na pregovore.
+        iz_udzbenika: {strana: 120, odeljak: Obnova turske vlasti, tekst: "Miloš je posle sloma ostao u pašaluku i bio najugledniji među preostalim starešinama."}
+
+      - id: l10-por-datum-prvi
+        vrsta: datum
+        tezina: lako
+        pojmovi: [prvi-srpski-ustanak]
+        dogadjaj: "Prvi srpski ustanak"
+        pitanje: "Od koje do koje godine je trajao Prvi srpski ustanak?"
+        od: 1804
+        do: 1813
+        traka: dogadjaji
+        pomoc:
+          - "Počeo je zborom u Orašcu, posle Seče knezova."
+          - "Trajao je devet godina, a turska vlast je obnovljena dve godine pre Takovskog ustanka."
+          - "Iz lekcije: počeo je početkom 1804. godine."
+        objasnjenje: Prvi srpski ustanak trajao je od 1804. do 1813. godine.
+        iz_udzbenika: {strana: 120, odeljak: Obnova turske vlasti, tekst: "Turska vlast je obnovljena posle gušenja Prvog srpskog ustanka u jesen 1813."}
+
+      - id: l10-por-datum-sest-nahija
+        vrsta: datum
+        tezina: srednje
+        slika_u_pitanju: true
+        pojmovi: [nahija, beogradski-pasaluk]
+        dogadjaj: "Hatišerif o šest nahija"
+        pitanje: "Svetlijom bojom na karti je prikazano šest nahija. Koje godine su pripojene Srbiji?"
+        godina: 1833
+        traka: dogadjaji
+        pomoc:
+          - "Odgovor možeš da nađeš u legendi karte."
+          - "Bilo je to 18 godina posle početka Drugog ustanka."
+          - "Iz lekcije: posle 1815. teče duga borba za prava, a nahije su dobijene u četvrtoj deceniji XIX veka."
+        objasnjenje: Šest nahija pripojeno je Srbiji 1833. godine, u vreme pregovaranja posle Drugog ustanka.
+        iz_udzbenika: {strana: 120, odeljak: Karta Drugog srpskog ustanka, tekst: "Svetlijom bojom je na karti prikazano šest nahija priključenih Srbiji 1833.", slika: 10-drugi-srpski-ustanak/01-karta-drugog-srpskog-ustanka.jpg}
+
+      - id: l10-por-poredjaj-ustanci
+        vrsta: poredjaj
+        tezina: lako
+        pojmovi: [prvi-srpski-ustanak, hadzi-prodanova-buna, drugi-srpski-ustanak]
+        pitanje: "Poređaj događaje od najranijeg do najkasnijeg."
+        stavke:
+          - {tekst: "Zbor u Orašcu", godina: 1804, naziv: "Zbor u Orašcu", traka: dogadjaji}
+          - {tekst: "Slom Prvog srpskog ustanka", godina: 1813, naziv: "Slom Prvog srpskog ustanka", traka: dogadjaji}
+          - {tekst: "Hadži Prodanova buna", godina: 1814, naziv: "Hadži Prodanova buna", traka: dogadjaji}
+          - {tekst: "Ustanak u Takovu", godina: 1815, naziv: "Drugi srpski ustanak", traka: dogadjaji}
+        pomoc:
+          - "Prvo dolazi događaj na kome je izabran Karađorđe."
+          - "Buna je izbila između dva ustanka."
+          - "Iz lekcije: 1804, 1813, 1814, 1815."
+        objasnjenje: Zbor u Orašcu (1804) → slom Prvog ustanka (1813) → Hadži Prodanova buna (1814) → Takovo (1815).
+        iz_udzbenika: {strana: 121, odeljak: Drugi srpski ustanak, tekst: "Posle sloma Prvog ustanka i bune iz 1814. podignut je Drugi srpski ustanak u Takovu."}
+
+      - id: l10-por-poredjaj-posledice
+        vrsta: poredjaj
+        tezina: tesko
+        pojmovi: [srpska-revolucija, usmeni-sporazum, autonomija]
+        pitanje: "Poređaj događaje iz Srpske revolucije od najranijeg do najkasnijeg."
+        stavke:
+          - {tekst: "Seča knezova", godina: 1804, naziv: "Seča knezova", traka: dogadjaji}
+          - {tekst: "Hadži Prodan diže bunu kod Čačka", godina: 1814, naziv: "Hadži Prodanova buna", traka: dogadjaji}
+          - {tekst: "Usmeni sporazum i početak dvovlašća", godina: 1815, naziv: "Sporazum Miloša i Marašli Ali-paše", traka: dogadjaji}
+          - {tekst: "Šest nahija pripojeno Srbiji", godina: 1833, naziv: "Hatišerif o šest nahija", traka: dogadjaji}
+        pomoc:
+          - "Povod za Prvi ustanak mora biti na početku."
+          - "Pripajanje novih oblasti moglo je da dođe tek posle dogovora sa Turcima."
+          - "Iz lekcije: sporazum je iz 1815, a nahije su pripojene mnogo kasnije."
+        objasnjenje: Seča knezova (1804) → Hadži Prodanova buna (1814) → sporazum (1815) → šest nahija (1833).
+        iz_udzbenika: {strana: 122, odeljak: Sporazum Miloša i Marašli Ali-paše, tekst: "Sporazumom je počela duga borba za autonomiju i proširenje prava."}
+
+      - id: l10-por-poredjaj-milos
+        vrsta: poredjaj
+        tezina: srednje
+        pojmovi: [milos-obrenovic, hadzi-prodanova-buna, usmeni-sporazum]
+        pitanje: "Poređaj događaje iz života Miloša Obrenovića."
+        stavke:
+          - {tekst: "Posle sloma ustanka ostaje u pašaluku", godina: 1813}
+          - {tekst: "Odbija da se pridruži Hadži Prodanu", godina: 1814}
+          - {tekst: "U Takovu staje na čelo ustanka", godina: 1815, naziv: "Drugi srpski ustanak", traka: dogadjaji}
+          - {tekst: "Dogovara se sa Marašli Ali-pašom", godina: 1815, naziv: "Sporazum Miloša i Marašli Ali-paše", traka: dogadjaji}
+        pomoc:
+          - "Počni od onoga što se dogodilo kad je Prvi ustanak ugušen."
+          - "Dogovor dolazi posle borbe, a ustanak posle bune."
+          - "Iz lekcije: ustanak je počeo u proleće, a dogovor je postignut u jesen iste godine."
+        objasnjenje: Ostaje u pašaluku (1813) → odbija bunu (1814) → vodi ustanak (proleće 1815) → sporazum (jesen 1815).
+        iz_udzbenika: {strana: 121, odeljak: Drugi srpski ustanak, tekst: "Miloš, koji je ostao u pašaluku, nije prišao buni 1814, ali je 1815. poveo ustanak i sklopio sporazum."}
+
+      - id: l10-por-izbor-razlika
+        vrsta: izbor
+        tezina: srednje
+        pojmovi: [prvi-srpski-ustanak, drugi-srpski-ustanak, beogradski-pasaluk]
+        pitanje: "Po čemu se ratovanje u Drugom ustanku razlikovalo od onog u Prvom?"
+        odgovori:
+          - {tekst: "Nije se širilo van Beogradskog pašaluka", tacan: true}
+          - {tekst: "Ustanici nisu opsedali nijedan grad", tacan: false, zasto: "Opsedali su gradove i 1815, na primer Čačak."}
+          - {tekst: "Ruska vojska je vodila sve borbe", tacan: false, zasto: "Borbe Drugog ustanka vodili su srpski ustanici pod Milošem."}
+          - {tekst: "Trajalo je mnogo duže od Prvog", tacan: false, zasto: "Prvi je trajao devet godina, a borbe Drugog završene su iste, 1815. godine."}
+        pomoc:
+          - "Seti se kuda su 1809. išli ustanici: ka Novom Pazaru i Nišu."
+          - "Da li je Miloš 1815. napadao tako udaljene krajeve?"
+          - "Iz lekcije: razlika je u prostoru na kome se ratovalo."
+        objasnjenje: Za razliku od Prvog ustanka, borbe se 1815. nisu vodile van granica Beogradskog pašaluka.
+        osa: {naziv: "Drugi srpski ustanak", od: 1815, traka: dogadjaji}
+        iz_udzbenika: {strana: 122, odeljak: Sporazum Miloša i Marašli Ali-paše, tekst: "Za razliku od Prvog ustanka, borbe se nisu vodile izvan Beogradskog pašaluka."}
+
+      - id: l10-por-tn-period
+        vrsta: tacno_netacno
+        tezina: srednje
+        pojmovi: [srpska-revolucija, drugi-srpski-ustanak]
+        tvrdnja: "Drugim srpskim ustankom u Srpskoj revoluciji završava se doba ratovanja i počinje doba pregovaranja."
+        tacno: true
+        pomoc:
+          - "Srpska revolucija ima dva perioda."
+          - "Granica između njih je godina u kojoj je postignut sporazum."
+          - "Iz lekcije o Prvom ustanku: prvi period traje od 1804. do 1815."
+        objasnjenje: Tačno — ratovanje traje od 1804. do 1815, a pregovaranje od 1815. do 1835. godine.
+        osa: {naziv: "Srpska revolucija", od: 1804, do: 1835, traka: dogadjaji}
+        iz_udzbenika: {strana: 122, odeljak: Sporazum Miloša i Marašli Ali-paše, tekst: "Sporazumom je ustanak završen i počela je duga borba za autonomiju."}
+
+      - id: l10-por-zakljuci-pouka
+        vrsta: zakljuci
+        tezina: tesko
+        pojmovi: [milos-obrenovic, prvi-srpski-ustanak, usmeni-sporazum]
+        pitanje: "Koju je pouku Miloš, sudeći po njegovim postupcima 1815, izvukao iz sudbine Prvog ustanka?"
+        odgovori:
+          - {tekst: "Da pobede treba na vreme pretvoriti u dogovor", tacan: true}
+          - {tekst: "Da se ustanak mora odmah proširiti na susedne pašaluke", tacan: false, zasto: "Miloš je borbe zadržao u granicama Beogradskog pašaluka."}
+          - {tekst: "Da ne treba pregovarati dok se ne osvoji Beograd", tacan: false, zasto: "Pregovarao je iako je turski paša ostao u Beogradu."}
+          - {tekst: "Da se oružjem ne može postići baš ništa", tacan: false, zasto: "Miloš je prvo digao ustanak i pobeđivao, pa tek onda pregovarao."}
+        pomoc:
+          - "Korak 1: Kako se završio Prvi ustanak, posle odbijanja Bukureškog mira?"
+          - "Korak 2: Šta je Miloš uradio čim je nanizao pobede?"
+          - "Iz lekcija: 1813. slom pred velikom vojskom; 1815. razgovor pre nego što ona stigne."
+        objasnjenje: Prvi ustanak je propao pred velikim napadom, pa je Miloš pobede iskoristio da brzo dobije sporazum.
+        osa: {naziv: "Sporazum Miloša i Marašli Ali-paše", od: 1815, traka: dogadjaji}
+        iz_udzbenika: {strana: 122, odeljak: Sporazum Miloša i Marašli Ali-paše, tekst: "Posle postignutih pobeda Miloš je želeo da se što pre sporazume sa turskom vlašću."}
+
+      - id: l10-por-zakljuci-stanje
+        vrsta: zakljuci
+        tezina: tesko
+        pojmovi: [dvovlasce, autonomija]
+        pitanje: "Koja tvrdnja o Srbiji posle sporazuma iz 1815. najtačnije opisuje stanje?"
+        odgovori:
+          - {tekst: "Srbi su dobili deo vlasti, ali ne i nezavisnost", tacan: true}
+          - {tekst: "Srbija je postala potpuno nezavisna država", tacan: false, zasto: "Turski paša i osmanska vojska ostali su u gradovima."}
+          - {tekst: "Sve je ostalo isto kao pod Sulejman-pašom", tacan: false, zasto: "Knezovi su dobili vlast u nahijama i sami su skupljali porez."}
+          - {tekst: "Srbija je pripojena Austrijskom carstvu", tacan: false, zasto: "Beogradski pašaluk je i dalje bio deo Osmanskog carstva."}
+        pomoc:
+          - "Korak 1: Šta su Srbi dobili u nahijama?"
+          - "Korak 2: Ko je i dalje držao Beograd i još pet gradova?"
+          - "Iz lekcije: posle sporazuma borba za prava se nastavlja."
+        objasnjenje: Sporazum je doneo delimičnu samoupravu, a turska vlast je ostala u gradovima.
+        iz_udzbenika: {strana: 122, odeljak: Sporazum Miloša i Marašli Ali-paše, tekst: "Naporedo postoje turska i srpska vlast, a borba za autonomiju tek počinje."}
+
+      - id: l10-por-zakljuci-brzi-ustanak
+        vrsta: zakljuci
+        tezina: srednje
+        pojmovi: [prvi-srpski-ustanak, drugi-srpski-ustanak]
+        pitanje: "Drugi ustanak je izbio manje od dve godine posle sloma Prvog. Kako je Prvi ustanak doprineo tome?"
+        odgovori:
+          - {tekst: "Narod je pamtio slobodu i imao iskusne borce", tacan: true}
+          - {tekst: "Turska vojska se od njega nije oporavila", tacan: false, zasto: "Turska vojska je 1813. pobedila i vratila vlast."}
+          - {tekst: "Ustanička država je i dalje postojala", tacan: false, zasto: "Ustanička država je propala 1813, kad je obnovljena turska vlast."}
+          - {tekst: "Karađorđe je iz Beograda pripremio novi", tacan: false, zasto: "Karađorđe je bio van Srbije, a u Beogradu je sedeo turski vezir."}
+        pomoc:
+          - "Korak 1: Kako su Srbi živeli od 1804. do 1813?"
+          - "Korak 2: Ko su bili Miloš, Mutap i Rajić pre 1815?"
+          - "Iz lekcije o Prvom ustanku: devet godina slobode ojačalo je želju za oslobođenjem."
+        objasnjenje: Devet godina slobode ojačalo je želju za oslobođenjem, a mnogi učesnici imali su ratno iskustvo.
+        osa: {naziv: "Prvi srpski ustanak", od: 1804, do: 1813, traka: dogadjaji}
+        iz_udzbenika: {strana: 121, odeljak: Drugi srpski ustanak, tekst: "U Drugom ustanku ratovalo se slično kao u Prvom, a učestvovali su i njegovi borci."}
+
+      - id: l10-por-izvor-dva-pocetka
+        vrsta: izvor
+        tezina: srednje
+        pojmovi: [prvi-srpski-ustanak, drugi-srpski-ustanak, vuk-karadzic]
+        izvor:
+          autor: "Vuk Karadžić"
+          naslov: "O početku ustanka (prepričano)"
+          tekst: "Pred okupljenim narodom vođa je rekao da je došao, da su i oni tu i da od tog trenutka počinje rat protiv Turaka."
+          napomena: "Prepričano prema potpisu uz sliku u udžbeniku, str. 121."
+        pitanje: "Šta možemo da zaključimo iz ovog kratkog obraćanja?"
+        odgovori:
+          - {tekst: "Odluka o ustanku objavljena je javno, pred narodom", tacan: true}
+          - {tekst: "Vođa je okupljene pozvao da polože oružje", tacan: false, zasto: "On je, naprotiv, objavio početak rata."}
+          - {tekst: "Ustanak je dogovoren sa turskim zapovednicima", tacan: false, zasto: "Rat se objavljuje upravo turskoj vlasti."}
+          - {tekst: "Vođa je želeo da ostane nepoznat narodu", tacan: false, zasto: "Stao je pred narod i obratio mu se lično."}
+        pomoc:
+          - "Ko govori, kome i o čemu?"
+          - "Obrati pažnju na to da se vođa i narod nalaze na istom mestu."
+          - "Iz lekcije: tako je bilo na Cveti 1815. u Takovu."
+        objasnjenje: Miloš je ustanak objavio pred okupljenim narodom, kratko i odlučno.
+        osa: {naziv: "Drugi srpski ustanak", od: 1815, traka: dogadjaji}
+        iz_udzbenika: {strana: 121, odeljak: Takovski ustanak u umetnosti, tekst: "Vuk Karadžić je zapisao kratke reči kojima je Miloš u Takovu objavio rat."}
+
+      - id: l10-por-lanac-revolucija
+        vrsta: lanac
+        tezina: lako
+        pojmovi: [srpska-revolucija, drugi-srpski-ustanak, autonomija]
+        karike:
+          - "Drugi srpski ustanak donosi niz pobeda"
+          - "Usmeni sporazum uvodi dvovlašće"
+          - "?"
+        praznina: 2
+        odgovori:
+          - {tekst: "Počinje duga borba za autonomiju", tacan: true}
+          - {tekst: "Dahije se vraćaju na vlast", tacan: false, zasto: "Dahije su uklonjene još 1804. godine."}
+          - {tekst: "Počinje Hadži Prodanova buna", tacan: false, zasto: "Buna je bila 1814, pre Drugog ustanka."}
+          - {tekst: "Izbija Prvi srpski ustanak", tacan: false, zasto: "Prvi ustanak je izbio 1804, mnogo pre sporazuma."}
+        pomoc:
+          - "Koji od ponuđenih događaja se nije desio pre 1815?"
+          - "Srbi su dobili deo prava. Šta će želeti dalje?"
+          - "Iz lekcije: cilj je bio da se srpska prava osiguraju i prošire."
+        objasnjenje: Posle sporazuma Srbi su pregovorima nastojali da obezbede autonomiju i prošire svoja prava.
+        osa: {naziv: "Srpska revolucija", od: 1804, do: 1835, traka: dogadjaji}
+        iz_udzbenika: {strana: 122, odeljak: Sporazum Miloša i Marašli Ali-paše, tekst: "Posle završetka ustanka počela je duga borba za autonomiju Srbije."}
+
+      - id: l10-por-objasni-poredjenje
+        vrsta: objasni
+        tezina: tesko
+        pojmovi: [prvi-srpski-ustanak, drugi-srpski-ustanak, karadjordje, milos-obrenovic]
+        pitanje: "Uporedi Prvi i Drugi srpski ustanak: navedi bar jednu sličnost i dve razlike."
+        uzor: "Oba ustanka su podignuta u Beogradskom pašaluku zbog turskog nasilja i u oba su opsedani gradovi. Prvi je počeo 1804. u Orašcu pod Karađorđem, trajao je devet godina, širio se van pašaluka i vojno je propao. Drugi je počeo 1815. u Takovu pod Milošem, bio je kratak, vodio se samo u pašaluku i završio se sporazumom i delimičnom samoupravom."
+        ideje:
+          - "Sličnost: otpor turskom nasilju u Beogradskom pašaluku ili opsade gradova."
+          - "Razlika u vođi, mestu ili godini početka."
+          - "Razlika u trajanju ili u prostoru borbi."
+          - "Prvi je završen slomom, a Drugi sporazumom."
+        objasnjenje: Ustanke povezuju uzrok i mesto, a razlikuju ih vođe, trajanje, prostor borbi i ishod.
+        osa: {naziv: "Srpska revolucija", od: 1804, do: 1835, traka: dogadjaji}
+        iz_udzbenika: {strana: 122, odeljak: Sporazum Miloša i Marašli Ali-paše, tekst: "Drugi ustanak se nije širio van pašaluka i završen je sporazumom, za razliku od Prvog."}

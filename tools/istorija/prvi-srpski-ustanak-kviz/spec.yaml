@@ -1,0 +1,25 @@
+# Kviz za lekcije 3.1 i 3.2 (tip: lesson-quiz; vidi templates/lesson-quiz/README.md). Kviz se definiše ovde:
+# bira lekcije iz banke pitanja predmeta (shared/banke/osnovna/7/istorija/) i sastav; zadaci nisu ovde.
+title: Srbi pod stranom vlašću i Prvi srpski ustanak — kviz
+title_short: Prvi srpski ustanak
+locale: sr
+nivo: osnovna
+razred: 7
+banka_lekcije: [8, 9]
+description: >-
+  Kviz za lekcije Srpski narod pod stranom vlašću u drugoj polovini XVIII veka i Prvi srpski ustanak:
+  Srbi u Habzburškoj monarhiji i Osmanskom carstvu, Kočina krajina, dahije, Karađorđe, bojevi, ustanička
+  država i slom ustanka. Svaki kviz izvlači nova pitanja iz banke ovih lekcija, srazmerno njihovoj dužini.
+
+# Vremenska osa: rešeni zadaci sa datumom stavljaju svoj događaj na osu (kartica u Pregledu).
+osa:
+  od: 1730
+  do: 1840
+  trake:
+    - {id: dogadjaji, label: Događaji, color: '#b1271f'}
+    - {id: vladari, label: Vladari i ličnosti, color: '#3a6ba5'}
+    - {id: ideje, label: Ustanove i dokumenti, color: '#1f7a3a'}
+
+sastav:
+  pitanja: 25
+  odnos: [40, 40, 20]

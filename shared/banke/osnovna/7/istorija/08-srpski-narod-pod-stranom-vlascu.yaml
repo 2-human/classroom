@@ -1,0 +1,2282 @@
+# Banka zadataka — 3.1. Srpski narod pod stranom vlašću u drugoj polovini XVIII veka (istorija, 7. razred, str. 104–109).
+# Pitanja sopstvenim rečima na osnovu beleške tools/istorija/_source/lekcije-7/08-srpski-narod-pod-stranom-vlascu.md.
+# Svaki pogrešan ponuđeni odgovor ima `zasto` — greška treba da nauči, ne samo da kazni.
+# Vremenska osa — isti događaj uvek sa istim nazivom i godinama:
+#   Beogradski mir 1739 · Vladavina Marije Terezije 1740–1780 · Stefan Stratimirović (život) 1757–1836 ·
+#   Ukidanje Pećke patrijaršije 1766 · Josif II 1780–1790 · Kočina krajina 1788–1791 · Vladavina Selima III 1789–1807 ·
+#   Temišvarski sabor 1790 · Svištovski mir 1791 · Karlovačka gimnazija 1791 · Karlovačka bogoslovija 1794 ·
+#   Ukidanje Mletačke republike 1797 · Gimnazija u Novom Sadu 1810
+# Ne pitamo: sadržaj strana 107 i 110 (nisu snimljene), život gradske porodice (str. 105, presečeno), likove u osmanskoj
+# odeći (str. 108, potpis nije na snimku) ni Svedočanstvo sa str. 109 (presečeno).
+
+lekcija: 8
+naslov: "3.1. Srpski narod pod stranom vlašću u drugoj polovini XVIII veka"
+pojmovi:
+  osmansko-carstvo: Osmansko carstvo
+  habzburska-monarhija: Habzburška monarhija
+  mletacka-republika: Mletačka republika
+  beogradski-mir: Beogradski mir
+  dalmacija: Dalmacija
+  boka-kotorska: Boka kotorska
+  napoleon-bonaparta: Napoleon Bonaparta
+  seobe-srba: seobe Srba
+  vojna-krajina: Vojna krajina
+  krajisnici: krajišnici
+  kmetstvo: kmetstvo (zavisni seljaci)
+  unijacenje: unijaćenje
+  gradjanstvo: građanstvo
+  slobodni-kraljevski-gradovi: slobodni kraljevski gradovi
+  novi-sad: Novi Sad
+  sombor: Sombor
+  plemstvo: plemstvo
+  marija-terezija: Marija Terezija
+  porodicna-zadruga: porodična zadruga
+  privilegije: privilegije
+  karlovacka-mitropolija: Karlovačka mitropolija
+  crkveno-narodni-sabori: crkveno-narodni sabori
+  temisvarski-sabor: Temišvarski sabor
+  stefan-stratimirovic: Stefan Stratimirović
+  karlovacka-gimnazija: Karlovačka gimnazija
+  karlovacka-bogoslovija: Karlovačka bogoslovija
+  dositej-obradovic: Dositej Obradović
+  prosvetiteljstvo: prosvetiteljstvo
+  crkvenoslovenski-jezik: crkvenoslovenski jezik
+  pecka-patrijarsija: Pećka patrijaršija
+  raja: raja
+  spahije: spahije
+  janicari: janičari
+  beogradski-pasaluk: Beogradski pašaluk (Smederevski sandžak)
+  knezina: knežina
+  oborknez: oborknez
+  knezinska-samouprava: knežinska samouprava
+  trgovci: trgovci
+  kocina-krajina: Kočina krajina
+  koca-andjelkovic: Koča Anđelković
+  frajkori: frajkori
+  svistovski-mir: Svištovski mir
+  selim-iii: Selim III
+  josif-ii: Josif II
+delovi:
+  # ==========================================================================
+  - naslov: "Uvod"
+    zadaci:
+      - id: l08-uvod-izbor-tri-drzave
+        vrsta: izbor
+        tezina: lako
+        pojmovi: [osmansko-carstvo, habzburska-monarhija, mletacka-republika]
+        pitanje: "U kojim državama su živeli Srbi sredinom XVIII veka? (više tačnih)"
+        odgovori:
+          - {tekst: "U Osmanskom carstvu", tacan: true}
+          - {tekst: "U Habzburškoj monarhiji", tacan: true}
+          - {tekst: "U Mletačkoj republici", tacan: true}
+          - {tekst: "U Francuskoj", tacan: false, zasto: "Francuska nije vladala krajevima u kojima je živeo srpski narod u to vreme."}
+          - {tekst: "U samostalnoj srpskoj državi", tacan: false, zasto: "Srbi tada nisu imali svoju državu; živeli su pod stranom vlašću."}
+        pomoc:
+          - "Jedna država je na jugoistoku, druga severno od Save i Dunava, a treća na moru."
+          - "Seti se naslova lekcije: Srbi žive pod stranom vlašću."
+          - "Iz lekcije: tri države – sultanova, bečka i venecijanska."
+        objasnjenje: "Srbi su živeli u tri države: Osmanskom carstvu, Habzburškoj monarhiji i Mletačkoj republici."
+        iz_udzbenika: {strana: 104, odeljak: "Uvod", tekst: "Srpski narod je živeo u Osmanskom carstvu, Habzburškoj monarhiji (Austriji) i Mletačkoj republici (Veneciji)."}
+
+      - id: l08-uvod-tn-svoja-drzava
+        vrsta: tacno_netacno
+        tezina: lako
+        pojmovi: [osmansko-carstvo, habzburska-monarhija]
+        tvrdnja: "U drugoj polovini XVIII veka svi Srbi živeli su u jednoj zajedničkoj državi."
+        tacno: false
+        ispravke:
+          - {tekst: "Srbi su bili podeljeni između više stranih država.", tacan: true}
+          - {tekst: "Svi Srbi su živeli pod sultanovom vlašću.", tacan: false, zasto: "Mnogi Srbi su živeli severno od Save i Dunava i na primorju, izvan sultanove vlasti."}
+          - {tekst: "Svi Srbi su živeli u Habzburškoj monarhiji.", tacan: false, zasto: "Veliki deo naroda živeo je južno od Save i Dunava, u Osmanskom carstvu."}
+        pomoc:
+          - "Šta znači izraz „pod stranom vlašću”?"
+          - "Pomisli na krajeve južno i severno od Save i Dunava."
+          - "Iz lekcije: srpski narod je bio podeljen između tri države."
+        objasnjenje: "Netačno – Srbi su bili podeljeni između Osmanskog carstva, Habzburške monarhije i Mletačke republike."
+        iz_udzbenika: {strana: 104, odeljak: "Uvod", tekst: "U drugoj polovini XVIII veka Srbi su živeli u tri različite države."}
+
+      - id: l08-uvod-izbor-dalmacija-boka
+        vrsta: izbor
+        tezina: lako
+        pojmovi: [mletacka-republika, dalmacija, boka-kotorska]
+        pitanje: "Pod čijom vlašću su sredinom XVIII veka živeli Srbi u Dalmaciji i Boki kotorskoj?"
+        odgovori:
+          - {tekst: "Pod vlašću Venecije", tacan: true}
+          - {tekst: "Pod vlašću Francuske", tacan: false, zasto: "Francuzi se u ovoj priči javljaju tek 1797, kada Napoleon menja prilike na primorju."}
+          - {tekst: "Pod vlašću Rusije", tacan: false, zasto: "Rusija nije vladala ovim primorskim krajevima."}
+          - {tekst: "Pod vlašću Pruske", tacan: false, zasto: "Pruska je bila daleko na severu Evrope."}
+        pomoc:
+          - "To su krajevi na moru."
+          - "Njima je vladala država poznata po trgovini i brodovima."
+          - "Iz lekcije: to je bila Mletačka republika."
+        objasnjenje: "Dalmacija i Boka kotorska bile su pod vlašću Mletačke republike, to jest Venecije."
+        iz_udzbenika: {strana: 104, odeljak: "Uvod", tekst: "Srbi pod vlašću Venecije živeli su u Dalmaciji i Boki kotorskoj."}
+
+      - id: l08-uvod-povezi-oblast-drzava
+        vrsta: povezi
+        tezina: lako
+        pojmovi: [osmansko-carstvo, habzburska-monarhija, mletacka-republika, beogradski-pasaluk, vojna-krajina, dalmacija]
+        pitanje: "Poveži oblast sa državom kojoj je pripadala sredinom XVIII veka."
+        parovi:
+          - ["Beogradski pašaluk", "Osmansko carstvo"]
+          - ["Vojna krajina", "Habzburška monarhija"]
+          - ["Boka kotorska", "Mletačka republika"]
+        pomoc:
+          - "Boka kotorska je na moru."
+          - "Pašaluk je turska reč za oblast kojom upravlja paša."
+          - "Iz lekcije: Vojnom krajinom upravljao je bečki dvor."
+        objasnjenje: "Beogradski pašaluk je bio osmanski, Vojna krajina habzburška, a Boka kotorska mletačka."
+        iz_udzbenika: {strana: 104, odeljak: "Uvod", tekst: "Srbi su živeli u oblastima tri države: južno od Save i Dunava, severno od ovih reka i na primorju."}
+
+      - id: l08-uvod-dopuni-granica
+        vrsta: dopuni
+        tezina: lako
+        pojmovi: [beogradski-mir, habzburska-monarhija, osmansko-carstvo]
+        pitanje: "Dopuni rečenicu o granici između dva carstva."
+        tekst: "Posle Beogradskog mira severno od Save i {{Dunava|Dunav}} bila je {{Habzburška}} monarhija, a južno {{Osmansko}} carstvo."
+        ponudjene: ["Dunava", "Drine", "Habzburška", "Osmansko", "Mletačka"]
+        osa: {naziv: "Beogradski mir", od: 1739, traka: dogadjaji}
+        pomoc:
+          - "Ta reka i Sava sastaju se kod Beograda."
+          - "Sever je pripadao bečkom dvoru, a jug sultanu."
+          - "Iz lekcije: Beogradski mir je razdvojio Austriju i Osmansko carstvo."
+        objasnjenje: "Granica je postavljena na Savi i Dunavu: severno je Habzburška monarhija, južno Osmansko carstvo."
+        iz_udzbenika: {strana: 104, odeljak: "Uvod", tekst: "Beogradskim mirom granica dva carstva postavljena je na Savi i Dunavu."}
+
+      - id: l08-uvod-datum-beogradski-mir
+        vrsta: datum
+        tezina: srednje
+        pojmovi: [beogradski-mir]
+        dogadjaj: "Beogradski mir"
+        pitanje: "Koje godine je sklopljen Beogradski mir?"
+        godina: 1739
+        traka: dogadjaji
+        pomoc:
+          - "Bilo je to pre dolaska Marije Terezije na presto."
+          - "Reč je o kraju četvrte decenije XVIII veka."
+          - "Iz lekcije: godinu dana kasnije, 1740, počela je vladavina Marije Terezije."
+        objasnjenje: "Beogradski mir sklopljen je 1739. godine."
+        iz_udzbenika: {strana: 104, odeljak: "Uvod", tekst: "Granica na Savi i Dunavu određena je Beogradskim mirom 1739. godine."}
+
+      - id: l08-uvod-izbor-strane-u-miru
+        vrsta: izbor
+        tezina: lako
+        pojmovi: [beogradski-mir, habzburska-monarhija, osmansko-carstvo]
+        pitanje: "Granicu između kojih država je odredio Beogradski mir?"
+        odgovori:
+          - {tekst: "Habzburške monarhije i Osmanskog carstva", tacan: true}
+          - {tekst: "Osmanskog carstva i Mletačke republike", tacan: false, zasto: "Mletačka republika je držala primorje, a granica iz ovog mira je na velikim rekama."}
+          - {tekst: "Habzburške monarhije i Francuske", tacan: false, zasto: "Francuska nema veze sa granicom na Savi i Dunavu."}
+          - {tekst: "Mletačke republike i Habzburške monarhije", tacan: false, zasto: "Ovaj mir je sklopljen posle rata Austrije i Turske."}
+        osa: {naziv: "Beogradski mir", od: 1739, traka: dogadjaji}
+        pomoc:
+          - "Pomisli ko je držao krajeve severno, a ko južno od Save."
+          - "Beograd je tada bio na samoj granici dva carstva."
+          - "Iz lekcije: mir se odnosi na bečkog cara i sultana."
+        objasnjenje: "Beogradski mir je odredio granicu Habzburške monarhije i Osmanskog carstva."
+        iz_udzbenika: {strana: 104, odeljak: "Uvod", tekst: "Beogradskim mirom 1739. određena je granica Habzburške monarhije i Osmanskog carstva."}
+
+      - id: l08-uvod-izbor-ko-ukida-mletacku
+        vrsta: izbor
+        tezina: lako
+        pojmovi: [napoleon-bonaparta, mletacka-republika]
+        pitanje: "Ko je ukinuo Mletačku republiku?"
+        odgovori:
+          - {tekst: "Napoleon", tacan: true}
+          - {tekst: "Sultan Selim III", tacan: false, zasto: "Selim III je vladao Osmanskim carstvom i nije ukinuo Veneciju."}
+          - {tekst: "Marija Terezija", tacan: false, zasto: "Marija Terezija je umrla 1780, pre ukidanja Mletačke republike."}
+          - {tekst: "Josif II", tacan: false, zasto: "Josif II je vladao do 1790, a Mletačka republika je ukinuta kasnije."}
+        osa: {naziv: "Ukidanje Mletačke republike", od: 1797, traka: dogadjaji}
+        pomoc:
+          - "To je bio poznati vojskovođa iz prethodne lekcije."
+          - "Predvodio je francusku vojsku, a kasnije je postao car."
+          - "Iz lekcije: prezivao se Bonaparta."
+        objasnjenje: "Mletačku republiku je ukinuo Napoleon 1797. godine."
+        iz_udzbenika: {strana: 104, odeljak: "Uvod", tekst: "Napoleon je 1797. ukinuo Mletačku republiku."}
+
+      - id: l08-uvod-datum-ukidanje-mletacke
+        vrsta: datum
+        tezina: srednje
+        pojmovi: [mletacka-republika, napoleon-bonaparta]
+        dogadjaj: "Ukidanje Mletačke republike"
+        pitanje: "Koje godine je prestala da postoji Mletačka republika?"
+        godina: 1797
+        traka: dogadjaji
+        pomoc:
+          - "Bilo je to posle Francuske revolucije, a pre XIX veka."
+          - "Tada je Napoleon već bio uspešan vojskovođa."
+          - "Iz lekcije: tri godine pre početka 1800."
+        objasnjenje: "Mletačka republika je ukinuta 1797. godine."
+        iz_udzbenika: {strana: 104, odeljak: "Uvod", tekst: "Napoleon je Mletačku republiku ukinuo 1797. godine."}
+
+      - id: l08-uvod-tn-dalmacija-posle
+        vrsta: tacno_netacno
+        tezina: srednje
+        pojmovi: [dalmacija, boka-kotorska, habzburska-monarhija, mletacka-republika]
+        tvrdnja: "Kada je Mletačka republika ukinuta, Dalmacija i Boka kotorska prešle su pod vlast Osmanskog carstva."
+        tacno: false
+        ispravke:
+          - {tekst: "Dalmacija i Boka kotorska prešle su pod vlast Austrije.", tacan: true}
+          - {tekst: "Dalmacija i Boka kotorska postale su samostalna država.", tacan: false, zasto: "Nisu postale samostalne; promenile su samo gospodara."}
+          - {tekst: "Dalmacija i Boka kotorska pripale su Beogradskom pašaluku.", tacan: false, zasto: "Beogradski pašaluk je bio osmanska oblast južno od Save i Dunava, daleko od mora."}
+        osa: {naziv: "Ukidanje Mletačke republike", od: 1797, traka: dogadjaji}
+        pomoc:
+          - "Koje dve države su ostale kada je Venecija nestala?"
+          - "Osmansko carstvo se tada nije širilo na primorje."
+          - "Iz lekcije: ove oblasti dobio je bečki dvor."
+        objasnjenje: "Netačno – posle ukidanja Mletačke republike ove oblasti su pripale Austriji."
+        iz_udzbenika: {strana: 104, odeljak: "Uvod", tekst: "Posle ukidanja Mletačke republike Dalmacija i Boka kotorska prešle su pod Austriju."}
+
+      - id: l08-uvod-lanac-napoleon-dalmacija
+        vrsta: lanac
+        tezina: srednje
+        pojmovi: [napoleon-bonaparta, mletacka-republika, dalmacija]
+        karike:
+          - "Napoleon ukida jednu staru primorsku republiku"
+          - "?"
+          - "Srbi iz Dalmacije i Boke kotorske dobijaju novog vladara u Beču"
+        praznina: 1
+        odgovori:
+          - {tekst: "Njene oblasti prelaze pod Austriju", tacan: true}
+          - {tekst: "Sultan osvaja Dalmaciju", tacan: false, zasto: "Da je Dalmaciju dobio sultan, novi vladar ne bi bio u Beču."}
+          - {tekst: "Svi Srbi se sele u Francusku", tacan: false, zasto: "Srbi su ostali u svom kraju; promenila se samo država."}
+        osa: {naziv: "Ukidanje Mletačke republike", od: 1797, traka: dogadjaji}
+        pomoc:
+          - "Pogledaj poslednju kariku: gde je sedište novog vladara?"
+          - "Ko vlada iz Beča?"
+          - "Iz lekcije: Dalmaciju i Boku je dobila Habzburška monarhija."
+        objasnjenje: "Posle ukidanja Mletačke republike njene oblasti u kojima su živeli Srbi prešle su pod Austriju."
+        iz_udzbenika: {strana: 104, odeljak: "Uvod", tekst: "Pošto je Napoleon ukinuo Mletačku republiku, Dalmacija i Boka kotorska pripale su Austriji."}
+
+      - id: l08-uvod-zakljuci-koliko-drzava
+        vrsta: zakljuci
+        tezina: srednje
+        pojmovi: [habzburska-monarhija, osmansko-carstvo, mletacka-republika]
+        pitanje: "Godine 1798. zapisuješ sve države u kojima žive Srbi iz ove lekcije. Koliko ih je?"
+        odgovori:
+          - {tekst: "Dve", tacan: true}
+          - {tekst: "Tri", tacan: false, zasto: "Tri su bile dok je postojala Mletačka republika, a ona je ukinuta 1797."}
+          - {tekst: "Jedna", tacan: false, zasto: "Srbi su i dalje živeli i severno i južno od Save i Dunava, u različitim carstvima."}
+          - {tekst: "Četiri", tacan: false, zasto: "Nijedna nova država nije nastala; jedna je nestala."}
+        osa: {naziv: "Ukidanje Mletačke republike", od: 1797, traka: dogadjaji}
+        pomoc:
+          - "Korak 1: Koliko ih je bilo sredinom XVIII veka?"
+          - "Korak 2: Šta se dogodilo 1797. godine?"
+          - "Iz lekcije: jedna država je ukinuta, a njene oblasti je dobila Austrija."
+        objasnjenje: "Posle 1797. ostale su dve države: Habzburška monarhija i Osmansko carstvo."
+        iz_udzbenika: {strana: 104, odeljak: "Uvod", tekst: "Mletačka republika je ukinuta 1797, a njene oblasti sa srpskim stanovništvom dobila je Austrija."}
+
+      - id: l08-uvod-zakljuci-preko-save
+        vrsta: zakljuci
+        tezina: srednje
+        pojmovi: [beogradski-mir, habzburska-monarhija]
+        pitanje: "Godine 1750. srpska porodica iz okoline Beograda prelazi Savu i odlazi na sever. U koju državu stiže?"
+        odgovori:
+          - {tekst: "U Habzburšku monarhiju", tacan: true}
+          - {tekst: "U Osmansko carstvo", tacan: false, zasto: "Osmanska vlast je bila južno od Save, tamo odakle porodica odlazi."}
+          - {tekst: "U Mletačku republiku", tacan: false, zasto: "Mletačke oblasti su bile na moru, a ne severno od Save."}
+          - {tekst: "U samostalnu Srbiju", tacan: false, zasto: "Takva država tada nije postojala."}
+        pomoc:
+          - "Korak 1: Gde je granica posle 1739. godine?"
+          - "Korak 2: Ko vlada južno, a ko severno od te granice?"
+          - "Iz lekcije: severno od Save i Dunava vlada bečki dvor."
+        objasnjenje: "Severno od Save i Dunava bila je Habzburška monarhija."
+        iz_udzbenika: {strana: 104, odeljak: "Uvod", tekst: "Od 1739. reke Sava i Dunav deli Habzburšku monarhiju i Osmansko carstvo."}
+
+      - id: l08-uvod-izvor-odredba-mira
+        vrsta: izvor
+        tezina: tesko
+        pojmovi: [beogradski-mir, osmansko-carstvo, beogradski-pasaluk]
+        izvor:
+          autor: "Odredba mirovnog ugovora"
+          naslov: "Beogradski mir 1739. (prepričano)"
+          tekst: "Dva carstva prekidaju rat. Granica među njima ubuduće prati tok Save i Dunava: severna obala pripada bečkom caru, a južna sultanu."
+          napomena: "Sadržaj je prepričan prema udžbeniku, str. 104."
+        pitanje: "Beograd leži na južnoj strani, na ušću Save u Dunav. Pod čijom je vlašću posle ovog mira?"
+        odgovori:
+          - {tekst: "Pod vlašću sultana", tacan: true}
+          - {tekst: "Pod vlašću bečkog cara", tacan: false, zasto: "Bečkom caru pripada severna obala, a Beograd je na južnoj."}
+          - {tekst: "Pod vlašću Venecije", tacan: false, zasto: "Venecija nije bila strana u ovom miru."}
+          - {tekst: "Pod zajedničkom vlašću oba carstva", tacan: false, zasto: "Granica postoji baš zato da se zna šta kome pripada."}
+        osa: {naziv: "Beogradski mir", od: 1739, traka: dogadjaji}
+        pomoc:
+          - "Pročitaj kome pripada južna obala."
+          - "Uporedi položaj Beograda sa granicom iz ugovora."
+          - "Iz lekcije: oblast oko Beograda zvala se Beogradski pašaluk."
+        objasnjenje: "Beograd je južno od Save i Dunava, pa je posle Beogradskog mira bio pod osmanskom vlašću."
+        iz_udzbenika: {strana: 104, odeljak: "Uvod", tekst: "Beogradskim mirom granica dva carstva postavljena je na Savi i Dunavu; oblast južno od njih pripadala je Osmanskom carstvu."}
+
+      - id: l08-uvod-izbor-slika-gimnazija
+        vrsta: izbor
+        slika_u_pitanju: true
+        tezina: srednje
+        pojmovi: [karlovacka-gimnazija]
+        pitanje: "Na fotografiji je zgrada najstarije srpske gimnazije. Koja je to gimnazija?"
+        odgovori:
+          - {tekst: "Karlovačka gimnazija", tacan: true}
+          - {tekst: "Novosadska gimnazija", tacan: false, zasto: "Novosadska gimnazija je mlađa; osnovana je 1810. godine."}
+          - {tekst: "Somborska gimnazija", tacan: false, zasto: "Lekcija Sombor pominje kao slobodni kraljevski grad, a ne po najstarijoj gimnaziji."}
+          - {tekst: "Beogradska gimnazija", tacan: false, zasto: "Beograd je 1791. ponovo bio pod osmanskom vlašću; tamo ova škola nije osnovana."}
+        osa: {naziv: "Karlovačka gimnazija", od: 1791, traka: ideje}
+        pomoc:
+          - "Mesto se nalazi severno od Save i Dunava ili uz njih, u tadašnjoj Habzburškoj monarhiji."
+          - "U tom mestu je bilo i središte srpske crkve."
+          - "Iz lekcije: po tom mestu je nazvana i mitropolija."
+        objasnjenje: "To je Karlovačka gimnazija, osnovana 1791, najstarija srpska gimnazija."
+        iz_udzbenika: {strana: 104, odeljak: "Uvod", tekst: "Gimnazija u Sremskim Karlovcima osnovana je 1791. i najstarija je srpska gimnazija.", slika: "08-srpski-narod-pod-stranom-vlascu/01-karlovacka-gimnazija.jpg"}
+
+      - id: l08-uvod-uporedi-primorje-sever
+        vrsta: uporedi
+        tezina: tesko
+        pojmovi: [dalmacija, boka-kotorska, habzburska-monarhija, mletacka-republika]
+        a: "Dalmacija i Boka kotorska"
+        b: "krajevi severno od Save i Dunava"
+        pitanje: "Na šta se odnosi tvrdnja: na prvo (Dalmacija i Boka kotorska), na drugo (krajevi severno od Save i Dunava), na oba ili ni na jedno?"
+        tvrdnje:
+          - {tekst: "Sredinom XVIII veka njima je vladala Venecija.", odgovor: a, zasto: "Venecija je vladala primorjem."}
+          - {tekst: "Već 1740. bili su deo Habzburške monarhije.", odgovor: b, zasto: "Od 1739. krajevi severno od Save i Dunava pouzdano su habzburški."}
+          - {tekst: "U njima je živeo srpski narod.", odgovor: oba, zasto: "Srbi su živeli i na primorju i severno od Save i Dunava."}
+          - {tekst: "Godine 1798. bili su pod Austrijom.", odgovor: oba, zasto: "Severni krajevi su to bili od ranije, a primorje je Austriji pripalo posle ukidanja Mletačke republike."}
+          - {tekst: "U drugoj polovini XVIII veka pripadali su Beogradskom pašaluku.", odgovor: nijedan, zasto: "Beogradski pašaluk je bio južno od Save i Dunava."}
+        pomoc:
+          - "Prvo odredi ko je vladao jednim, a ko drugim krajem 1750. godine."
+          - "Zatim razmisli šta se promenilo 1797."
+          - "Iz lekcije: primorje je bilo mletačko do 1797, a potom austrijsko."
+        objasnjenje: "Primorje je do 1797. bilo mletačko, a krajevi severno od Save i Dunava su bili habzburški; posle 1797. i jedno i drugo je pod Austrijom."
+        iz_udzbenika: {strana: 104, odeljak: "Uvod", tekst: "Srbi su živeli na mletačkom primorju, koje je posle 1797. pripalo Austriji, i u habzburškim krajevima severno od Save i Dunava."}
+
+      - id: l08-uvod-objasni-gde-zive
+        vrsta: objasni
+        tezina: srednje
+        pojmovi: [osmansko-carstvo, habzburska-monarhija, mletacka-republika]
+        pitanje: "Objasni gde su i pod čijom vlašću živeli Srbi u drugoj polovini XVIII veka."
+        uzor: "Srbi su živeli u tri države. Južno od Save i Dunava bilo je Osmansko carstvo, a severno Habzburška monarhija. U Dalmaciji i Boki kotorskoj vladala je Mletačka republika. Kada je Napoleon 1797. ukinuo Mletačku republiku, te oblasti su prešle pod Austriju."
+        ideje:
+          - "Srbi su živeli pod vlašću tri države."
+          - "Granica između Austrije i Osmanskog carstva bila je na Savi i Dunavu."
+          - "U Dalmaciji i Boki kotorskoj vladala je Venecija."
+          - "Posle 1797. primorje je pripalo Austriji."
+        objasnjenje: "Srpski narod je bio podeljen između tri, a posle 1797. između dve države."
+        iz_udzbenika: {strana: 104, odeljak: "Uvod", tekst: "Srbi su živeli u Osmanskom carstvu, Habzburškoj monarhiji i, do 1797, u Mletačkoj republici."}
+
+  # ==========================================================================
+  - naslov: "Srbi u Habzburškoj monarhiji"
+    zadaci:
+      - id: l08-hab-izbor-krajisnici
+        vrsta: izbor
+        tezina: lako
+        pojmovi: [krajisnici, vojna-krajina]
+        pitanje: "Ko su bili krajišnici?"
+        odgovori:
+          - {tekst: "Slobodni seljaci-vojnici", tacan: true}
+          - {tekst: "Bogati gradski trgovci", tacan: false, zasto: "Trgovci su živeli u gradovima i pripadali građanstvu."}
+          - {tekst: "Sveštenici na granici", tacan: false, zasto: "Krajišnici nisu bili sveštenici; branili su granicu oružjem."}
+          - {tekst: "Kmetovi na velikim imanjima", tacan: false, zasto: "Kmetovi su bili zavisni seljaci, a krajišnici su bili lično slobodni."}
+        pomoc:
+          - "Ime im dolazi od reči krajina, to jest pogranična oblast."
+          - "Imali su i plug i pušku."
+          - "Iz lekcije: bili su lično slobodni, ali sa vojnom obavezom."
+        objasnjenje: "Krajišnici su bili slobodni seljaci koji su služili kao vojnici."
+        iz_udzbenika: {strana: 104, odeljak: "Srbi pod vlašću Habzburške monarhije", tekst: "Stanovnici Vojne krajine, krajišnici, bili su slobodni seljaci-vojnici."}
+
+      - id: l08-hab-izbor-uprava-krajine
+        vrsta: izbor
+        tezina: lako
+        pojmovi: [vojna-krajina, habzburska-monarhija]
+        pitanje: "Ko je neposredno upravljao Vojnom krajinom?"
+        odgovori:
+          - {tekst: "Bečki dvor", tacan: true}
+          - {tekst: "Mletačka republika", tacan: false, zasto: "Venecija je vladala primorjem, a ne Vojnom krajinom."}
+          - {tekst: "Beogradski paša", tacan: false, zasto: "Paša je bio osmanski upravnik južno od Save i Dunava."}
+          - {tekst: "Lokalni plemići", tacan: false, zasto: "U Vojnoj krajini nije bilo feudalnih poseda, pa ni vlasti plemića nad seljacima."}
+        pomoc:
+          - "Krajina je pripadala Habzburškoj monarhiji."
+          - "Razmisli gde su živeli habzburški vladari."
+          - "Iz lekcije: njihova prestonica bila je Beč."
+        objasnjenje: "Vojna krajina je bila pod neposrednom upravom bečkog dvora."
+        iz_udzbenika: {strana: 104, odeljak: "Srbi pod vlašću Habzburške monarhije", tekst: "Vojnom krajinom je neposredno upravljao dvor u Beču."}
+
+      - id: l08-hab-izbor-vek-krajine
+        vrsta: izbor
+        tezina: srednje
+        pojmovi: [vojna-krajina]
+        pitanje: "U kom veku je nastala Vojna krajina?"
+        odgovori:
+          - {tekst: "U XVI veku", tacan: true}
+          - {tekst: "U XIV veku", tacan: false, zasto: "Tada još nije bilo te pogranične oblasti Habzburške monarhije."}
+          - {tekst: "U XVIII veku", tacan: false, zasto: "U XVIII veku je Krajina već odavno postojala, a krajišnici su ratovali širom Evrope."}
+          - {tekst: "U XIX veku", tacan: false, zasto: "Krajina je mnogo starija; pominje se u lekciji o XVIII veku."}
+        pomoc:
+          - "Mnogo je starija od događaja iz ove lekcije."
+          - "Nastala je oko dva veka pre Marije Terezije."
+          - "Iz lekcije: to je vek između XV i XVII."
+        objasnjenje: "Vojna krajina je nastala u XVI veku kao odbrana od Turaka."
+        iz_udzbenika: {strana: 104, odeljak: "Srbi pod vlašću Habzburške monarhije", tekst: "Vojna krajina je posebna pogranična oblast koja potiče iz XVI veka."}
+
+      - id: l08-hab-izbor-nema-feudalaca
+        vrsta: izbor
+        tezina: srednje
+        pojmovi: [vojna-krajina, krajisnici, kmetstvo]
+        pitanje: "Čega u Vojnoj krajini nije bilo?"
+        odgovori:
+          - {tekst: "Feudalnih poseda", tacan: true}
+          - {tekst: "Vojne obaveze", tacan: false, zasto: "Vojna obaveza je bila glavna dužnost krajišnika."}
+          - {tekst: "Zemljoradnje", tacan: false, zasto: "Krajišnici su bili i seljaci, pa su obrađivali zemlju."}
+          - {tekst: "Srpskog stanovništva", tacan: false, zasto: "Upravo u Krajini je živelo mnogo Srba."}
+        pomoc:
+          - "Krajišnici su bili lično slobodni. Šta zato nisu imali iznad sebe?"
+          - "Pomisli na imanja na kojima rade kmetovi."
+          - "Iz lekcije: u Krajini nije bilo gospodara sa velikim imanjima."
+        objasnjenje: "U Vojnoj krajini nije bilo feudalnih poseda, zato su seljaci bili lično slobodni."
+        iz_udzbenika: {strana: 104, odeljak: "Srbi pod vlašću Habzburške monarhije", tekst: "U Vojnoj krajini nije bilo feudalnih poseda; njome je upravljao bečki dvor."}
+
+      - id: l08-hab-tn-krajisnici-porez
+        vrsta: tacno_netacno
+        tezina: lako
+        pojmovi: [krajisnici]
+        tvrdnja: "Krajišnici su plaćali visoke poreze, ali nisu morali da idu u rat."
+        tacno: false
+        ispravke:
+          - {tekst: "Krajišnici nisu plaćali porez, ali su imali vojnu obavezu.", tacan: true}
+          - {tekst: "Krajišnici su i plaćali visoke poreze i ratovali.", tacan: false, zasto: "Od poreza su bili oslobođeni baš zato što su ratovali."}
+          - {tekst: "Krajišnici nisu ni plaćali porez ni ratovali.", tacan: false, zasto: "Bez vojne službe ne bi imali povlastice; ratovanje je bilo njihova dužnost."}
+        pomoc:
+          - "Šta je dvor tražio od njih u zamenu za slobodu?"
+          - "Krajina je bila pogranična i vojna oblast."
+          - "Iz lekcije: bez poreza, ali sa jednom velikom obavezom."
+        objasnjenje: "Netačno – bilo je obrnuto: krajišnici nisu plaćali porez, ali su morali da ratuju."
+        iz_udzbenika: {strana: 104, odeljak: "Srbi pod vlašću Habzburške monarhije", tekst: "Krajišnici su bili lično slobodni i oslobođeni poreza, ali su imali vojnu obavezu."}
+
+      - id: l08-hab-lanac-nastanak-krajine
+        vrsta: lanac
+        tezina: lako
+        pojmovi: [vojna-krajina, krajisnici]
+        karike:
+          - "Habzburškoj monarhiji je potrebna odbrana od Turaka"
+          - "?"
+          - "Na granici žive slobodni seljaci koji su uvek spremni za rat"
+        praznina: 1
+        odgovori:
+          - {tekst: "Stvara se Vojna krajina", tacan: true}
+          - {tekst: "Osniva se Karlovačka gimnazija", tacan: false, zasto: "Gimnazija je škola iz 1791. i nema veze sa odbranom granice."}
+          - {tekst: "Ukida se Mletačka republika", tacan: false, zasto: "To je uradio Napoleon tek 1797. godine."}
+        pomoc:
+          - "Kako bi ti zaštitio granicu carstva?"
+          - "Potrebna je posebna oblast duž granice."
+          - "Iz lekcije: ta oblast u imenu ima reč „vojna”."
+        objasnjenje: "Zbog odbrane od Turaka stvorena je Vojna krajina sa slobodnim seljacima-vojnicima."
+        iz_udzbenika: {strana: 104, odeljak: "Srbi pod vlašću Habzburške monarhije", tekst: "Vojna krajina je stvorena kao pogranična oblast za odbranu od Turaka."}
+
+      - id: l08-hab-lanac-seobe
+        vrsta: lanac
+        tezina: srednje
+        pojmovi: [seobe-srba, habzburska-monarhija]
+        karike:
+          - "Austrija i Osmansko carstvo više puta ratuju"
+          - "?"
+          - "Severno od Save i Dunava živi sve više Srba"
+        praznina: 1
+        odgovori:
+          - {tekst: "Srbi se sele na sever, preko reka", tacan: true}
+          - {tekst: "Srbi se sele u Mletačku republiku", tacan: false, zasto: "Mletačke oblasti su bile na moru, a ne severno od Save i Dunava."}
+          - {tekst: "Granica se pomera na more", tacan: false, zasto: "Granica je bila na Savi i Dunavu, a broj stanovnika je porastao zbog doseljavanja."}
+        pomoc:
+          - "Kako u nekom kraju naglo poraste broj stanovnika?"
+          - "Ljudi su bežali od rata preko reka."
+          - "Iz lekcije: to su velika preseljenja naroda uz austrijsko-turske ratove."
+        objasnjenje: "Austrijsko-turski ratovi doveli su do seoba, a one su povećale broj Srba severno od Save i Dunava."
+        iz_udzbenika: {strana: 104, odeljak: "Srbi pod vlašću Habzburške monarhije", tekst: "Seobe uz austrijsko-turske ratove povećale su broj Srba severno od Save i Dunava."}
+
+      - id: l08-hab-izbor-promena-ratista
+        vrsta: izbor
+        tezina: tesko
+        pojmovi: [krajisnici, vojna-krajina]
+        pitanje: "Šta se u službi krajišnika promenilo u XVIII veku?"
+        odgovori:
+          - {tekst: "Počeli su da ratuju i protiv hrišćanskih država", tacan: true}
+          - {tekst: "Prestali su da idu u rat i postali gradski trgovci", tacan: false, zasto: "Vojna obaveza je ostala; Krajina je i dalje davala vojnike."}
+          - {tekst: "Prešli su u službu Mletačke republike", tacan: false, zasto: "Krajišnici su i dalje služili bečkom dvoru."}
+          - {tekst: "Izgubili su ličnu slobodu i postali kmetovi", tacan: false, zasto: "Krajišnici su ostali lično slobodni seljaci-vojnici."}
+        pomoc:
+          - "Krajina je prvobitno služila za odbranu od Turaka."
+          - "Dvoru su trebali iskusni vojnici i na drugim ratištima Evrope."
+          - "Iz lekcije: protivnici više nisu bili samo Turci."
+        objasnjenje: "Od XVIII veka krajišnici ratuju širom Evrope, i protiv hrišćanskih sila."
+        iz_udzbenika: {strana: 104, odeljak: "Srbi pod vlašću Habzburške monarhije", tekst: "Od XVIII veka krajišnici su ratovali i protiv hrišćanskih sila, na ratištima širom Evrope."}
+
+      - id: l08-hab-zakljuci-zasto-povlastice
+        vrsta: zakljuci
+        tezina: srednje
+        pojmovi: [krajisnici, vojna-krajina]
+        pitanje: "Zašto je bečki dvor krajišnicima dao slobodu i oslobodio ih poreza?"
+        odgovori:
+          - {tekst: "Trebali su mu ljudi stalno spremni za rat", tacan: true}
+          - {tekst: "Želeo je da se svi Srbi odsele iz carstva", tacan: false, zasto: "Povlastice su, naprotiv, privlačile ljude da ostanu na granici."}
+          - {tekst: "Krajišnici su bili plemići sa velikim imanjima", tacan: false, zasto: "Krajišnici su bili seljaci; plemića među Srbima bilo je malo."}
+          - {tekst: "Naredio mu je to sultan", tacan: false, zasto: "Sultan nije upravljao Habzburškom monarhijom, već je bio njen protivnik."}
+        pomoc:
+          - "Korak 1: Šta su krajišnici davali dvoru?"
+          - "Korak 2: Zašto je to dvoru bilo dragoceno?"
+          - "Iz lekcije: Krajina je bila stalan izvor iskusnih vojnika."
+        objasnjenje: "Povlastice su bile naknada za vojnu službu: Krajina je dvoru davala iskusne vojnike."
+        iz_udzbenika: {strana: 104, odeljak: "Srbi pod vlašću Habzburške monarhije", tekst: "Vojna krajina je za bečki dvor bila stalan izvor iskusnih vojnika."}
+
+      - id: l08-hab-izbor-najtezi-polozaj
+        vrsta: izbor
+        tezina: lako
+        pojmovi: [kmetstvo, krajisnici, plemstvo, gradjanstvo]
+        pitanje: "Koja je grupa Srba u Habzburškoj monarhiji živela najteže?"
+        odgovori:
+          - {tekst: "Zavisni seljaci", tacan: true}
+          - {tekst: "Građani u kraljevskim gradovima", tacan: false, zasto: "Građanstvo je bilo najbogatiji deo naroda."}
+          - {tekst: "Oficiri iz Vojne krajine", tacan: false, zasto: "Oficiri su mogli dobiti i plemićke titule."}
+          - {tekst: "Krajišnici", tacan: false, zasto: "Krajišnici su ratovali, ali su bili lično slobodni i bez poreza."}
+        pomoc:
+          - "Razmisli ko nije bio lično slobodan."
+          - "Oni su radili na tuđoj zemlji."
+          - "Iz lekcije: zovu se i kmetovi."
+        objasnjenje: "U najtežem položaju bili su zavisni seljaci (kmetovi) na feudalnim imanjima."
+        iz_udzbenika: {strana: 104, odeljak: "Srbi pod vlašću Habzburške monarhije", tekst: "U civilnim krajevima najteže su živeli zavisni seljaci na feudalnim imanjima."}
+
+      - id: l08-hab-izbor-pritisak-na-veru
+        vrsta: izbor
+        tezina: srednje
+        pojmovi: [unijacenje, kmetstvo]
+        pitanje: "Sa kakvim pritiskom su se suočavali pravoslavni zavisni seljaci u Habzburškoj monarhiji?"
+        odgovori:
+          - {tekst: "Da promene veru", tacan: true}
+          - {tekst: "Da se odsele u Beograd", tacan: false, zasto: "Takav pritisak se u lekciji ne pominje; Beograd je bio u drugom carstvu."}
+          - {tekst: "Da postanu trgovci", tacan: false, zasto: "Zavisni seljaci su bili vezani za rad na imanjima, a ne podsticani na trgovinu."}
+          - {tekst: "Da napuste zadruge", tacan: false, zasto: "Život u zadrugama je bio uobičajen i nije bio razlog pritiska."}
+        pomoc:
+          - "Pritisak je dolazio od Rimokatoličke crkve."
+          - "Seti se reči unijaćenje i pokatoličavanje."
+          - "Iz lekcije: seljaci su bili pravoslavni, a pritisak je bio verski."
+        objasnjenje: "Rimokatolička crkva je pokušavala da ih unijati ili pokatoliči."
+        iz_udzbenika: {strana: 104, odeljak: "Srbi pod vlašću Habzburške monarhije", tekst: "Rimokatolička crkva je pritiskala zavisne seljake da promene veru: bilo je pokušaja unijaćenja i pokatoličavanja."}
+
+      - id: l08-hab-uporedi-krajisnik-kmet
+        vrsta: uporedi
+        tezina: srednje
+        pojmovi: [krajisnici, kmetstvo]
+        a: "krajišnici"
+        b: "zavisni seljaci"
+        pitanje: "Na šta se odnosi tvrdnja: na prvo (krajišnici), na drugo (zavisni seljaci), na oba ili ni na jedno?"
+        tvrdnje:
+          - {tekst: "Bili su lično slobodni.", odgovor: a, zasto: "Krajišnici su bili slobodni, a kmetovi zavisni od feudalca."}
+          - {tekst: "Živeli su na feudalnim imanjima.", odgovor: b, zasto: "Feudalnih imanja nije bilo u Vojnoj krajini."}
+          - {tekst: "Morali su da idu u rat.", odgovor: a, zasto: "Vojna obaveza je bila dužnost krajišnika."}
+          - {tekst: "Živeli su u Habzburškoj monarhiji.", odgovor: oba, zasto: "Obe grupe su živele pod habzburškom vlašću."}
+          - {tekst: "Bavili su se zemljoradnjom.", odgovor: oba, zasto: "I krajišnici i zavisni seljaci bili su seljaci."}
+          - {tekst: "Bili su najbogatiji deo srpskog naroda.", odgovor: nijedan, zasto: "Najbogatije je bilo građanstvo."}
+        pomoc:
+          - "Ko je imao gospodara, a ko nije?"
+          - "Ko je imao vojnu obavezu?"
+          - "Iz lekcije: krajišnici su slobodni i ratuju, zavisni seljaci rade na feudalnim imanjima."
+        objasnjenje: "Krajišnici su slobodni, ali ratuju; zavisni seljaci ne ratuju, ali žive na feudalnim imanjima i mnogo teže."
+        iz_udzbenika: {strana: 104, odeljak: "Srbi pod vlašću Habzburške monarhije", tekst: "Krajišnici su bili slobodni i imali vojnu obavezu, a zavisni seljaci su živeli teže, na feudalnim imanjima."}
+
+      - id: l08-hab-zakljuci-cena-slobode
+        vrsta: zakljuci
+        tezina: tesko
+        pojmovi: [krajisnici, kmetstvo]
+        pitanje: "Zavisni seljak kaže krajišniku: „Lako je tebi!” Koji bi odgovor krajišnika bio najtačniji?"
+        odgovori:
+          - {tekst: "„Slobodan sam, ali za to plaćam ratovanjem.”", tacan: true}
+          - {tekst: "„Lako mi je, jer nemam nikakvih obaveza.”", tacan: false, zasto: "Krajišnici su imali veliku, vojnu obavezu."}
+          - {tekst: "„Nije mi lako, jer plaćam najveći porez.”", tacan: false, zasto: "Krajišnici su bili oslobođeni poreza."}
+          - {tekst: "„Nije mi lako, jer radim na zemlji svog feudalca.”", tacan: false, zasto: "U Vojnoj krajini nije bilo feudalnih poseda."}
+        pomoc:
+          - "Korak 1: Koje su prednosti krajišnika?"
+          - "Korak 2: Šta je dvor tražio zauzvrat?"
+          - "Iz lekcije: sloboda i oslobađanje od poreza išli su uz vojnu obavezu."
+        objasnjenje: "Krajišnik je imao slobodu i nije plaćao porez, ali je svaki čas mogao biti pozvan u rat."
+        iz_udzbenika: {strana: 104, odeljak: "Srbi pod vlašću Habzburške monarhije", tekst: "Krajišnici su bili slobodni i bez poreza, ali stalno izloženi ratu; zavisni seljaci nisu ratovali, ali su živeli teže."}
+
+      - id: l08-hab-izbor-kraljevski-gradovi
+        vrsta: izbor
+        tezina: srednje
+        pojmovi: [slobodni-kraljevski-gradovi, novi-sad, sombor]
+        pitanje: "Koji od ovih gradova su bili slobodni kraljevski gradovi sa razvijenim srpskim građanstvom? (više tačnih)"
+        odgovori:
+          - {tekst: "Novi Sad", tacan: true}
+          - {tekst: "Sombor", tacan: true}
+          - {tekst: "Temišvar", tacan: true}
+          - {tekst: "Beograd", tacan: false, zasto: "Beograd je bio pod osmanskom vlašću i središte pašaluka."}
+          - {tekst: "Kotor", tacan: false, zasto: "Kotor je na moru, u oblasti kojom je vladala Venecija."}
+        pomoc:
+          - "Traži gradove severno od Save i Dunava."
+          - "Jedan od njih je danas u Rumuniji."
+          - "Iz lekcije: uz ove gradove pominje se i Subotica."
+        objasnjenje: "Srpsko građanstvo se razvijalo u Novom Sadu, Somboru, Subotici i Temišvaru."
+        iz_udzbenika: {strana: 105, odeljak: "Srbi pod vlašću Habzburške monarhije", tekst: "Slobodni kraljevski gradovi sa srpskim građanstvom bili su Novi Sad, Sombor, Subotica i Temišvar."}
+
+      - id: l08-hab-izbor-slika-povelja
+        vrsta: izbor
+        slika_u_pitanju: true
+        tezina: lako
+        pojmovi: [sombor, slobodni-kraljevski-gradovi, marija-terezija]
+        pitanje: "Pogledaj ukrašenu povelju Sombora i pročitaj krupna slova desno. Koja vladarka je izdala povelju?"
+        odgovori:
+          - {tekst: "Marija Terezija", tacan: true}
+          - {tekst: "Marija Antoaneta", tacan: false, zasto: "Ona je bila francuska kraljica; na povelji piše drugo ime."}
+          - {tekst: "Katarina Velika", tacan: false, zasto: "Ona je bila ruska carica i nije izdavala povelje Somboru."}
+          - {tekst: "Kraljica Viktorija", tacan: false, zasto: "Viktorija je britanska kraljica iz XIX veka."}
+        osa: {naziv: "Vladavina Marije Terezije", od: 1740, do: 1780, traka: vladari}
+        pomoc:
+          - "Tekst je na latinskom, ali se ime lako prepoznaje."
+          - "Ova vladarka je nosila habzburšku krunu."
+          - "Iz lekcije: vladala je od 1740. do 1780. godine."
+        objasnjenje: "Na povelji piše „Maria Theresia” – to je Marija Terezija."
+        iz_udzbenika: {strana: 105, odeljak: "Srbi pod vlašću Habzburške monarhije", tekst: "Povelja slobodnog kraljevskog grada Sombora nosi ime Marije Terezije.", slika: "08-srpski-narod-pod-stranom-vlascu/02-povelja-grada-sombora.jpg"}
+
+      - id: l08-hab-izvor-povelja-vreme
+        vrsta: izvor
+        slika_u_pitanju: true
+        tezina: tesko
+        pojmovi: [sombor, slobodni-kraljevski-gradovi]
+        izvor:
+          autor: "Habzburški dvor"
+          naslov: "Povelja grada Sombora (opis)"
+          tekst: "Levo je grb: beli zamak sa kulama na crvenom polju, a iznad njega kruna. Desno, u okviru od vitica, krupnim slovima stoji ime vladarke koja povelju izdaje, a zatim njene titule na latinskom jeziku."
+          napomena: "Opis slike iz udžbenika, str. 105."
+        pitanje: "Pogledaj ime na povelji. Kada je ona mogla biti izdata?"
+        odgovori:
+          - {tekst: "Između 1740. i 1780.", tacan: true}
+          - {tekst: "Krajem XVII veka", tacan: false, zasto: "Ova vladarka tada još nije vladala; krajem XVII veka Srbi su dobili privilegije."}
+          - {tekst: "U XVI veku", tacan: false, zasto: "U XVI veku nastaje Vojna krajina, dva veka pre ove vladarke."}
+          - {tekst: "Posle 1790.", tacan: false, zasto: "Vladarka sa povelje umrla je deset godina ranije."}
+        osa: {naziv: "Vladavina Marije Terezije", od: 1740, do: 1780, traka: vladari}
+        pomoc:
+          - "Prvo pročitaj čije je ime na povelji."
+          - "Povelju može izdati samo onaj ko je tada na vlasti."
+          - "Iz lekcije: seti se godina vladavine Marije Terezije."
+        objasnjenje: "Povelja nosi ime Marije Terezije, pa je izdata za njene vladavine, 1740–1780."
+        iz_udzbenika: {strana: 105, odeljak: "Srbi pod vlašću Habzburške monarhije", tekst: "Na povelji Sombora čita se ime Marije Terezije, koja je vladala 1740–1780.", slika: "08-srpski-narod-pod-stranom-vlascu/02-povelja-grada-sombora.jpg"}
+
+      - id: l08-hab-izbor-gradjanstvo-znacaj
+        vrsta: izbor
+        tezina: srednje
+        pojmovi: [gradjanstvo, slobodni-kraljevski-gradovi]
+        pitanje: "Po čemu se srpsko građanstvo izdvajalo od ostalog naroda?"
+        odgovori:
+          - {tekst: "Bilo je najbogatije i najprosvećenije", tacan: true}
+          - {tekst: "Bilo je najbrojnije i živelo u zadrugama", tacan: false, zasto: "U zadrugama se živelo na selu i u Vojnoj krajini."}
+          - {tekst: "Imalo je zadatak da brani granicu", tacan: false, zasto: "Granicu su branili krajišnici."}
+          - {tekst: "Radilo je na feudalnim imanjima", tacan: false, zasto: "Na imanjima su radili zavisni seljaci."}
+        pomoc:
+          - "Građani su se bavili poslovima u gradu."
+          - "Pomisli ko je mogao da pomogne osnivanje škola."
+          - "Iz lekcije: imali su i novca i znanja."
+        objasnjenje: "Građanstvo je bilo najbogatiji i najprosvećeniji deo srpskog naroda."
+        iz_udzbenika: {strana: 105, odeljak: "Srbi pod vlašću Habzburške monarhije", tekst: "Srpsko građanstvo je postalo najbogatiji i najprosvećeniji deo naroda."}
+
+      - id: l08-hab-zakljuci-gradjanstvo-skole
+        vrsta: zakljuci
+        tezina: tesko
+        pojmovi: [gradjanstvo, kmetstvo]
+        pitanje: "Zašto je baš građanstvo, a ne seljaštvo, najviše pomagalo osnivanje srpskih škola?"
+        odgovori:
+          - {tekst: "Imalo je novca i shvatalo značaj obrazovanja", tacan: true}
+          - {tekst: "Seljacima je bilo zabranjeno da imaju veru", tacan: false, zasto: "Lekcija ne govori o takvoj zabrani, a vera ne objašnjava ko plaća škole."}
+          - {tekst: "Građani su bili oslobođeni svake vlasti", tacan: false, zasto: "I građani su živeli pod habzburškom vlašću."}
+          - {tekst: "Građani su bili obavezani na to vojnom službom", tacan: false, zasto: "Vojnu obavezu su imali krajišnici, a ne građani."}
+        pomoc:
+          - "Korak 1: Šta je potrebno da bi se osnovala škola?"
+          - "Korak 2: Ko je to od Srba imao?"
+          - "Iz lekcije: građanstvo je bilo najbogatije i najprosvećenije."
+        objasnjenje: "Za školu su potrebni novac i ljudi koji cene znanje, a oboje je imalo građanstvo."
+        iz_udzbenika: {strana: 105, odeljak: "Srbi pod vlašću Habzburške monarhije", tekst: "Građanstvo je bilo važno za osnivanje prosvetnih i kulturnih ustanova i čuvanje nacionalne svesti."}
+
+      - id: l08-hab-tn-plemici
+        vrsta: tacno_netacno
+        tezina: lako
+        pojmovi: [plemstvo, krajisnici]
+        tvrdnja: "Među Srbima u Habzburškoj monarhiji bilo je malo plemića."
+        tacno: true
+        pomoc:
+          - "Razmisli koje su grupe Srba bile brojne: krajišnici, seljaci…"
+          - "Titula se nije lako dobijala."
+          - "Iz lekcije: titule su dobijali uglavnom zaslužni oficiri."
+        objasnjenje: "Tačno – srpskih plemića bilo je malo, uglavnom oficira nagrađenih za ratne zasluge."
+        iz_udzbenika: {strana: 105, odeljak: "Srbi pod vlašću Habzburške monarhije", tekst: "Srba plemića bilo je malo; većinom su to bili oficiri iz Vojne krajine."}
+
+      - id: l08-hab-izbor-kako-do-titule
+        vrsta: izbor
+        tezina: srednje
+        pojmovi: [plemstvo, krajisnici, vojna-krajina]
+        pitanje: "Kako su Srbi u Habzburškoj monarhiji najčešće dolazili do plemićke titule?"
+        odgovori:
+          - {tekst: "Ratnim zaslugama kao oficiri", tacan: true}
+          - {tekst: "Službom kod beogradskog paše", tacan: false, zasto: "Osmanski paša nije mogao da deli habzburške titule."}
+          - {tekst: "Završavanjem Karlovačke gimnazije", tacan: false, zasto: "Gimnazija je davala znanje, a ne plemstvo."}
+          - {tekst: "Izborom na čelo porodične zadruge", tacan: false, zasto: "Starešina zadruge je imao ugled u porodici, ali ne i titulu."}
+        pomoc:
+          - "Dvor je nagrađivao one koji su mu bili korisni."
+          - "Većina ih je dolazila iz Vojne krajine."
+          - "Iz lekcije: nagrađivana je hrabrost u ratu."
+        objasnjenje: "Plemićke titule su dobijali uglavnom oficiri iz Vojne krajine za ratne zasluge."
+        iz_udzbenika: {strana: 105, odeljak: "Srbi pod vlašću Habzburške monarhije", tekst: "Titule su dobijali uglavnom oficiri iz Vojne krajine, za zasluge u ratu."}
+
+      - id: l08-hab-izbor-slika-zadruga
+        vrsta: izbor
+        slika_u_pitanju: true
+        tezina: lako
+        pojmovi: [porodicna-zadruga]
+        pitanje: "Na fotografiji je velika seoska porodica: više odraslih i mnogo dece. Kako se zvala zajednica u kojoj više rodbinskih porodica živi i radi zajedno?"
+        odgovori:
+          - {tekst: "Porodična zadruga", tacan: true}
+          - {tekst: "Knežina", tacan: false, zasto: "Knežina je bila udruženje više sela u Beogradskom pašaluku."}
+          - {tekst: "Mitropolija", tacan: false, zasto: "Mitropolija je crkvena oblast."}
+          - {tekst: "Gimnazija", tacan: false, zasto: "Gimnazija je škola."}
+        pomoc:
+          - "Traži naziv za veliku porodicu, a ne za oblast ili školu."
+          - "Na čelu te zajednice bio je starešina."
+          - "Iz lekcije: reč počinje slovom Z i ima veze sa rečju „drug”."
+        objasnjenje: "Velika rodbinska zajednica na selu zvala se porodična zadruga."
+        iz_udzbenika: {strana: 105, odeljak: "Znatiželja: Porodični život Srba", tekst: "Na selu i u Vojnoj krajini živelo se u velikim rodbinskim zajednicama, porodičnim zadrugama.", slika: "08-srpski-narod-pod-stranom-vlascu/03-porodicna-zadruga.jpg"}
+
+      - id: l08-hab-dopuni-zadruga
+        vrsta: dopuni
+        tezina: lako
+        pojmovi: [porodicna-zadruga]
+        pitanje: "Dopuni rečenicu o porodičnoj zadruzi."
+        tekst: "Zadrugu je vodio izabrani {{starešina}}, a kućnim poslovima upravljala je {{domaćica}}."
+        ponudjene: ["starešina", "domaćica", "spahija", "mitropolit"]
+        pomoc:
+          - "Jedno je bio muškarac, a drugo žena iz zadruge."
+          - "Spahija i mitropolit nisu bili članovi seoske porodice."
+          - "Iz lekcije: prva reč liči na „stariji”, a druga na „dom”."
+        objasnjenje: "Zadrugu je vodio starešina, a o kućnim poslovima se starala domaćica."
+        iz_udzbenika: {strana: 105, odeljak: "Znatiželja: Porodični život Srba", tekst: "Zadruga je imala izabranog starešinu i domaćicu koja je upravljala kućnim poslovima."}
+
+      - id: l08-hab-tn-zena-na-selu
+        vrsta: tacno_netacno
+        tezina: lako
+        pojmovi: [porodicna-zadruga]
+        tvrdnja: "Žena na selu radila je samo kućne poslove i nije išla u polje."
+        tacno: false
+        ispravke:
+          - {tekst: "Žena na selu radila je i u polju i u kući.", tacan: true}
+          - {tekst: "Žena na selu radila je samo u polju.", tacan: false, zasto: "Pored polja, žena je pripremala i hranu i odeću."}
+          - {tekst: "Žena na selu nije imala nikakvih poslova.", tacan: false, zasto: "Žene su imale mnogo posla, i u polju i u kući."}
+        pomoc:
+          - "Seoska porodica je sama proizvodila gotovo sve što joj treba."
+          - "Svaka ruka je bila potrebna, naročito leti."
+          - "Iz lekcije: žena je imala poslove na dva mesta."
+        objasnjenje: "Netačno – žena je radila u polju, ali i pripremala hranu i odeću za porodicu."
+        iz_udzbenika: {strana: 105, odeljak: "Znatiželja: Porodični život Srba", tekst: "Žena na selu radila je u polju, a pripremala je i hranu i odeću."}
+
+      - id: l08-hab-povezi-slojevi
+        vrsta: povezi
+        tezina: srednje
+        pojmovi: [krajisnici, kmetstvo, gradjanstvo, plemstvo]
+        pitanje: "Poveži grupu Srba u Habzburškoj monarhiji sa njenim opisom."
+        parovi:
+          - ["krajišnici", "čuvaju granicu i ne plaćaju porez"]
+          - ["zavisni seljaci", "rade na feudalnim imanjima"]
+          - ["građani", "žive u slobodnim kraljevskim gradovima"]
+          - ["plemići", "malobrojni, nagrađeni za ratne zasluge"]
+        pomoc:
+          - "Pođi od one grupe čije ime kaže gde živi."
+          - "Razmisli ko nema ličnu slobodu."
+          - "Iz lekcije: plemićke titule su dobijali oficiri."
+        objasnjenje: "Krajišnici čuvaju granicu, zavisni seljaci rade na imanjima, građani žive u gradovima, a plemići su malobrojni oficiri."
+        iz_udzbenika: {strana: 104, odeljak: "Srbi pod vlašću Habzburške monarhije", tekst: "Srpsko društvo u Habzburškoj monarhiji činili su krajišnici, zavisni seljaci, građani i malobrojni plemići."}
+
+      - id: l08-hab-ko-sam-krajisnik
+        vrsta: ko_sam
+        tezina: lako
+        pojmovi: [krajisnici, vojna-krajina]
+        tragovi:
+          - "Živim u posebnoj oblasti kojom upravlja bečki dvor."
+          - "Obrađujem zemlju, ali nemam gospodara i ne plaćam porez."
+          - "Kad me pozovu, uzimam oružje i branim granicu."
+        odgovori:
+          - {tekst: "Krajišnik", tacan: true}
+          - {tekst: "Zavisni seljak", tacan: false, zasto: "Zavisni seljak je radio na feudalnom imanju i imao je gospodara."}
+          - {tekst: "Oborknez", tacan: false, zasto: "Oborknez je bio starešina knežine u Osmanskom carstvu."}
+          - {tekst: "Građanin Novog Sada", tacan: false, zasto: "Građanin je živeo u gradu i nije obrađivao zemlju na granici."}
+        objasnjenje: "To je krajišnik – slobodan seljak-vojnik iz Vojne krajine."
+        iz_udzbenika: {strana: 104, odeljak: "Srbi pod vlašću Habzburške monarhije", tekst: "Krajišnici su bili lično slobodni, bez poreza, ali sa vojnom obavezom."}
+
+      - id: l08-hab-objasni-krajisnici
+        vrsta: objasni
+        tezina: lako
+        pojmovi: [krajisnici, vojna-krajina]
+        pitanje: "Objasni kako su živeli krajišnici: koje su povlastice, a koje obaveze imali."
+        uzor: "Krajišnici su živeli u Vojnoj krajini, pograničnoj oblasti Habzburške monarhije. Bili su slobodni seljaci, nisu imali feudalca i nisu plaćali porez. Zauzvrat su morali da ratuju za bečki dvor, prvo protiv Turaka, a kasnije i na drugim ratištima."
+        ideje:
+          - "Živeli su u pograničnoj oblasti, Vojnoj krajini."
+          - "Bili su lično slobodni i bez feudalca."
+          - "Nisu plaćali porez."
+          - "Imali su vojnu obavezu."
+        objasnjenje: "Krajišnici su slobodu i oslobađanje od poreza plaćali vojnom službom."
+        iz_udzbenika: {strana: 104, odeljak: "Srbi pod vlašću Habzburške monarhije", tekst: "Krajišnici su bili slobodni i bez poreza, ali su morali da služe vojsku."}
+
+  # ==========================================================================
+  - naslov: "Verske i kulturne prilike"
+    zadaci:
+      - id: l08-ver-izbor-privilegije
+        vrsta: izbor
+        tezina: lako
+        pojmovi: [privilegije]
+        pitanje: "Šta su bile privilegije koje su Srbi imali u Habzburškoj monarhiji?"
+        odgovori:
+          - {tekst: "Povlastice, to jest posebna prava", tacan: true}
+          - {tekst: "Posebni porezi za Srbe", tacan: false, zasto: "Privilegije daju prava, a ne nove namete."}
+          - {tekst: "Srpski gradovi na granici", tacan: false, zasto: "Privilegije nisu mesta, nego prava."}
+          - {tekst: "Odredi srpskih dobrovoljaca", tacan: false, zasto: "Dobrovoljci su se zvali frajkori."}
+        pomoc:
+          - "Danas kažemo da je neko privilegovan kada ima nešto što drugi nemaju."
+          - "Jedna od njih bila je sloboda veroispovesti."
+          - "Iz lekcije: car je Srbima nešto dozvolio i priznao."
+        objasnjenje: "Privilegije su povlastice, posebna prava koja je Srbima priznao car."
+        iz_udzbenika: {strana: 106, odeljak: "Verske i kulturne prilike među Srbima u Habzburškoj monarhiji", tekst: "Srbi su u Habzburškoj monarhiji uživali privilegije, to jest povlastice."}
+
+      - id: l08-ver-izbor-kad-privilegije
+        vrsta: izbor
+        tezina: srednje
+        pojmovi: [privilegije, seobe-srba]
+        pitanje: "Kada su Srbi dobili privilegije u Habzburškoj monarhiji?"
+        odgovori:
+          - {tekst: "Krajem XVII veka, u doba Velike seobe", tacan: true}
+          - {tekst: "Početkom XVI veka, sa Vojnom krajinom", tacan: false, zasto: "Vojna krajina je nastala u XVI veku, ali privilegije su došle kasnije."}
+          - {tekst: "Godine 1790, na Temišvarskom saboru", tacan: false, zasto: "Na saboru je tražena autonomija, a privilegije su tada bile stare oko sto godina."}
+          - {tekst: "Početkom XIX veka, posle Napoleona", tacan: false, zasto: "Privilegije su mnogo starije od Napoleonovog doba."}
+        pomoc:
+          - "Dobili su ih kada se veliki broj Srba doselio."
+          - "To je bilo pre XVIII veka."
+          - "Iz lekcije: u vreme i neposredno posle Velike seobe."
+        objasnjenje: "Privilegije su dobijene krajem XVII veka, u vreme i neposredno posle Velike seobe."
+        iz_udzbenika: {strana: 106, odeljak: "Verske i kulturne prilike među Srbima u Habzburškoj monarhiji", tekst: "Srbi su privilegije dobili krajem XVII veka, za vreme i odmah posle Velike seobe."}
+
+      - id: l08-ver-izbor-cuvar-privilegija
+        vrsta: izbor
+        tezina: lako
+        pojmovi: [karlovacka-mitropolija, privilegije]
+        pitanje: "Ko je čuvao privilegije Srba u Habzburškoj monarhiji?"
+        odgovori:
+          - {tekst: "Srpska crkva, to jest Karlovačka mitropolija", tacan: true}
+          - {tekst: "Beogradski paša i njegovi janičari", tacan: false, zasto: "Paša i janičari su bili u Osmanskom carstvu."}
+          - {tekst: "Rimokatolička crkva i njeni biskupi", tacan: false, zasto: "Rimokatolička crkva je, naprotiv, pritiskala Srbe da promene veru."}
+          - {tekst: "Knežinska samouprava i njeni oborknezovi", tacan: false, zasto: "Knežinska samouprava je postojala u Beogradskom pašaluku."}
+        pomoc:
+          - "To je ustanova koja je okupljala sve pravoslavne Srbe u carstvu."
+          - "Njeno sedište bilo je u Sremskim Karlovcima."
+          - "Iz lekcije: na njenom čelu je bio mitropolit."
+        objasnjenje: "Privilegije je čuvala srpska crkva, organizovana u Karlovačku mitropoliju."
+        iz_udzbenika: {strana: 106, odeljak: "Verske i kulturne prilike među Srbima u Habzburškoj monarhiji", tekst: "Čuvar privilegija bila je srpska crkva, organizovana kao Karlovačka mitropolija."}
+
+      - id: l08-ver-tn-sloboda-vere
+        vrsta: tacno_netacno
+        tezina: lako
+        pojmovi: [privilegije]
+        tvrdnja: "Srbi u Habzburškoj monarhiji imali su priznatu slobodu veroispovesti."
+        tacno: true
+        pomoc:
+          - "Šta su sve obuhvatale privilegije?"
+          - "Srpska crkva je tamo imala svoju mitropoliju."
+          - "Iz lekcije: to je jedna od najvažnijih povlastica, iako je bilo pritisaka."
+        objasnjenje: "Tačno – sloboda veroispovesti bila je deo privilegija, iako je bilo pritisaka da Srbi promene veru."
+        iz_udzbenika: {strana: 106, odeljak: "Verske i kulturne prilike među Srbima u Habzburškoj monarhiji", tekst: "Srbi su imali slobodu veroispovesti i pravo na crkveno-narodne sabore."}
+
+      - id: l08-ver-dopuni-sabori
+        vrsta: dopuni
+        tezina: lako
+        pojmovi: [crkveno-narodni-sabori, privilegije]
+        pitanje: "Dopuni rečenicu o srpskim saborima."
+        tekst: "Srbi su smeli da održavaju {{crkveno-narodne}} sabore, ali samo uz dozvolu {{cara}}."
+        ponudjene: ["crkveno-narodne", "cara", "sultana", "knežinske"]
+        pomoc:
+          - "Sabori su se održavali u Habzburškoj monarhiji. Ko je tamo vladar?"
+          - "Na saborima su bili i sveštenici i predstavnici naroda."
+          - "Iz lekcije: prvi deo naziva govori o crkvi i narodu."
+        objasnjenje: "Srbi su uz carevu dozvolu održavali crkveno-narodne sabore."
+        iz_udzbenika: {strana: 106, odeljak: "Verske i kulturne prilike među Srbima u Habzburškoj monarhiji", tekst: "Srbi su imali pravo da uz dozvolu cara održavaju crkveno-narodne sabore."}
+
+      - id: l08-ver-povezi-ucesnici-sabora
+        vrsta: povezi
+        tezina: tesko
+        pojmovi: [crkveno-narodni-sabori, gradjanstvo, plemstvo, temisvarski-sabor]
+        pitanje: "Poveži grupu sa vremenom od kada učestvuje na crkveno-narodnim saborima."
+        parovi:
+          - ["sveštenici i oficiri", "od početka"]
+          - ["građani", "od sredine XVIII veka"]
+          - ["plemići", "od Temišvarskog sabora"]
+        osa: {naziv: "Temišvarski sabor", od: 1790, traka: dogadjaji}
+        pomoc:
+          - "Ko je u srpskom narodu najpre imao ugled i uticaj?"
+          - "Građanstvo je ojačalo tokom XVIII veka."
+          - "Iz lekcije: plemići su se pridružili poslednji, 1790. godine."
+        objasnjenje: "Prvo su učestvovali sveštenici i oficiri, zatim građani, a plemići tek 1790."
+        iz_udzbenika: {strana: 106, odeljak: "Verske i kulturne prilike među Srbima u Habzburškoj monarhiji", tekst: "Na saborima su prvo bili sveštenstvo i oficiri, od sredine XVIII veka i građanstvo, a 1790. i plemstvo."}
+
+      - id: l08-ver-datum-temisvarski-sabor
+        vrsta: datum
+        tezina: lako
+        pojmovi: [temisvarski-sabor]
+        dogadjaj: "Temišvarski sabor"
+        pitanje: "Koje godine je održan Temišvarski sabor?"
+        godina: 1790
+        traka: dogadjaji
+        pomoc:
+          - "Održan je u vreme Kočine krajine."
+          - "To je godina u kojoj je umro Josif II."
+          - "Iz lekcije: godinu dana pre Svištovskog mira."
+        objasnjenje: "Temišvarski sabor je održan 1790. godine."
+        iz_udzbenika: {strana: 106, odeljak: "Verske i kulturne prilike među Srbima u Habzburškoj monarhiji", tekst: "Na Temišvarskom saboru 1790. učestvovalo je i srpsko plemstvo."}
+
+      - id: l08-ver-izbor-zahtev-sabora
+        vrsta: izbor
+        tezina: lako
+        pojmovi: [temisvarski-sabor]
+        pitanje: "Šta su Srbi na Temišvarskom saboru tražili od cara?"
+        odgovori:
+          - {tekst: "Autonomnu teritoriju u Banatu", tacan: true}
+          - {tekst: "Povratak pod vlast sultana", tacan: false, zasto: "Srbi nisu tražili osmansku vlast, već veća prava u Habzburškoj monarhiji."}
+          - {tekst: "Ukidanje Karlovačke mitropolije", tacan: false, zasto: "Mitropolija je čuvala njihova prava, pa su birali i novog mitropolita."}
+          - {tekst: "Rat protiv Mletačke republike", tacan: false, zasto: "Sabor se bavio položajem Srba, a ne ratom sa Venecijom."}
+        osa: {naziv: "Temišvarski sabor", od: 1790, traka: dogadjaji}
+        pomoc:
+          - "Želeli su da na jednom prostoru sami uređuju svoje poslove."
+          - "Temišvar je grad u toj oblasti."
+          - "Iz lekcije: ključna reč je autonomija."
+        objasnjenje: "Na saboru je zatražena autonomna srpska teritorija u Banatu."
+        iz_udzbenika: {strana: 106, odeljak: "Verske i kulturne prilike među Srbima u Habzburškoj monarhiji", tekst: "Srbi su od cara tražili autonomnu teritoriju u Banatu."}
+
+      - id: l08-ver-tn-autonomija
+        vrsta: tacno_netacno
+        tezina: srednje
+        pojmovi: [temisvarski-sabor]
+        tvrdnja: "Car je ispunio zahtev Temišvarskog sabora i Srbi su u Banatu dobili autonomnu teritoriju."
+        tacno: false
+        ispravke:
+          - {tekst: "Zahtev nije ispunjen, ali je autonomija ostala važna težnja Srba.", tacan: true}
+          - {tekst: "Zahtev nije ispunjen, pa su Srbi od autonomije odustali.", tacan: false, zasto: "Zahtev nije ispunjen, ali Srbi od te želje nisu odustali."}
+          - {tekst: "Car je umesto u Banatu dao autonomiju u Dalmaciji.", tacan: false, zasto: "Dalmacija je 1790. još bila pod Venecijom."}
+        osa: {naziv: "Temišvarski sabor", od: 1790, traka: dogadjaji}
+        pomoc:
+          - "Da li se autonomna teritorija posle 1790. negde u lekciji pominje kao postojeća?"
+          - "Jedna želja može dugo da ostane samo želja."
+          - "Iz lekcije: autonomija je i dalje bila cilj, dakle nije bila dobijena."
+        objasnjenje: "Netačno – zahtev nije ispunjen, ali je autonomija ostala jedna od glavnih težnji Srba."
+        iz_udzbenika: {strana: 106, odeljak: "Verske i kulturne prilike među Srbima u Habzburškoj monarhiji", tekst: "Zahtev za autonomijom nije ispunjen, ali je autonomija ostala jedna od glavnih težnji Srba."}
+
+      - id: l08-ver-izvor-zahtev
+        vrsta: izvor
+        tezina: tesko
+        pojmovi: [temisvarski-sabor, crkveno-narodni-sabori]
+        izvor:
+          autor: "Učesnici Temišvarskog sabora"
+          naslov: "Zahtev caru, 1790. (prepričano)"
+          tekst: "Predstavnici sveštenstva, oficira, građana i plemstva mole cara da srpskom narodu dodeli posebnu oblast u Banatu sa autonomijom."
+          napomena: "Zahtev je prepričan prema udžbeniku, str. 106; nije reč o doslovnom tekstu."
+        pitanje: "Šta iz ovog zahteva možeš da zaključiš o Srbima 1790?"
+        odgovori:
+          - {tekst: "Hteli su veća prava unutar Habzburške monarhije", tacan: true}
+          - {tekst: "Hteli su da se svi vrate u Beogradski pašaluk", tacan: false, zasto: "Traže oblast u Banatu, a ne seobu na jug."}
+          - {tekst: "Bili su zadovoljni i ništa nisu želeli da menjaju", tacan: false, zasto: "Ko traži novu oblast, želi promenu."}
+          - {tekst: "Hteli su da ukinu carsku vlast u celoj Austriji", tacan: false, zasto: "Obraćaju se caru molbom, dakle priznaju njegovu vlast."}
+        osa: {naziv: "Temišvarski sabor", od: 1790, traka: dogadjaji}
+        pomoc:
+          - "Kome se obraćaju i na koji način?"
+          - "Autonomija znači da deo države sam uređuje svoje poslove."
+          - "Iz lekcije: autonomija je bila jedna od glavnih težnji Srba."
+        objasnjenje: "Srbi nisu tražili izlazak iz carstva, već posebnu oblast i veća prava u njemu."
+        iz_udzbenika: {strana: 106, odeljak: "Verske i kulturne prilike među Srbima u Habzburškoj monarhiji", tekst: "Predstavnici Srba tražili su od cara autonomnu teritoriju u Banatu."}
+
+      - id: l08-ver-izbor-novi-mitropolit
+        vrsta: izbor
+        tezina: lako
+        pojmovi: [stefan-stratimirovic, temisvarski-sabor]
+        pitanje: "Ko je na Temišvarskom saboru izabran za mitropolita?"
+        odgovori:
+          - {tekst: "Stefan Stratimirović", tacan: true}
+          - {tekst: "Dositej Obradović", tacan: false, zasto: "Dositej je bio književnik i filozof, a ne mitropolit."}
+          - {tekst: "Koča Anđelković", tacan: false, zasto: "Koča je bio kapetan srpskih dobrovoljaca."}
+          - {tekst: "Josif II", tacan: false, zasto: "Josif II je bio car, a ne crkveni poglavar."}
+        osa: {naziv: "Stefan Stratimirović (život)", od: 1757, do: 1836, traka: vladari}
+        pomoc:
+          - "Tokom svoje službe najviše se bavio školama."
+          - "Nije bio ni vojnik ni pisac, već čovek crkve."
+          - "Iz lekcije: živeo je od 1757. do 1836. godine."
+        objasnjenje: "Za karlovačkog mitropolita izabran je Stefan Stratimirović."
+        iz_udzbenika: {strana: 106, odeljak: "Verske i kulturne prilike među Srbima u Habzburškoj monarhiji", tekst: "Na saboru 1790. za mitropolita je izabran Stefan Stratimirović."}
+
+      - id: l08-ver-izbor-slika-portret
+        vrsta: izbor
+        slika_u_pitanju: true
+        tezina: lako
+        pojmovi: [stefan-stratimirovic, karlovacka-mitropolija]
+        pitanje: "Pogledaj portret: duga seda brada, crvena odežda ukrašena vezom i orden na grudima. Kojoj grupi ljudi je pripadao ovaj Srbin?"
+        odgovori:
+          - {tekst: "Visokom sveštenstvu", tacan: true}
+          - {tekst: "Seoskim knezovima", tacan: false, zasto: "Oborknez je bio seljak i ne bi nosio ovakvu odeždu."}
+          - {tekst: "Trgovcima iz Novog Sada", tacan: false, zasto: "Građani i trgovci su nosili gradsko odelo, a ne crkvenu odeždu."}
+          - {tekst: "Frajkorima", tacan: false, zasto: "Frajkori su bili vojnici sa puškom i sabljom."}
+        pomoc:
+          - "Pažljivo pogledaj odeću."
+          - "Takvu odeždu ne nosi ni vojnik ni seljak."
+          - "Iz lekcije: ovaj čovek je bio na čelu Karlovačke mitropolije."
+        objasnjenje: "Portret prikazuje mitropolita Stefana Stratimirovića, poglavara srpske crkve u Habzburškoj monarhiji."
+        iz_udzbenika: {strana: 106, odeljak: "Verske i kulturne prilike među Srbima u Habzburškoj monarhiji", tekst: "Stefan Stratimirović bio je karlovački mitropolit i jedna od najvažnijih ličnosti među Srbima u monarhiji.", slika: "08-srpski-narod-pod-stranom-vlascu/04-stefan-stratimirovic.jpg"}
+
+      - id: l08-ver-izbor-slika-patrijarsija
+        vrsta: izbor
+        slika_u_pitanju: true
+        tezina: lako
+        pojmovi: [karlovacka-mitropolija]
+        pitanje: "Na gravuri iz XIX veka je zgrada u kojoj je bilo središte srpske crkve u Habzburškoj monarhiji. U kom mestu se nalazi?"
+        odgovori:
+          - {tekst: "U Sremskim Karlovcima", tacan: true}
+          - {tekst: "U Beogradu", tacan: false, zasto: "Beograd je u XVIII veku bio pod osmanskom vlašću i nije bio središte crkve u monarhiji."}
+          - {tekst: "U Novom Sadu", tacan: false, zasto: "Novi Sad je bio važan grad srpskog građanstva, ali ne i sedište mitropolije."}
+          - {tekst: "U Temišvaru", tacan: false, zasto: "U Temišvaru je održan sabor 1790, ali mitropolija nije imala sedište tamo."}
+        pomoc:
+          - "Kako se zvala mitropolija Srba u Habzburškoj monarhiji?"
+          - "U istom mestu osnovane su i gimnazija i bogoslovija."
+          - "Iz lekcije: mitropolija je dobila ime po tom mestu – Karlovačka."
+        objasnjenje: "Zgrada patrijaršije je u Sremskim Karlovcima, središtu srpske crkve u monarhiji."
+        iz_udzbenika: {strana: 106, odeljak: "Verske i kulturne prilike među Srbima u Habzburškoj monarhiji", tekst: "Udžbenik prikazuje zgradu patrijaršije u Sremskim Karlovcima u XIX veku.", slika: "08-srpski-narod-pod-stranom-vlascu/05-patrijarsija-u-sremskim-karlovcima.jpg"}
+
+      - id: l08-ver-datum-marija-terezija
+        vrsta: datum
+        tezina: srednje
+        pojmovi: [marija-terezija]
+        dogadjaj: "Vladavina Marije Terezije"
+        pitanje: "Od koje do koje godine je vladala Marija Terezija?"
+        od: 1740
+        do: 1780
+        traka: vladari
+        pomoc:
+          - "Na vlast je došla ubrzo posle Beogradskog mira."
+          - "Vladala je četrdeset godina."
+          - "Iz lekcije: njen sin Josif II je zatim vladao do 1790, punih deset godina."
+        objasnjenje: "Marija Terezija je vladala od 1740. do 1780. godine."
+        iz_udzbenika: {strana: 106, odeljak: "Verske i kulturne prilike među Srbima u Habzburškoj monarhiji", tekst: "Marija Terezija (1740–1780) sprovela je reforme koje su promenile položaj srpske crkve i škola."}
+
+      - id: l08-ver-izbor-skole-drzavne
+        vrsta: izbor
+        tezina: srednje
+        pojmovi: [marija-terezija, karlovacka-mitropolija]
+        pitanje: "Šta se u vreme Marije Terezije promenilo u srpskim školama?"
+        odgovori:
+          - {tekst: "Prešle su iz nadležnosti crkve u ruke države", tacan: true}
+          - {tekst: "Zatvorene su i zamenjene vojnim logorima", tacan: false, zasto: "Škole nisu zatvorene, promenilo se ko njima upravlja."}
+          - {tekst: "Prešle su iz ruku države u nadležnost crkve", tacan: false, zasto: "Bilo je obrnuto."}
+          - {tekst: "Preseljene su u Beogradski pašaluk", tacan: false, zasto: "Marija Terezija nije vladala Beogradskim pašalukom."}
+        osa: {naziv: "Vladavina Marije Terezije", od: 1740, do: 1780, traka: vladari}
+        pomoc:
+          - "Ko je pre reformi vodio srpske škole?"
+          - "Prosvećeni vladari su želeli da sami uređuju obrazovanje."
+          - "Iz lekcije: škole su izuzete iz nadležnosti crkve."
+        objasnjenje: "Srpske škole su reformama postale državne ustanove."
+        iz_udzbenika: {strana: 106, odeljak: "Verske i kulturne prilike među Srbima u Habzburškoj monarhiji", tekst: "Reformama Marije Terezije srpske škole izuzete su iz nadležnosti crkve i postale državne."}
+
+      - id: l08-ver-lanac-mitropolit-vlast
+        vrsta: lanac
+        tezina: tesko
+        pojmovi: [marija-terezija, karlovacka-mitropolija]
+        karike:
+          - "Marija Terezija sprovodi reforme i jača državu"
+          - "?"
+          - "Karlovački mitropolit ostaje samo verski poglavar Srba"
+        praznina: 1
+        odgovori:
+          - {tekst: "Mitropolit gubi svetovna ovlašćenja", tacan: true}
+          - {tekst: "Mitropolit dobija pravo da vodi vojsku", tacan: false, zasto: "Da je dobio novu vlast, ne bi ostao samo verski poglavar."}
+          - {tekst: "Ukida se Karlovačka mitropolija", tacan: false, zasto: "Mitropolija je nastavila da postoji i posle Marije Terezije."}
+          - {tekst: "Srbi gube slobodu veroispovesti", tacan: false, zasto: "Reforma je smanjila vlast mitropolita, a verski poglavar je ostao."}
+        osa: {naziv: "Vladavina Marije Terezije", od: 1740, do: 1780, traka: vladari}
+        pomoc:
+          - "Pročitaj poslednju kariku: šta mu je ostalo? Šta je onda izgubio?"
+          - "Pored verskih postoje i drugi, državni i narodni poslovi."
+          - "Iz lekcije: reč „svetovni” znači suprotno od „verski”."
+        objasnjenje: "Reformama je mitropolitu oduzeta svetovna vlast, pa je ostao samo verski poglavar."
+        iz_udzbenika: {strana: 106, odeljak: "Verske i kulturne prilike među Srbima u Habzburškoj monarhiji", tekst: "U vreme Marije Terezije mitropolit gubi svetovna ovlašćenja i ostaje verski poglavar pravoslavnih Srba."}
+
+      - id: l08-ver-zakljuci-ko-odlucuje
+        vrsta: zakljuci
+        tezina: srednje
+        pojmovi: [marija-terezija, karlovacka-mitropolija]
+        pitanje: "Srpski učitelj 1779. godine želi da promeni raspored predmeta. Kome bi, posle reformi, trebalo da se obrati?"
+        odgovori:
+          - {tekst: "Državnim vlastima", tacan: true}
+          - {tekst: "Karlovačkom mitropolitu", tacan: false, zasto: "Škole su reformama izuzete iz nadležnosti crkve."}
+          - {tekst: "Beogradskom paši", tacan: false, zasto: "Paša nije imao vlast u Habzburškoj monarhiji."}
+          - {tekst: "Oborknezu", tacan: false, zasto: "Oborknezovi su upravljali knežinama u Beogradskom pašaluku."}
+        osa: {naziv: "Vladavina Marije Terezije", od: 1740, do: 1780, traka: vladari}
+        pomoc:
+          - "Korak 1: Ko je 1779. na vlasti u Habzburškoj monarhiji?"
+          - "Korak 2: Kome škole pripadaju posle njenih reformi?"
+          - "Iz lekcije: srpske škole više nisu crkvene."
+        objasnjenje: "Posle reformi Marije Terezije škole su bile državne, pa je o njima odlučivala država."
+        iz_udzbenika: {strana: 106, odeljak: "Verske i kulturne prilike među Srbima u Habzburškoj monarhiji", tekst: "Srpske škole izuzete su iz nadležnosti crkve i postale državne."}
+
+      - id: l08-ver-datum-gimnazija
+        vrsta: datum
+        tezina: srednje
+        pojmovi: [karlovacka-gimnazija]
+        dogadjaj: "Karlovačka gimnazija"
+        pitanje: "Koje godine je osnovana Karlovačka gimnazija?"
+        godina: 1791
+        traka: ideje
+        pomoc:
+          - "Osnovana je za vreme mitropolita Stratimirovića, izabranog 1790."
+          - "Te godine je završen i jedan austrijsko-turski rat."
+          - "Iz lekcije: počela je da radi naredne, 1792. godine."
+        objasnjenje: "Karlovačka gimnazija je osnovana 1791, a počela je da radi 1792."
+        iz_udzbenika: {strana: 106, odeljak: "Verske i kulturne prilike među Srbima u Habzburškoj monarhiji", tekst: "Karlovačka gimnazija osnovana je 1791. godine."}
+
+      - id: l08-ver-tn-gimnazija-rad
+        vrsta: tacno_netacno
+        tezina: tesko
+        pojmovi: [karlovacka-gimnazija]
+        tvrdnja: "Karlovačka gimnazija počela je sa radom iste godine kada je i osnovana."
+        tacno: false
+        ispravke:
+          - {tekst: "Počela je sa radom godinu dana posle osnivanja.", tacan: true}
+          - {tekst: "Počela je sa radom godinu dana pre osnivanja.", tacan: false, zasto: "Škola ne može da radi pre nego što je osnovana."}
+          - {tekst: "Počela je sa radom tek 1816. godine.", tacan: false, zasto: "Godine 1816. počela je da radi gimnazija u Novom Sadu."}
+        osa: {naziv: "Karlovačka gimnazija", od: 1791, traka: ideje}
+        pomoc:
+          - "Od odluke da se škola osnuje do prvog časa može proći neko vreme."
+          - "Osnovana je 1791. godine."
+          - "Iz lekcije: za ovu školu pominju se dve uzastopne godine."
+        objasnjenje: "Netačno – osnovana je 1791, a počela je sa radom 1792."
+        iz_udzbenika: {strana: 106, odeljak: "Verske i kulturne prilike među Srbima u Habzburškoj monarhiji", tekst: "Karlovačka gimnazija osnovana je 1791, a sa radom je počela 1792."}
+
+      - id: l08-ver-poredjaj-skole
+        vrsta: poredjaj
+        tezina: srednje
+        pojmovi: [karlovacka-gimnazija, karlovacka-bogoslovija, stefan-stratimirovic, novi-sad]
+        pitanje: "Poređaj događaje o Stratimiroviću i srpskim školama od najranijeg do najkasnijeg."
+        stavke:
+          - {tekst: "Stratimirović je izabran za mitropolita na Temišvarskom saboru", godina: 1790, naziv: "Temišvarski sabor", traka: dogadjaji}
+          - {tekst: "Osnovana je Karlovačka gimnazija", godina: 1791, naziv: "Karlovačka gimnazija", traka: ideje}
+          - {tekst: "Osnovana je Karlovačka bogoslovija", godina: 1794, naziv: "Karlovačka bogoslovija", traka: ideje}
+          - {tekst: "Osnovana je gimnazija u Novom Sadu", godina: 1810, naziv: "Gimnazija u Novom Sadu", traka: ideje}
+        pomoc:
+          - "Škole su osnovane zalaganjem mitropolita, dakle posle njegovog izbora."
+          - "U Karlovcima je prvo osnovana opšta škola, a zatim škola za sveštenike."
+          - "Iz lekcije: novosadska gimnazija je jedina iz XIX veka."
+        objasnjenje: "Izbor Stratimirovića 1790, gimnazija 1791, bogoslovija 1794, novosadska gimnazija 1810."
+        iz_udzbenika: {strana: 106, odeljak: "Verske i kulturne prilike među Srbima u Habzburškoj monarhiji", tekst: "Zalaganjem Stratimirovića osnovane su gimnazija (1791) i bogoslovija (1794) u Karlovcima, a 1810. i gimnazija u Novom Sadu."}
+
+      - id: l08-ver-uporedi-dve-gimnazije
+        vrsta: uporedi
+        tezina: tesko
+        pojmovi: [karlovacka-gimnazija, novi-sad]
+        a: "Karlovačka gimnazija"
+        b: "gimnazija u Novom Sadu"
+        pitanje: "Na šta se odnosi tvrdnja: na prvo (Karlovačka gimnazija), na drugo (gimnazija u Novom Sadu), na oba ili ni na jedno?"
+        tvrdnje:
+          - {tekst: "Osnovana je krajem XVIII veka.", odgovor: a, zasto: "Karlovačka gimnazija je osnovana 1791."}
+          - {tekst: "Osnovana je početkom XIX veka.", odgovor: b, zasto: "Novosadska gimnazija je osnovana 1810."}
+          - {tekst: "Najstarija je srpska gimnazija.", odgovor: a, zasto: "Karlovačka je starija devetnaest godina."}
+          - {tekst: "Od osnivanja do početka rada prošlo je šest godina.", odgovor: b, zasto: "Osnovana je 1810, a radi od 1816."}
+          - {tekst: "Bila je škola za Srbe u Habzburškoj monarhiji.", odgovor: oba, zasto: "I Karlovci i Novi Sad bili su u Habzburškoj monarhiji."}
+          - {tekst: "Osnovao ju je sultan.", odgovor: nijedan, zasto: "Sultan nije vladao severno od Save i Dunava."}
+        pomoc:
+          - "Seti se godina: 1791. i 1810."
+          - "Za svaku školu postoji i godina kada je počela da radi."
+          - "Iz lekcije: karlovačka radi od 1792, a novosadska od 1816."
+        objasnjenje: "Karlovačka gimnazija (1791) je starija, a novosadska (1810) je počela da radi tek 1816."
+        iz_udzbenika: {strana: 106, odeljak: "Verske i kulturne prilike među Srbima u Habzburškoj monarhiji", tekst: "Karlovačka gimnazija osnovana je 1791. i radi od 1792, a novosadska je osnovana 1810. i radi od 1816."}
+
+      - id: l08-ver-ko-sam-stratimirovic
+        vrsta: ko_sam
+        tezina: srednje
+        pojmovi: [stefan-stratimirovic, karlovacka-mitropolija]
+        tragovi:
+          - "Bio sam verski poglavar Srba u Habzburškoj monarhiji."
+          - "Izabran sam 1790. na saboru u Temišvaru."
+          - "Borio sam se protiv unijaćenja i zalagao se za osnivanje gimnazije i bogoslovije."
+        odgovori:
+          - {tekst: "Stefan Stratimirović", tacan: true}
+          - {tekst: "Dositej Obradović", tacan: false, zasto: "Dositej je bio književnik i prosvetitelj, a ne poglavar crkve."}
+          - {tekst: "Josif II", tacan: false, zasto: "Josif II je bio car Habzburške monarhije."}
+          - {tekst: "Koča Anđelković", tacan: false, zasto: "Koča je bio kapetan dobrovoljaca u ratu protiv Turaka."}
+        osa: {naziv: "Stefan Stratimirović (život)", od: 1757, do: 1836, traka: vladari}
+        objasnjenje: "To je Stefan Stratimirović, karlovački mitropolit."
+        iz_udzbenika: {strana: 106, odeljak: "Verske i kulturne prilike među Srbima u Habzburškoj monarhiji", tekst: "Stratimirović je najviše radio na podizanju škola, uređenju crkve i borbi protiv unijaćenja.", slika: "08-srpski-narod-pod-stranom-vlascu/04-stefan-stratimirovic.jpg"}
+
+      - id: l08-ver-ko-sam-dositej
+        vrsta: ko_sam
+        tezina: lako
+        pojmovi: [dositej-obradovic, prosvetiteljstvo]
+        tragovi:
+          - "Pišem knjige i razmišljam o tome kako ljudi treba da žive."
+          - "Pozivam na razum i vrlinu, a kritikujem sujeverje."
+          - "Želim da pišem jezikom koji razume i prost narod."
+        odgovori:
+          - {tekst: "Dositej Obradović", tacan: true}
+          - {tekst: "Stefan Stratimirović", tacan: false, zasto: "Stratimirović je bio mitropolit; zalagao se za škole, ali ovi tragovi opisuju književnika."}
+          - {tekst: "Koča Anđelković", tacan: false, zasto: "Koča je poznat kao vojni zapovednik."}
+          - {tekst: "Selim III", tacan: false, zasto: "Selim III je bio osmanski sultan."}
+        objasnjenje: "To je Dositej Obradović, srpski književnik, filozof i prosvetitelj."
+        iz_udzbenika: {strana: 106, odeljak: "Verske i kulturne prilike među Srbima u Habzburškoj monarhiji", tekst: "Dositej Obradović je bio književnik i filozof koji je pozivao na moral, razum i vrlinu."}
+
+      - id: l08-ver-izbor-dositej-kritika
+        vrsta: izbor
+        tezina: lako
+        pojmovi: [dositej-obradovic, prosvetiteljstvo]
+        pitanje: "Šta je Dositej Obradović kritikovao?"
+        odgovori:
+          - {tekst: "Sujeverje i neukost", tacan: true}
+          - {tekst: "Osnivanje škola", tacan: false, zasto: "Prosvetitelj je želeo više znanja, a time i škola."}
+          - {tekst: "Upotrebu narodnog jezika", tacan: false, zasto: "Dositej se zalagao upravo za jezik blizak narodnom."}
+          - {tekst: "Moral i vrlinu", tacan: false, zasto: "Na moral i vrlinu je pozivao, nije ih kritikovao."}
+        pomoc:
+          - "Dositej je bio prosvetitelj. Šta je suprotno od znanja i razuma?"
+          - "Smetalo mu je kad ljudi veruju u izmišljotine."
+          - "Iz lekcije: jedna reč počinje sa „suje-”, a druga znači neznanje."
+        objasnjenje: "Dositej je kritikovao sujeverje i neukost, a pozivao na moral, razum i vrlinu."
+        iz_udzbenika: {strana: 106, odeljak: "Verske i kulturne prilike među Srbima u Habzburškoj monarhiji", tekst: "Dositej je pozivao na razum i vrlinu, a kritikovao sujeverje i neukost."}
+
+      - id: l08-ver-izbor-nerazumljiv-jezik
+        vrsta: izbor
+        tezina: srednje
+        pojmovi: [crkvenoslovenski-jezik, dositej-obradovic]
+        pitanje: "Zašto prost narod nije razumeo mnoge knjige srpskih učenih ljudi u XVIII veku?"
+        odgovori:
+          - {tekst: "Pisane su crkvenoslovenskim jezikom", tacan: true}
+          - {tekst: "Pisane su turskim jezikom", tacan: false, zasto: "Učeni Srbi nisu pisali na turskom."}
+          - {tekst: "Pisane su narodnim jezikom", tacan: false, zasto: "Da su bile na narodnom jeziku, narod bi ih razumeo."}
+          - {tekst: "Pisane su francuskim jezikom", tacan: false, zasto: "Uticaj na jezik učenih ljudi bio je ruski, a ne francuski."}
+        pomoc:
+          - "To je bio jezik kojim su se naročito služili sveštenici."
+          - "Na njega je uticao ruski jezik."
+          - "Iz lekcije: u nazivu tog jezika krije se reč „crkva”."
+        objasnjenje: "Učeni ljudi su pisali crkvenoslovenskim jezikom pod ruskim uticajem, koji narod nije dobro razumeo."
+        iz_udzbenika: {strana: 106, odeljak: "Verske i kulturne prilike među Srbima u Habzburškoj monarhiji", tekst: "Učeni ljudi, posebno sveštenici, pisali su crkvenoslovenskim jezikom, slabo razumljivim prostom narodu."}
+
+      - id: l08-ver-lanac-jezik
+        vrsta: lanac
+        tezina: srednje
+        pojmovi: [crkvenoslovenski-jezik, dositej-obradovic]
+        karike:
+          - "Učeni ljudi pišu jezikom punim ruskih i crkvenih reči"
+          - "?"
+          - "Dositej se zalaže za pisanje jezikom bliskim narodnom"
+        praznina: 1
+        odgovori:
+          - {tekst: "Običan narod slabo razume knjige", tacan: true}
+          - {tekst: "Knjige postaju razumljive svima", tacan: false, zasto: "Tada Dositej ne bi imao razloga da traži promenu."}
+          - {tekst: "Svi Srbi počinju da govore ruski", tacan: false, zasto: "Uticaj je bio na jeziku knjiga, a ne na govoru celog naroda."}
+        pomoc:
+          - "Zbog kakvog problema bi neko tražio drugačiji jezik?"
+          - "Pomisli na seljaka koji prvi put čita takvu knjigu."
+          - "Iz lekcije: narodu je taj jezik bio prilično nejasan."
+        objasnjenje: "Knjige su narodu bile nerazumljive, pa je Dositej tražio jezik bliži narodnom."
+        iz_udzbenika: {strana: 106, odeljak: "Verske i kulturne prilike među Srbima u Habzburškoj monarhiji", tekst: "Crkvenoslovenski jezik bio je narodu slabo razumljiv, zato se Dositej zalagao za jezik što bliži narodnom."}
+
+      - id: l08-ver-izvor-dositejeve-misli
+        vrsta: izvor
+        tezina: srednje
+        pojmovi: [dositej-obradovic, prosvetiteljstvo]
+        izvor:
+          autor: "Dositej Obradović"
+          naslov: "Glavne misli (prepričano)"
+          tekst: "Čovek treba da se rukovodi razumom i da živi pošteno. Sujeverje i neznanje mu štete, zato treba da uči. Knjige treba pisati tako da ih razume i običan narod."
+          napomena: "Misli su prepričane prema udžbeniku, str. 106; ovo nije Dositejev tekst."
+        pitanje: "Kom pokretu pripadaju ovakve ideje?"
+        odgovori:
+          - {tekst: "Prosvetiteljstvu", tacan: true}
+          - {tekst: "Industrijskoj revoluciji", tacan: false, zasto: "Industrijska revolucija se odnosi na mašine i fabrike, a ne na ideje o razumu i učenju."}
+          - {tekst: "Kočinoj krajini", tacan: false, zasto: "Kočina krajina je bila rat."}
+          - {tekst: "Unijaćenju", tacan: false, zasto: "Unijaćenje se odnosi na pritisak da se promeni vera."}
+        pomoc:
+          - "Koje se reči u tekstu ponavljaju: razum, učenje, znanje…"
+          - "Taj pokret veruje da ljude treba „obasjati” znanjem."
+          - "Iz lekcije: Dositeja zovemo prosvetiteljem."
+        objasnjenje: "Vera u razum i učenje i borba protiv sujeverja odlike su prosvetiteljstva."
+        iz_udzbenika: {strana: 106, odeljak: "Verske i kulturne prilike među Srbima u Habzburškoj monarhiji", tekst: "Dositej je bio prosvetitelj: pozivao je na moral, razum i vrlinu i kritikovao sujeverje i neukost."}
+
+      - id: l08-ver-zakljuci-dositejev-savet
+        vrsta: zakljuci
+        tezina: lako
+        pojmovi: [dositej-obradovic, crkvenoslovenski-jezik]
+        pitanje: "Koji bi savet Dositej Obradović najverovatnije dao mladom piscu?"
+        odgovori:
+          - {tekst: "„Piši tako da te i seljak razume.”", tacan: true}
+          - {tekst: "„Piši samo za sveštenike.”", tacan: false, zasto: "Dositej je želeo da knjige dopru do celog naroda."}
+          - {tekst: "„Što više ruskih reči, to bolje.”", tacan: false, zasto: "Baš zbog ruskog uticaja narod je knjige slabo razumeo."}
+          - {tekst: "„Ne dovodi u pitanje stara sujeverja.”", tacan: false, zasto: "Dositej je sujeverje kritikovao."}
+        pomoc:
+          - "Korak 1: Za kakav se jezik Dositej zalagao?"
+          - "Korak 2: Kome su knjige bile nerazumljive?"
+          - "Iz lekcije: tražio je jezik što bliži narodnom."
+        objasnjenje: "Dositej je želeo da knjige budu pisane jezikom bliskim narodu."
+        iz_udzbenika: {strana: 106, odeljak: "Verske i kulturne prilike među Srbima u Habzburškoj monarhiji", tekst: "Dositej se zalagao za pisanje jezikom što bližim narodnom."}
+
+      - id: l08-ver-objasni-dositej-jezik
+        vrsta: objasni
+        tezina: srednje
+        pojmovi: [dositej-obradovic, crkvenoslovenski-jezik, prosvetiteljstvo]
+        pitanje: "Objasni zašto se Dositej Obradović zalagao za pisanje jezikom bliskim narodnom."
+        uzor: "Učeni ljudi su pisali crkvenoslovenskim jezikom, na koji je uticao ruski. Običan narod taj jezik nije dobro razumeo. Dositej je bio prosvetitelj i želeo je da se ljudi oslobode sujeverja i neznanja, a za to je potrebno da razumeju ono što čitaju."
+        ideje:
+          - "Učeni ljudi su pisali crkvenoslovenskim jezikom."
+          - "Narod je taj jezik slabo razumeo."
+          - "Dositej je bio prosvetitelj i želeo je da ljudi uče."
+          - "Znanje može da dopre do naroda samo na razumljivom jeziku."
+        objasnjenje: "Bez razumljivog jezika prosvetiteljske ideje ne bi stigle do naroda."
+        iz_udzbenika: {strana: 106, odeljak: "Verske i kulturne prilike među Srbima u Habzburškoj monarhiji", tekst: "Pošto je crkvenoslovenski jezik bio nerazumljiv narodu, Dositej se zalagao za jezik blizak narodnom."}
+
+      - id: l08-ver-objasni-skole-zasluge
+        vrsta: objasni
+        tezina: tesko
+        pojmovi: [stefan-stratimirovic, gradjanstvo, karlovacka-gimnazija, karlovacka-bogoslovija]
+        pitanje: "Objasni kako su krajem XVIII veka nastale srpske škole u Sremskim Karlovcima i ko je za to zaslužan."
+        uzor: "Krajem XVIII veka u Sremskim Karlovcima osnovane su gimnazija 1791. i bogoslovija 1794. Za njih se zalagao mitropolit Stefan Stratimirović, a novac je dalo srpsko građanstvo. Građani su bili bogati i obrazovani, pa su cenili znanje. Početkom XIX veka gimnaziju je dobio i Novi Sad."
+        ideje:
+          - "Karlovačka gimnazija je osnovana 1791, a bogoslovija 1794."
+          - "Za škole se zalagao mitropolit Stratimirović."
+          - "Novac je dalo srpsko građanstvo."
+          - "Kasnije je osnovana i gimnazija u Novom Sadu."
+        objasnjenje: "Škole su nastale saradnjom crkve, koju je vodio Stratimirović, i bogatog građanstva."
+        iz_udzbenika: {strana: 106, odeljak: "Verske i kulturne prilike među Srbima u Habzburškoj monarhiji", tekst: "Karlovačka gimnazija i bogoslovija osnovane su zalaganjem mitropolita Stratimirovića i novcem građanstva."}
+
+  # ==========================================================================
+  - naslov: "Srbi u Osmanskom carstvu"
+    zadaci:
+      - id: l08-osm-izbor-raja
+        vrsta: izbor
+        tezina: lako
+        pojmovi: [raja, osmansko-carstvo]
+        pitanje: "Ko je bila raja u Osmanskom carstvu?"
+        odgovori:
+          - {tekst: "Zavisno stanovništvo koje obrađuje zemlju", tacan: true}
+          - {tekst: "Sultanova vojska koja upravlja gradovima", tacan: false, zasto: "Vojsku su činili, na primer, janičari, a raja je obrađivala zemlju."}
+          - {tekst: "Starešine koje predvode udružena sela", tacan: false, zasto: "Starešina knežine zvao se oborknez."}
+          - {tekst: "Bogati trgovci iz kraljevskih gradova", tacan: false, zasto: "Slobodni kraljevski gradovi bili su u Habzburškoj monarhiji."}
+        pomoc:
+          - "Raji je pripadala većina Srba."
+          - "Većina Srba živela je na selu."
+          - "Iz lekcije: raja je plaćala dažbine."
+        objasnjenje: "Raja je zavisno stanovništvo koje obrađuje zemlju i plaća dažbine."
+        iz_udzbenika: {strana: 108, odeljak: "Srbi pod vlašću Osmanskog carstva", tekst: "Većina Srba u Osmanskom carstvu bila je raja, zavisno stanovništvo koje obrađuje zemlju."}
+
+      - id: l08-osm-dopuni-dazbine
+        vrsta: dopuni
+        tezina: lako
+        pojmovi: [raja, spahije]
+        pitanje: "Dopuni rečenicu o obavezama raje."
+        tekst: "Raja je obrađivala {{zemlju}}, a dažbine je plaćala sultanu i {{spahijama}}."
+        ponudjene: ["zemlju", "spahijama", "krajišnicima", "mitropolitu"]
+        pomoc:
+          - "Raja su bili seljaci."
+          - "Pored sultana, dažbine su uzimali i osmanski gospodari na selu."
+          - "Iz lekcije: druga reč počinje slovom S."
+        objasnjenje: "Raja je obrađivala zemlju i plaćala dažbine spahijama i sultanu."
+        iz_udzbenika: {strana: 108, odeljak: "Srbi pod vlašću Osmanskog carstva", tekst: "Raja je obrađivala zemlju i plaćala dažbine spahijama i sultanu."}
+
+      - id: l08-osm-datum-pecka-patrijarsija
+        vrsta: datum
+        tezina: tesko
+        pojmovi: [pecka-patrijarsija]
+        dogadjaj: "Ukidanje Pećke patrijaršije"
+        pitanje: "Koje godine je ukinuta Pećka patrijaršija?"
+        godina: 1766
+        traka: dogadjaji
+        pomoc:
+          - "Bilo je to u vreme kada je u Beču vladala Marija Terezija."
+          - "Dogodilo se posle 1760, a pre 1770. godine."
+          - "Iz lekcije: dve poslednje cifre su iste."
+        objasnjenje: "Pećka patrijaršija je ukinuta 1766. godine."
+        iz_udzbenika: {strana: 108, odeljak: "Srbi pod vlašću Osmanskog carstva", tekst: "Ukidanjem Pećke patrijaršije 1766. Srbi su izgubili najznačajniju ustanovu."}
+
+      - id: l08-osm-izbor-gubitak-patrijarsije
+        vrsta: izbor
+        tezina: srednje
+        pojmovi: [pecka-patrijarsija, osmansko-carstvo]
+        pitanje: "Zašto je ukidanje Pećke patrijaršije bilo težak udarac za Srbe u Osmanskom carstvu?"
+        odgovori:
+          - {tekst: "Izgubili su svoju najznačajniju ustanovu", tacan: true}
+          - {tekst: "Izgubili su autonomnu teritoriju u Banatu", tacan: false, zasto: "Takvu teritoriju nisu ni imali; tražili su je Srbi u Habzburškoj monarhiji."}
+          - {tekst: "Izgubili su pravo da obrađuju zemlju", tacan: false, zasto: "Raja je i dalje obrađivala zemlju."}
+          - {tekst: "Izgubili su svoju vojsku na granici", tacan: false, zasto: "Vojna krajina je bila u Habzburškoj monarhiji."}
+        osa: {naziv: "Ukidanje Pećke patrijaršije", od: 1766, traka: dogadjaji}
+        pomoc:
+          - "Patrijaršija je bila crkvena ustanova. Šta je crkva značila narodu bez države?"
+          - "Druge velike srpske ustanove u carstvu nije bilo."
+          - "Iz lekcije: nijedna srpska ustanova nije bila važnija."
+        objasnjenje: "Pećka patrijaršija je bila najznačajnija ustanova Srba u Osmanskom carstvu."
+        iz_udzbenika: {strana: 108, odeljak: "Srbi pod vlašću Osmanskog carstva", tekst: "Srbi su 1766. ostali bez svoje najznačajnije ustanove."}
+
+      - id: l08-osm-izbor-smederevski-sandzak
+        vrsta: izbor
+        tezina: srednje
+        pojmovi: [beogradski-pasaluk]
+        pitanje: "Kako se još zvao Beogradski pašaluk?"
+        odgovori:
+          - {tekst: "Smederevski sandžak", tacan: true}
+          - {tekst: "Vojna krajina", tacan: false, zasto: "Vojna krajina je bila habzburška pogranična oblast."}
+          - {tekst: "Karlovačka mitropolija", tacan: false, zasto: "To je crkvena oblast u Habzburškoj monarhiji."}
+          - {tekst: "Boka kotorska", tacan: false, zasto: "Boka kotorska je primorski kraj pod Venecijom."}
+        pomoc:
+          - "I drugi naziv je dobio po jednom gradu na Dunavu."
+          - "Naziv sadrži tursku reč za oblast."
+          - "Iz lekcije: taj grad je Smederevo."
+        objasnjenje: "Beogradski pašaluk se zvao i Smederevski sandžak."
+        iz_udzbenika: {strana: 108, odeljak: "Srbi pod vlašću Osmanskog carstva", tekst: "Smederevski sandžak bio je poznat i kao Beogradski pašaluk."}
+
+      - id: l08-osm-tn-turci-u-selima
+        vrsta: tacno_netacno
+        tezina: lako
+        pojmovi: [beogradski-pasaluk]
+        tvrdnja: "U Beogradskom pašaluku turska vlast i vojska bile su smeštene u svakom selu."
+        tacno: false
+        ispravke:
+          - {tekst: "Turska vlast i vojska bile su samo u gradovima.", tacan: true}
+          - {tekst: "Turska vlast i vojska bile su samo u selima.", tacan: false, zasto: "Bilo je obrnuto: unutrašnjost je bila pretežno srpska."}
+          - {tekst: "U Beogradskom pašaluku nije bilo ni turske vlasti ni vojske.", tacan: false, zasto: "Pašaluk je bio osmanska oblast sa pašom i vojskom u gradovima."}
+        pomoc:
+          - "Zašto je život u ovoj oblasti bio nešto podnošljiviji?"
+          - "Uporedi ko je živeo u gradovima, a ko u unutrašnjosti."
+          - "Iz lekcije: unutrašnjost pašaluka bila je pretežno srpska."
+        objasnjenje: "Netačno – Turci su bili u gradovima, a sela u unutrašnjosti bila su pretežno srpska."
+        iz_udzbenika: {strana: 108, odeljak: "Srbi pod vlašću Osmanskog carstva", tekst: "U Beogradskom pašaluku turske vlasti i vojska bile su samo u gradovima, a unutrašnjost je bila pretežno srpska."}
+
+      - id: l08-osm-izbor-oborknez
+        vrsta: izbor
+        tezina: lako
+        pojmovi: [oborknez, knezina]
+        pitanje: "Kako se zvao starešina knežine?"
+        odgovori:
+          - {tekst: "Oborknez", tacan: true}
+          - {tekst: "Spahija", tacan: false, zasto: "Spahija je bio osmanski gospodar kome je raja plaćala dažbine."}
+          - {tekst: "Mitropolit", tacan: false, zasto: "Mitropolit je poglavar crkve."}
+          - {tekst: "Frajkor", tacan: false, zasto: "Frajkor je bio dobrovoljac u austrijskoj vojsci."}
+        pomoc:
+          - "To je bio Srbin, ugledan domaćin."
+          - "U nazivu se nalazi reč srodna reči knežina."
+          - "Iz lekcije: reč se završava na -knez."
+        objasnjenje: "Na čelu knežine bio je oborknez."
+        iz_udzbenika: {strana: 108, odeljak: "Srbi pod vlašću Osmanskog carstva", tekst: "Sela su bila udružena u knežine, a svaka je imala starešinu, oborkneza."}
+
+      - id: l08-osm-tn-oborknez-turcin
+        vrsta: tacno_netacno
+        tezina: lako
+        pojmovi: [oborknez, knezinska-samouprava]
+        tvrdnja: "Oborknez je bio srpski seljak, najčešće ugledan domaćin."
+        tacno: true
+        pomoc:
+          - "Knežina je bila deo srpske samouprave."
+          - "Narod je najviše poštovao dobre domaćine."
+          - "Iz lekcije: oborknez je i sam pripadao narodu koji je predstavljao."
+        objasnjenje: "Tačno – oborknez je bio seljak, obično ugledan domaćin iz svog kraja."
+        iz_udzbenika: {strana: 108, odeljak: "Srbi pod vlašću Osmanskog carstva", tekst: "Oborknez je i sam bio seljak, obično ugledan domaćin."}
+
+      - id: l08-osm-izbor-poslovi-oborkneza
+        vrsta: izbor
+        tezina: srednje
+        pojmovi: [oborknez, knezina]
+        pitanje: "Šta su bili zadaci oborkneza? (više tačnih)"
+        odgovori:
+          - {tekst: "Da održava red i mir u knežini", tacan: true}
+          - {tekst: "Da posreduje kod turskih vlasti", tacan: true}
+          - {tekst: "Da upravlja Vojnom krajinom", tacan: false, zasto: "Vojnom krajinom je upravljao bečki dvor."}
+          - {tekst: "Da bira karlovačkog mitropolita", tacan: false, zasto: "Mitropolit je biran na saboru u Habzburškoj monarhiji."}
+          - {tekst: "Da zapoveda janičarima", tacan: false, zasto: "Janičari su bili osmanska vojska."}
+        pomoc:
+          - "Oborknez se brinuo o udruženim selima."
+          - "Neko je morao da govori sa Turcima u ime naroda."
+          - "Iz lekcije: imao je jedan zadatak unutar knežine i jedan prema vlastima."
+        objasnjenje: "Oborknez je održavao red i mir i posredovao između naroda i turskih vlasti."
+        iz_udzbenika: {strana: 108, odeljak: "Srbi pod vlašću Osmanskog carstva", tekst: "Oborknez je održavao red i mir u knežini i posredovao kod turskih vlasti."}
+
+      - id: l08-osm-povezi-ko-je-ko
+        vrsta: povezi
+        tezina: lako
+        pojmovi: [raja, spahije, oborknez, janicari]
+        pitanje: "Poveži pojam iz Osmanskog carstva sa opisom."
+        parovi:
+          - ["raja", "obrađuje zemlju i plaća dažbine"]
+          - ["spahije", "primaju dažbine od seljaka"]
+          - ["oborknez", "vodi udružena srpska sela"]
+          - ["janičari", "osmanski vojnici koji se otimaju sultanu"]
+        pomoc:
+          - "Prvo nađi grupu kojoj je pripadala većina Srba."
+          - "Zatim nađi srpskog starešinu."
+          - "Iz lekcije: janičari i paše često nisu priznavali sultanovu vlast."
+        objasnjenje: "Raja radi i plaća, spahije primaju dažbine, oborknez vodi knežinu, a janičari često ne slušaju sultana."
+        iz_udzbenika: {strana: 108, odeljak: "Srbi pod vlašću Osmanskog carstva", tekst: "Raja je plaćala dažbine spahijama i sultanu, knežinama su upravljali oborknezovi, a janičari su često radili na svoju ruku."}
+
+      - id: l08-osm-zakljuci-slab-sultan
+        vrsta: zakljuci
+        tezina: tesko
+        pojmovi: [janicari, raja, osmansko-carstvo]
+        pitanje: "Zašto je slabost sultanove vlasti bila loša i za srpske seljake?"
+        odgovori:
+          - {tekst: "Lokalni moćnici su od njih tražili dodatna davanja", tacan: true}
+          - {tekst: "Seljaci su tada morali da pređu u janičare", tacan: false, zasto: "O tome lekcija ne govori; seljaci su ostali raja."}
+          - {tekst: "Sultan im je oduzeo zemlju i dao je Austriji", tacan: false, zasto: "Granica je ostala na Savi i Dunavu."}
+          - {tekst: "Niko više nije ubirao dažbine od raje", tacan: false, zasto: "Naprotiv, dažbina je bilo sve više."}
+        pomoc:
+          - "Korak 1: Ko u pokrajini vlada kada sultana niko ne sluša?"
+          - "Korak 2: Šta takvi ljudi traže od seljaka?"
+          - "Iz lekcije: paše i janičari nametali su nove obaveze."
+        objasnjenje: "Kada sultan nije mogao da obuzda paše i janičare, oni su raji nametali dodatne obaveze."
+        iz_udzbenika: {strana: 108, odeljak: "Srbi pod vlašću Osmanskog carstva", tekst: "U balkanskim provincijama često su vladale lokalne paše i janičari, koji su raji nametali dodatne obaveze."}
+
+      - id: l08-osm-lanac-samovolja
+        vrsta: lanac
+        tezina: srednje
+        pojmovi: [janicari, raja]
+        karike:
+          - "Sultan je slab i udaljen"
+          - "?"
+          - "Položaj raje postaje sve teži"
+        praznina: 1
+        odgovori:
+          - {tekst: "Paše i janičari vladaju po svojoj volji", tacan: true}
+          - {tekst: "Raja prestaje da plaća dažbine", tacan: false, zasto: "Tada bi raji bilo lakše, a ne teže."}
+          - {tekst: "Austrija ukida Osmansko carstvo", tacan: false, zasto: "Osmansko carstvo nije ukinuto; postojalo je i posle rata sa Austrijom."}
+        pomoc:
+          - "Šta rade zapovednici kada ih niko ne kontroliše?"
+          - "Traži kariku zbog koje bi seljacima bilo teže."
+          - "Iz lekcije: lokalni moćnici nisu priznavali sultanovu vlast."
+        objasnjenje: "Slabost centralne vlasti omogućila je samovolju paša i janičara, a ona je pogoršala položaj raje."
+        iz_udzbenika: {strana: 108, odeljak: "Srbi pod vlašću Osmanskog carstva", tekst: "Slabost centralne vlasti dovela je do samovolje lokalnih paša i janičara i do težeg položaja raje."}
+
+      - id: l08-osm-zakljuci-zasto-samouprava
+        vrsta: zakljuci
+        tezina: tesko
+        pojmovi: [knezinska-samouprava, beogradski-pasaluk, knezina]
+        pitanje: "Šta je u Beogradskom pašaluku olakšalo da Srbi sami uređuju život u svojim selima?"
+        odgovori:
+          - {tekst: "Turci su živeli u gradovima, a sela su bila srpska", tacan: true}
+          - {tekst: "Sultan je ukinuo Beogradski pašaluk", tacan: false, zasto: "Pašaluk je postojao tokom cele druge polovine XVIII veka."}
+          - {tekst: "Srbi su u pašaluku imali svoju carsku vojsku", tacan: false, zasto: "Srbi su bili raja i nisu imali carsku vojsku."}
+          - {tekst: "Pašaluk je dobio privilegije od bečkog cara", tacan: false, zasto: "Bečki car je davao privilegije Srbima u svojoj državi."}
+        pomoc:
+          - "Korak 1: Gde su bile turske vlasti i vojska?"
+          - "Korak 2: Ko je onda ostajao da brine o redu u selima?"
+          - "Iz lekcije: unutrašnjost pašaluka bila je pretežno srpska."
+        objasnjenje: "Pošto su turske vlasti i vojska bile samo u gradovima, u knežinama su red održavali domaći ljudi, oborknezovi."
+        iz_udzbenika: {strana: 108, odeljak: "Srbi pod vlašću Osmanskog carstva", tekst: "Turske vlasti i vojska bile su samo u gradovima, a sela pretežno srpske unutrašnjosti udruživala su se u knežine."}
+
+      - id: l08-osm-uporedi-oborknez-spahija
+        vrsta: uporedi
+        tezina: srednje
+        pojmovi: [oborknez, spahije]
+        a: "oborknez"
+        b: "spahija"
+        pitanje: "Na šta se odnosi tvrdnja: na prvo (oborknez), na drugo (spahija), na oba ili ni na jedno?"
+        tvrdnje:
+          - {tekst: "Bio je starešina udruženih srpskih sela.", odgovor: a, zasto: "Oborknez je vodio knežinu."}
+          - {tekst: "Raja mu je plaćala dažbine kao gospodaru.", odgovor: b, zasto: "Dažbine su plaćane spahijama i sultanu."}
+          - {tekst: "Posredovao je kod turskih vlasti u ime naroda.", odgovor: a, zasto: "To je bio važan zadatak oborkneza."}
+          - {tekst: "Živeo je u Osmanskom carstvu.", odgovor: oba, zasto: "Obojica su živeli pod sultanom."}
+          - {tekst: "Bio je lično slobodan vojnik bečkog dvora.", odgovor: nijedan, zasto: "To je opis krajišnika iz Habzburške monarhije."}
+        pomoc:
+          - "Ko je bio na strani naroda, a ko na strani osmanske vlasti?"
+          - "Kome je raja davala deo onoga što proizvede?"
+          - "Iz lekcije: oborknez vodi knežinu, a spahija prima dažbine."
+        objasnjenje: "Oborknez je predstavljao srpska sela, a spahija je primao dažbine od raje."
+        iz_udzbenika: {strana: 108, odeljak: "Srbi pod vlašću Osmanskog carstva", tekst: "Raja je dažbine plaćala spahijama i sultanu, a srpskim knežinama su na čelu bili oborknezovi."}
+
+      - id: l08-osm-izbor-trgovci-i-knezovi
+        vrsta: izbor
+        tezina: srednje
+        pojmovi: [trgovci, oborknez, gradjanstvo]
+        pitanje: "Zašto su seoski knezovi i trgovci važni za dalju istoriju Srba u pašaluku?"
+        odgovori:
+          - {tekst: "Od njih potiču vođe borbe za slobodu", tacan: true}
+          - {tekst: "Oni su osnovali Karlovačku gimnaziju", tacan: false, zasto: "Karlovačku gimnaziju su pomogli građani iz Habzburške monarhije."}
+          - {tekst: "Oni su branili Vojnu krajinu", tacan: false, zasto: "Vojnu krajinu su branili krajišnici."}
+          - {tekst: "Oni su ukinuli Pećku patrijaršiju", tacan: false, zasto: "Patrijaršija je ukinuta pod osmanskom vlašću, a ne voljom Srba."}
+        pomoc:
+          - "Bili su ugledniji i imućniji od većine seljaka."
+          - "Šta takvi ljudi mogu da urade kada narod odluči da se bori?"
+          - "Iz lekcije: od njih je nastao novi sloj društva."
+        objasnjenje: "Od seoskih knezova i trgovaca nastao je sloj koji će predvoditi borbu za oslobođenje."
+        iz_udzbenika: {strana: 108, odeljak: "Srbi pod vlašću Osmanskog carstva", tekst: "Od seoskih knezova i trgovaca razvio se sloj koji će predvoditi borbu za oslobođenje."}
+
+      - id: l08-osm-tn-gradjanstvo-pasaluk
+        vrsta: tacno_netacno
+        tezina: srednje
+        pojmovi: [gradjanstvo, trgovci, beogradski-pasaluk]
+        tvrdnja: "Srpsko građanstvo u Beogradskom pašaluku bilo je razvijeno kao i u Novom Sadu i Somboru."
+        tacno: false
+        ispravke:
+          - {tekst: "U pašaluku nije bilo razvijenog srpskog građanstva.", tacan: true}
+          - {tekst: "Građanstvo u pašaluku bilo je razvijenije nego u Novom Sadu.", tacan: false, zasto: "Najrazvijenije građanstvo bilo je u gradovima Habzburške monarhije."}
+          - {tekst: "Srbi u Novom Sadu i Somboru nisu imali građanstvo.", tacan: false, zasto: "Upravo tamo se srpsko građanstvo razvijalo."}
+        pomoc:
+          - "Ko je živeo u gradovima Beogradskog pašaluka?"
+          - "Većina Srba u pašaluku živela je na selu."
+          - "Iz lekcije: tamo su jačali tek trgovci i seoski knezovi."
+        objasnjenje: "Netačno – u pašaluku nije bilo razvijenog srpskog građanstva, iako su trgovci dobijali sve veći značaj."
+        iz_udzbenika: {strana: 108, odeljak: "Srbi pod vlašću Osmanskog carstva", tekst: "Razvijenog srpskog građanstva u pašaluku nije bilo, ali su trgovci sticali sve važniju ulogu."}
+
+      - id: l08-osm-ko-sam-oborknez
+        vrsta: ko_sam
+        tezina: lako
+        pojmovi: [oborknez, knezinska-samouprava]
+        tragovi:
+          - "Živim u Beogradskom pašaluku i obrađujem svoju njivu kao i moji susedi."
+          - "Ugledan sam domaćin i starešina udruženih sela: brinem o redu i miru."
+          - "Kada treba razgovarati sa turskim vlastima, ja govorim u ime svoje knežine."
+        odgovori:
+          - {tekst: "Oborknez", tacan: true}
+          - {tekst: "Krajišnik", tacan: false, zasto: "Krajišnik je živeo u Vojnoj krajini, u Habzburškoj monarhiji."}
+          - {tekst: "Janičar", tacan: false, zasto: "Janičar je bio osmanski vojnik."}
+          - {tekst: "Spahija", tacan: false, zasto: "Spahija je primao dažbine od raje i nije predstavljao srpska sela."}
+        objasnjenje: "To je oborknez, starešina knežine."
+        iz_udzbenika: {strana: 108, odeljak: "Srbi pod vlašću Osmanskog carstva", tekst: "Oborknez, ugledan domaćin, održavao je red u knežini i posredovao kod turskih vlasti."}
+
+      - id: l08-osm-objasni-samouprava
+        vrsta: objasni
+        tezina: lako
+        pojmovi: [knezinska-samouprava, knezina, oborknez]
+        pitanje: "Objasni svojim rečima šta je bila knežinska samouprava."
+        uzor: "U Beogradskom pašaluku srpska sela bila su udružena u knežine. Na čelu knežine bio je oborknez, ugledan domaćin. On je održavao red i mir i razgovarao sa turskim vlastima. Tako su Srbi deo svojih poslova uređivali sami."
+        ideje:
+          - "Sela su bila udružena u knežine."
+          - "Na čelu knežine bio je oborknez."
+          - "Oborknez je održavao red i posredovao kod Turaka."
+          - "Srbi su deo svojih poslova uređivali sami."
+        objasnjenje: "Knežinska samouprava znači da su Srbi preko knežina i oborknezova sami uređivali deo svojih poslova."
+        iz_udzbenika: {strana: 108, odeljak: "Srbi pod vlašću Osmanskog carstva", tekst: "Knežine su imale starešine, oborknezove, koji su održavali red i posredovali kod turskih vlasti."}
+
+      - id: l08-osm-objasni-polozaj-raje
+        vrsta: objasni
+        tezina: tesko
+        pojmovi: [raja, janicari, spahije, pecka-patrijarsija]
+        pitanje: "Objasni zašto se položaj Srba u Osmanskom carstvu pogoršavao u drugoj polovini XVIII veka."
+        uzor: "Većina Srba bila je raja koja je plaćala dažbine spahijama i sultanu. Centralna vlast je slabila, pa su u provincijama vladali paše i janičari koji nisu slušali sultana. Oni su nametali dodatne obaveze. Uz to je 1766. ukinuta Pećka patrijaršija, najvažnija srpska ustanova."
+        ideje:
+          - "Većina Srba je bila raja i plaćala je dažbine."
+          - "Sultanova vlast je slabila."
+          - "Paše i janičari su nametali dodatne obaveze."
+          - "Ukinuta je Pećka patrijaršija."
+        osa: {naziv: "Ukidanje Pećke patrijaršije", od: 1766, traka: dogadjaji}
+        objasnjenje: "Slabost sultana, samovolja paša i janičara i gubitak patrijaršije otežali su život Srba."
+        iz_udzbenika: {strana: 108, odeljak: "Srbi pod vlašću Osmanskog carstva", tekst: "Zbog slabosti centralne vlasti lokalne paše i janičari nametali su raji dodatne obaveze, a 1766. je ukinuta Pećka patrijaršija."}
+
+  # ==========================================================================
+  - naslov: "Kočina krajina"
+    zadaci:
+      - id: l08-koc-izbor-po-kome
+        vrsta: izbor
+        tezina: lako
+        pojmovi: [kocina-krajina, koca-andjelkovic]
+        pitanje: "Po kome je Kočina krajina dobila ime?"
+        odgovori:
+          - {tekst: "Po kapetanu srpskih dobrovoljaca", tacan: true}
+          - {tekst: "Po austrijskom caru", tacan: false, zasto: "Austrijski car u početku rata bio je Josif II."}
+          - {tekst: "Po turskom sultanu", tacan: false, zasto: "Sultan sa kojim je sklopljen mir zvao se Selim III."}
+          - {tekst: "Po karlovačkom mitropolitu", tacan: false, zasto: "Mitropolit se od 1790. zvao Stefan Stratimirović."}
+        osa: {naziv: "Kočina krajina", od: 1788, do: 1791, traka: dogadjaji}
+        pomoc:
+          - "Narod pamti ljude koji su ga predvodili."
+          - "Prezivao se Anđelković."
+          - "Iz lekcije: Koča je predvodio Srbe u austrijskoj vojsci."
+        objasnjenje: "Rat je dobio ime po kapetanu Koči Anđelkoviću, predvodniku srpskih dobrovoljaca."
+        iz_udzbenika: {strana: 109, odeljak: "Kočina krajina (1788–1791)", tekst: "Narod je austrijsko-turski rat upamtio kao Kočinu krajinu, po kapetanu Koči Anđelkoviću."}
+
+      - id: l08-koc-datum-kocina-krajina
+        vrsta: datum
+        tezina: srednje
+        pojmovi: [kocina-krajina]
+        dogadjaj: "Kočina krajina"
+        pitanje: "Od koje do koje godine je trajala Kočina krajina?"
+        od: 1788
+        do: 1791
+        traka: dogadjaji
+        pomoc:
+          - "Počela je godinu dana pre Francuske revolucije."
+          - "Završena je mirom u Svištovu."
+          - "Iz lekcije: trajala je tri godine i završila se godinu dana posle Temišvarskog sabora."
+        objasnjenje: "Kočina krajina je trajala od 1788. do 1791. godine."
+        iz_udzbenika: {strana: 109, odeljak: "Kočina krajina (1788–1791)", tekst: "Austrijsko-turski rat 1788–1791. u narodu je upamćen kao Kočina krajina."}
+
+      - id: l08-koc-izbor-zaracene-strane
+        vrsta: izbor
+        tezina: lako
+        pojmovi: [kocina-krajina, habzburska-monarhija, osmansko-carstvo]
+        pitanje: "Koje dve države su ratovale u Kočinoj krajini?"
+        odgovori:
+          - {tekst: "Austrija i Osmansko carstvo", tacan: true}
+          - {tekst: "Austrija i Francuska", tacan: false, zasto: "Francuska nije učestvovala u ovom ratu."}
+          - {tekst: "Osmansko carstvo i Venecija", tacan: false, zasto: "Venecija nije bila zaraćena strana u ovom ratu."}
+          - {tekst: "Francuska i Osmansko carstvo", tacan: false, zasto: "Ovaj rat su vodili bečki dvor i sultan."}
+        osa: {naziv: "Kočina krajina", od: 1788, do: 1791, traka: dogadjaji}
+        pomoc:
+          - "Srpski dobrovoljci su bili u vojsci jedne od njih."
+          - "Granica između ove dve države bila je na Savi i Dunavu."
+          - "Iz lekcije: to je jedan od austrijsko-turskih ratova."
+        objasnjenje: "Kočina krajina je narodni naziv za austrijsko-turski rat."
+        iz_udzbenika: {strana: 109, odeljak: "Kočina krajina (1788–1791)", tekst: "Kočina krajina je austrijsko-turski rat vođen od 1788. do 1791."}
+
+      - id: l08-koc-dopuni-frajkori
+        vrsta: dopuni
+        tezina: lako
+        pojmovi: [frajkori, kocina-krajina]
+        pitanje: "Dopuni rečenicu."
+        tekst: "Srpski dobrovoljci u austrijskoj službi zvali su se {{frajkori}}."
+        ponudjene: ["frajkori", "janičari", "spahije", "oborknezovi"]
+        pomoc:
+          - "Reč je nemačkog porekla."
+          - "Janičari i spahije su bili na osmanskoj strani."
+          - "Iz lekcije: reč počinje slovom F."
+        objasnjenje: "Srpski dobrovoljci u austrijskoj službi zvali su se frajkori."
+        iz_udzbenika: {strana: 109, odeljak: "Kočina krajina (1788–1791)", tekst: "Frajkori su odredi srpskih dobrovoljaca u austrijskoj službi za vreme Kočine krajine; reč je iz nemačkog jezika."}
+
+      - id: l08-koc-izbor-slika-frajkor
+        vrsta: izbor
+        slika_u_pitanju: true
+        tezina: lako
+        pojmovi: [frajkori, kocina-krajina]
+        pitanje: "Na crtežu je srpski dobrovoljac iz Kočine krajine, sa puškom, sabljom i visokom kapom. U čijoj vojsci je služio?"
+        odgovori:
+          - {tekst: "U austrijskoj", tacan: true}
+          - {tekst: "U osmanskoj", tacan: false, zasto: "Dobrovoljci su se borili protiv osmanske vojske."}
+          - {tekst: "U francuskoj", tacan: false, zasto: "Francuska nije učestvovala u Kočinoj krajini."}
+          - {tekst: "U mletačkoj", tacan: false, zasto: "Mletačka republika nije vodila ovaj rat."}
+        osa: {naziv: "Kočina krajina", od: 1788, do: 1791, traka: dogadjaji}
+        pomoc:
+          - "Protiv koga su se Srbi borili u ovom ratu?"
+          - "Naziv ovih vojnika potiče iz nemačkog jezika."
+          - "Iz lekcije: služili su bečkom dvoru."
+        objasnjenje: "Frajkor na crtežu je srpski dobrovoljac u austrijskoj vojsci."
+        iz_udzbenika: {strana: 109, odeljak: "Kočina krajina (1788–1791)", tekst: "Udžbenik prikazuje frajkora, srpskog dobrovoljca u austrijskoj vojsci.", slika: "08-srpski-narod-pod-stranom-vlascu/07-frajkor.jpg"}
+
+      - id: l08-koc-izbor-razlog-mira
+        vrsta: izbor
+        tezina: srednje
+        pojmovi: [kocina-krajina, svistovski-mir, habzburska-monarhija]
+        pitanje: "Zašto je Austrija, iako je oslobodila niz gradova, tražila mir?"
+        odgovori:
+          - {tekst: "Zbog svojih unutrašnjih problema", tacan: true}
+          - {tekst: "Zato što su je Srbi napustili u ratu", tacan: false, zasto: "Srpski dobrovoljci i narod pomagali su austrijskoj vojsci."}
+          - {tekst: "Zato što je dobila celo Osmansko carstvo", tacan: false, zasto: "Mirom je, naprotiv, vraćena stara granica."}
+          - {tekst: "Zato što je Napoleon osvojio Veneciju", tacan: false, zasto: "Mletačka republika je ukinuta tek 1797, posle ovog rata."}
+        osa: {naziv: "Svištovski mir", od: 1791, traka: dogadjaji}
+        pomoc:
+          - "Na bojištu je Austrija imala uspeha. Gde je onda bio problem?"
+          - "Ponekad država mora prvo da se pobrine za prilike kod kuće."
+          - "Iz lekcije: teškoće nisu bile na frontu, nego u samoj monarhiji."
+        objasnjenje: "Austrija je zbog unutrašnjih problema morala da traži mir."
+        iz_udzbenika: {strana: 109, odeljak: "Kočina krajina (1788–1791)", tekst: "Unutrašnji problemi primorali su Austriju da zatraži mir sa Osmanlijama."}
+
+      - id: l08-koc-datum-svistovski-mir
+        vrsta: datum
+        tezina: srednje
+        pojmovi: [svistovski-mir]
+        dogadjaj: "Svištovski mir"
+        pitanje: "Koje godine je sklopljen Svištovski mir?"
+        godina: 1791
+        traka: dogadjaji
+        pomoc:
+          - "Njime je završena Kočina krajina."
+          - "Iste godine osnovana je Karlovačka gimnazija."
+          - "Iz lekcije: rat je počeo 1788. i trajao tri godine."
+        objasnjenje: "Svištovski mir je sklopljen 1791. godine."
+        iz_udzbenika: {strana: 109, odeljak: "Kočina krajina (1788–1791)", tekst: "Mir u Svištovu iz 1791. obnovio je staru granicu dva carstva."}
+
+      - id: l08-koc-izvor-odredbe-svistova
+        vrsta: izvor
+        tezina: srednje
+        pojmovi: [svistovski-mir, selim-iii]
+        izvor:
+          autor: "Odredbe mirovnog ugovora"
+          naslov: "Svištovski mir, 1791. (prepričano)"
+          tekst: "Granica dva carstva ostaje na Savi i Dunavu, kao i pre rata. Sultan se obavezuje da će oprostiti svima koji su u ratu učestvovali."
+          napomena: "Sadržaj je prepričan prema udžbeniku, str. 109."
+        pitanje: "Koliko je zemlje Austrija dobila južno od Save i Dunava?"
+        odgovori:
+          - {tekst: "Nije dobila ništa", tacan: true}
+          - {tekst: "Dobila je ceo Beogradski pašaluk", tacan: false, zasto: "Granica je ostala na rekama, pa je pašaluk ostao osmanski."}
+          - {tekst: "Dobila je samo Beograd", tacan: false, zasto: "Beograd je južno od reka i ponovo ga je preuzela turska vojska."}
+          - {tekst: "Dobila je Dalmaciju", tacan: false, zasto: "Dalmacija se u ovom miru ne pominje; tada je bila mletačka."}
+        osa: {naziv: "Svištovski mir", od: 1791, traka: dogadjaji}
+        pomoc:
+          - "Uporedi granicu pre rata i posle rata."
+          - "Šta znači „kao i pre rata”?"
+          - "Iz lekcije: obnovljena je stara granica."
+        objasnjenje: "Svištovski mir je vratio staru granicu, pa Austrija južno od Save i Dunava nije dobila ništa."
+        iz_udzbenika: {strana: 109, odeljak: "Kočina krajina (1788–1791)", tekst: "Svištovski mir je vratio granicu na Savu i Dunav; sultan je obećao oproštaj učesnicima rata."}
+
+      - id: l08-koc-tn-beograd-posle
+        vrsta: tacno_netacno
+        tezina: lako
+        pojmovi: [kocina-krajina, svistovski-mir]
+        tvrdnja: "Posle Kočine krajine Beograd je ostao pod austrijskom vlašću."
+        tacno: false
+        ispravke:
+          - {tekst: "Beograd je ponovo preuzela turska vojska.", tacan: true}
+          - {tekst: "Beograd je postao prestonica srpske države.", tacan: false, zasto: "Srpska država tada nije postojala; ustanak tek predstoji."}
+          - {tekst: "Beograd je pripao Mletačkoj republici.", tacan: false, zasto: "Venecija nije učestvovala u ovom ratu."}
+        osa: {naziv: "Svištovski mir", od: 1791, traka: dogadjaji}
+        pomoc:
+          - "Gde je bila granica posle Svištovskog mira?"
+          - "Beograd je južno od Save i Dunava."
+          - "Iz lekcije: vratila se stara granica, a s njom i stara vlast."
+        objasnjenje: "Netačno – turska vojska je ponovo preuzela Beograd."
+        iz_udzbenika: {strana: 109, odeljak: "Kočina krajina (1788–1791)", tekst: "Posle Svištovskog mira turska vojska je ponovo preuzela Beograd."}
+
+      - id: l08-koc-izbor-selim-obaveza
+        vrsta: izbor
+        tezina: srednje
+        pojmovi: [selim-iii, svistovski-mir]
+        pitanje: "Na šta se sultan Selim III obavezao Svištovskim mirom?"
+        odgovori:
+          - {tekst: "Da oprosti učesnicima rata", tacan: true}
+          - {tekst: "Da obnovi Pećku patrijaršiju", tacan: false, zasto: "O patrijaršiji u ovom miru nema reči; ukinuta je 1766."}
+          - {tekst: "Da Srbima prizna nezavisnost", tacan: false, zasto: "Srbi su ostali pod osmanskom vlašću."}
+          - {tekst: "Da preda Beograd Austriji", tacan: false, zasto: "Beograd je ponovo preuzela turska vojska."}
+        osa: {naziv: "Vladavina Selima III", od: 1789, do: 1807, traka: vladari}
+        pomoc:
+          - "Mnogi Srbi iz pašaluka pomagali su austrijsku vojsku. Čega su se bojali?"
+          - "Obećanje se odnosilo na ljude, a ne na zemlju."
+          - "Iz lekcije: sultan je obećao da ih neće kažnjavati."
+        objasnjenje: "Sultan se obavezao da će oprostiti svima koji su učestvovali u ratu."
+        iz_udzbenika: {strana: 109, odeljak: "Kočina krajina (1788–1791)", tekst: "Sultan Selim III se obavezao da će oprostiti učesnicima rata."}
+
+      - id: l08-koc-zakljuci-izbeglice
+        vrsta: zakljuci
+        tezina: tesko
+        pojmovi: [svistovski-mir, selim-iii, seobe-srba]
+        pitanje: "Sultan je obećao oproštaj, a mnogi Srbi su ipak izbegli u Habzburšku monarhiju. Koje je objašnjenje najverovatnije?"
+        odgovori:
+          - {tekst: "Nisu verovali da će obećanje biti ispunjeno", tacan: true}
+          - {tekst: "Sultan je naredio da se svi Srbi isele", tacan: false, zasto: "Sultan je obećao oproštaj, a ne iseljavanje."}
+          - {tekst: "Beogradski pašaluk je pripao Veneciji", tacan: false, zasto: "Pašaluk je ostao u Osmanskom carstvu."}
+          - {tekst: "U Austriji su dobili autonomnu teritoriju", tacan: false, zasto: "Zahtev za autonomijom u Banatu nije ispunjen."}
+        osa: {naziv: "Svištovski mir", od: 1791, traka: dogadjaji}
+        pomoc:
+          - "Korak 1: Na čijoj su strani bili ti Srbi u ratu?"
+          - "Korak 2: Ko se posle rata vraća na vlast u Beogradu?"
+          - "Iz lekcije: lokalne paše i janičari često nisu slušali sultana."
+        objasnjenje: "Srbi su pomagali Austriju, a Turci su se vratili. Lokalni moćnici često nisu slušali sultana, pa je narod verovatno strahovao od osvete."
+        iz_udzbenika: {strana: 109, odeljak: "Kočina krajina (1788–1791)", tekst: "Iako je sultan obećao oproštaj, brojni Srbi su izbegli u Habzburšku monarhiju."}
+
+      - id: l08-koc-lanac-iskustvo
+        vrsta: lanac
+        tezina: lako
+        pojmovi: [kocina-krajina, frajkori]
+        karike:
+          - "Srbi iz pašaluka učestvuju u ratu protiv Turaka"
+          - "?"
+          - "U budućem ustanku znaju kako da se bore"
+        praznina: 1
+        odgovori:
+          - {tekst: "Stiču važno ratno iskustvo", tacan: true}
+          - {tekst: "Zaboravljaju kako se koristi oružje", tacan: false, zasto: "Učešće u ratu donosi veštinu, a ne zaborav."}
+          - {tekst: "Dobijaju plemićke titule od sultana", tacan: false, zasto: "Titule su dobijali oficiri u Habzburškoj monarhiji, i to od bečkog dvora."}
+          - {tekst: "Postaju stanovnici Venecije", tacan: false, zasto: "Venecija nema veze sa ovim ratom."}
+        osa: {naziv: "Kočina krajina", od: 1788, do: 1791, traka: dogadjaji}
+        pomoc:
+          - "Šta čovek nauči kada tri godine ratuje?"
+          - "Traži nešto što će im kasnije biti korisno."
+          - "Iz lekcije: to je bila najveća korist od neuspešnog rata."
+        objasnjenje: "Učešćem u Kočinoj krajini Srbi su stekli ratno iskustvo korisno za ustanak."
+        iz_udzbenika: {strana: 109, odeljak: "Kočina krajina (1788–1791)", tekst: "Uprkos neuspehu, Srbi iz pašaluka stekli su ratno iskustvo koje će im koristiti u ustanku."}
+
+      - id: l08-koc-izbor-slika-zena
+        vrsta: izbor
+        slika_u_pitanju: true
+        tezina: srednje
+        pojmovi: [josif-ii, kocina-krajina]
+        pitanje: "Na austrijskoj gravuri iz vremena Kočine krajine ženi koja sedi skidaju lance. Koga ona predstavlja?"
+        odgovori:
+          - {tekst: "Srbiju", tacan: true}
+          - {tekst: "Austriju", tacan: false, zasto: "Austrija je na slici ona koja oslobađa, a ne ona u lancima."}
+          - {tekst: "Mariju Tereziju", tacan: false, zasto: "Marija Terezija je umrla 1780, a carica ne bi bila prikazana u lancima."}
+          - {tekst: "Veneciju", tacan: false, zasto: "Venecija nije učestvovala u ovom ratu."}
+        osa: {naziv: "Josif II", od: 1780, do: 1790, traka: vladari}
+        pomoc:
+          - "Lanci znače neslobodu. Ko je tada bio neslobodan?"
+          - "Umetnici su zemlje često prikazivali kao žene."
+          - "Iz lekcije: u pozadini gravure je Beogradska tvrđava."
+        objasnjenje: "Žena predstavlja „Majku Srbiju” koju Austrija oslobađa od osmanske vlasti."
+        iz_udzbenika: {strana: 109, odeljak: "Kočina krajina (1788–1791)", tekst: "Na ilustraciji Josif II oslobađa „Majku Srbiju”, kojoj skidaju lance.", slika: "08-srpski-narod-pod-stranom-vlascu/08-oslobodjenje-srbije-ilustracija.jpg"}
+
+      - id: l08-koc-izvor-gravura
+        vrsta: izvor
+        slika_u_pitanju: true
+        tezina: tesko
+        pojmovi: [josif-ii, kocina-krajina]
+        izvor:
+          autor: "Austrijski umetnik"
+          naslov: "Gravura iz vremena Kočine krajine (opis)"
+          tekst: "Car Josif II stoji obučen kao rimski vladar. Pred njim sedi žena kojoj skidaju lance. Uz cara je boginja mudrosti Minerva, a iznad njega leti Viktorija, boginja pobede. U daljini se vidi tvrđava."
+          napomena: "Opis gravure iz udžbenika, str. 109; desni deo slike nije na snimku."
+        pitanje: "Kakvu poruku gravura šalje o austrijskom caru?"
+        odgovori:
+          - {tekst: "On je mudar i pobedonosan oslobodilac", tacan: true}
+          - {tekst: "On je neodlučan vladar koji traži mir", tacan: false, zasto: "Boginja pobede iznad njega govori upravo suprotno."}
+          - {tekst: "On je saveznik sultana protiv Srba", tacan: false, zasto: "Žena se oslobađa lanaca, dakle car je predstavljen kao njen zaštitnik."}
+          - {tekst: "On je skroman vojnik kao i svi drugi", tacan: false, zasto: "Obučen je kao rimski vladar i uz njega su boginje."}
+        osa: {naziv: "Josif II", od: 1780, do: 1790, traka: vladari}
+        pomoc:
+          - "Šta znači kad nekome skidaju lance?"
+          - "Šta o caru govore boginje mudrosti i pobede?"
+          - "Iz lekcije: to je pogled Austrije na samu sebe."
+        objasnjenje: "Gravura cara prikazuje kao mudrog pobednika koji Srbiji donosi slobodu – onako kako je Austrija želela da bude viđena."
+        iz_udzbenika: {strana: 109, odeljak: "Kočina krajina (1788–1791)", tekst: "Austrijska ilustracija prikazuje Josifa II kao rimskog cara koji oslobađa „Majku Srbiju”, uz Minervu i Viktoriju.", slika: "08-srpski-narod-pod-stranom-vlascu/08-oslobodjenje-srbije-ilustracija.jpg"}
+
+      - id: l08-koc-zakljuci-gravura-stvarnost
+        vrsta: zakljuci
+        slika_u_pitanju: true
+        tezina: tesko
+        pojmovi: [josif-ii, svistovski-mir, kocina-krajina]
+        pitanje: "Gravura prikazuje kako Austrija oslobađa Srbiju. Zašto toj slici ne treba potpuno verovati?"
+        odgovori:
+          - {tekst: "Rat se završio vraćanjem stare granice", tacan: true}
+          - {tekst: "Austrija i Osmansko carstvo nisu ni ratovali", tacan: false, zasto: "Ratovali su od 1788. do 1791. godine."}
+          - {tekst: "Srbi nisu učestvovali u tom ratu", tacan: false, zasto: "Učestvovali su frajkori i stanovništvo pašaluka."}
+          - {tekst: "Srbiju je tada oslobodio Napoleon", tacan: false, zasto: "Napoleon nije učestvovao u ovom ratu."}
+        osa: {naziv: "Svištovski mir", od: 1791, traka: dogadjaji}
+        pomoc:
+          - "Korak 1: Ko je naručio ili napravio sliku i šta je želeo da pokaže?"
+          - "Korak 2: Uporedi sliku sa odredbama Svištovskog mira."
+          - "Iz lekcije: ko je posle rata vladao Beogradom?"
+        objasnjenje: "Slika pokazuje želju Austrije, a ne ishod rata: 1791. vraćena je stara granica i osmanska vlast."
+        iz_udzbenika: {strana: 109, odeljak: "Kočina krajina (1788–1791)", tekst: "Ilustracija Austriju prikazuje kao oslobodioca, ali je Svištovski mir vratio staru granicu na Savi i Dunavu.", slika: "08-srpski-narod-pod-stranom-vlascu/08-oslobodjenje-srbije-ilustracija.jpg"}
+
+      - id: l08-koc-ko-sam-koca
+        vrsta: ko_sam
+        tezina: lako
+        pojmovi: [koca-andjelkovic, frajkori, kocina-krajina]
+        tragovi:
+          - "Borim se protiv Turaka, ali u austrijskoj vojsci."
+          - "Kapetan sam i predvodim srpske dobrovoljce."
+          - "Narod je ceo jedan rat nazvao po meni."
+        odgovori:
+          - {tekst: "Koča Anđelković", tacan: true}
+          - {tekst: "Josif II", tacan: false, zasto: "Josif II je bio car, a ne kapetan dobrovoljaca."}
+          - {tekst: "Stefan Stratimirović", tacan: false, zasto: "Stratimirović je bio mitropolit."}
+          - {tekst: "Dositej Obradović", tacan: false, zasto: "Dositej je bio književnik i filozof."}
+        osa: {naziv: "Kočina krajina", od: 1788, do: 1791, traka: dogadjaji}
+        objasnjenje: "To je kapetan Koča Anđelković, po kome je rat nazvan Kočina krajina."
+        iz_udzbenika: {strana: 109, odeljak: "Kočina krajina (1788–1791)", tekst: "Kapetan Koča Anđelković predvodio je srpske dobrovoljce u austrijskoj vojsci."}
+
+      - id: l08-koc-ko-sam-selim
+        vrsta: ko_sam
+        tezina: tesko
+        pojmovi: [selim-iii, svistovski-mir]
+        tragovi:
+          - "Vladam velikim carstvom, ali me moji ljudi u provincijama često ne slušaju."
+          - "Sa Austrijom sam 1791. sklopio mir."
+          - "Obećao sam oproštaj onima koji su se borili protiv moje vojske."
+        odgovori:
+          - {tekst: "Selim III", tacan: true}
+          - {tekst: "Josif II", tacan: false, zasto: "Josif II je bio austrijski car i umro je 1790, pre sklapanja mira."}
+          - {tekst: "Napoleon Bonaparta", tacan: false, zasto: "Napoleon nije sklapao Svištovski mir."}
+          - {tekst: "Koča Anđelković", tacan: false, zasto: "Koča je bio kapetan srpskih dobrovoljaca, a ne vladar."}
+        osa: {naziv: "Vladavina Selima III", od: 1789, do: 1807, traka: vladari}
+        objasnjenje: "To je Selim III, osmanski sultan."
+        iz_udzbenika: {strana: 109, odeljak: "Kočina krajina (1788–1791)", tekst: "Sultan Selim III obavezao se Svištovskim mirom da oprosti učesnicima rata."}
+
+      - id: l08-koc-objasni-znacaj
+        vrsta: objasni
+        tezina: srednje
+        pojmovi: [kocina-krajina, svistovski-mir, frajkori]
+        pitanje: "Kočina krajina nije donela oslobođenje. Objasni zašto je ipak bila važna za Srbe."
+        uzor: "Srpski dobrovoljci i narod iz pašaluka borili su se uz austrijsku vojsku protiv Turaka i oslobodili niz gradova. Svištovski mir 1791. vratio je staru granicu, a Turci su ponovo preuzeli Beograd. Ipak, Srbi su stekli ratno iskustvo koje će im koristiti u ustanku."
+        ideje:
+          - "Srbi su učestvovali u ratu kao dobrovoljci i pomagači."
+          - "Svištovski mir je vratio staru granicu."
+          - "Turska vojska se vratila u Beograd."
+          - "Srbi su stekli ratno iskustvo za ustanak."
+        osa: {naziv: "Kočina krajina", od: 1788, do: 1791, traka: dogadjaji}
+        objasnjenje: "Rat nije doneo slobodu, ali je Srbima doneo dragoceno ratno iskustvo."
+        iz_udzbenika: {strana: 109, odeljak: "Kočina krajina (1788–1791)", tekst: "Uprkos neuspehu, Srbi iz pašaluka stekli su u ratu iskustvo važno za predstojeći ustanak."}
+
+  # ==========================================================================
+  - naslov: "Povezivanje (cela lekcija)"
+    zadaci:
+      - id: l08-pov-poredjaj-rani
+        vrsta: poredjaj
+        tezina: lako
+        pojmovi: [beogradski-mir, pecka-patrijarsija, temisvarski-sabor, mletacka-republika]
+        pitanje: "Poređaj događaje od najranijeg do najkasnijeg."
+        stavke:
+          - {tekst: "Beogradski mir postavlja granicu na Savi i Dunavu", godina: 1739, naziv: "Beogradski mir", traka: dogadjaji}
+          - {tekst: "Ukinuta je Pećka patrijaršija", godina: 1766, naziv: "Ukidanje Pećke patrijaršije", traka: dogadjaji}
+          - {tekst: "Održan je Temišvarski sabor", godina: 1790, naziv: "Temišvarski sabor", traka: dogadjaji}
+          - {tekst: "Napoleon ukida Mletačku republiku", godina: 1797, naziv: "Ukidanje Mletačke republike", traka: dogadjaji}
+        pomoc:
+          - "Prvo nađi jedini događaj iz prve polovine XVIII veka."
+          - "Napoleon dolazi posle Francuske revolucije."
+          - "Iz lekcije: patrijaršija je ukinuta u vreme Marije Terezije, a sabor je održan 1790."
+        objasnjenje: "Beogradski mir 1739, ukidanje Pećke patrijaršije 1766, Temišvarski sabor 1790, ukidanje Mletačke republike 1797."
+        iz_udzbenika: {strana: 104, odeljak: "Cela lekcija", tekst: "Redosled: 1739. Beogradski mir, 1766. ukidanje Pećke patrijaršije, 1790. Temišvarski sabor, 1797. ukidanje Mletačke republike."}
+
+      - id: l08-pov-poredjaj-ceo-vek
+        vrsta: poredjaj
+        tezina: srednje
+        pojmovi: [marija-terezija, pecka-patrijarsija, kocina-krajina, karlovacka-bogoslovija, novi-sad]
+        pitanje: "Poređaj događaje iz obe države od najranijeg do najkasnijeg."
+        stavke:
+          - {tekst: "Marija Terezija stupa na presto", godina: 1740, do: 1780, naziv: "Vladavina Marije Terezije", traka: vladari}
+          - {tekst: "Srbi u Osmanskom carstvu gube Pećku patrijaršiju", godina: 1766, naziv: "Ukidanje Pećke patrijaršije", traka: dogadjaji}
+          - {tekst: "Počinje Kočina krajina", godina: 1788, do: 1791, naziv: "Kočina krajina", traka: dogadjaji}
+          - {tekst: "Osnovana je Karlovačka bogoslovija", godina: 1794, naziv: "Karlovačka bogoslovija", traka: ideje}
+          - {tekst: "Osnovana je gimnazija u Novom Sadu", godina: 1810, naziv: "Gimnazija u Novom Sadu", traka: ideje}
+        pomoc:
+          - "Pođi od carice koja je vladala četrdeset godina."
+          - "Rat je počeo pre osnivanja bogoslovije."
+          - "Iz lekcije: samo jedan od ovih događaja pripada XIX veku."
+        objasnjenje: "Marija Terezija 1740, ukidanje patrijaršije 1766, Kočina krajina 1788, bogoslovija 1794, novosadska gimnazija 1810."
+        iz_udzbenika: {strana: 106, odeljak: "Cela lekcija", tekst: "Redosled: 1740, 1766, 1788, 1794. i 1810. godina."}
+
+      - id: l08-pov-poredjaj-burne-godine
+        vrsta: poredjaj
+        tezina: tesko
+        pojmovi: [josif-ii, kocina-krajina, temisvarski-sabor, svistovski-mir, karlovacka-bogoslovija]
+        pitanje: "Poređaj događaje s kraja XVIII veka od najranijeg do najkasnijeg."
+        stavke:
+          - {tekst: "Josif II nasleđuje majku", godina: 1780, do: 1790, naziv: "Josif II", traka: vladari}
+          - {tekst: "Izbija austrijsko-turski rat", godina: 1788, do: 1791, naziv: "Kočina krajina", traka: dogadjaji}
+          - {tekst: "Srbi od cara traže autonomiju u Banatu", godina: 1790, naziv: "Temišvarski sabor", traka: dogadjaji}
+          - {tekst: "Austrija i Osmansko carstvo sklapaju mir u Svištovu", godina: 1791, naziv: "Svištovski mir", traka: dogadjaji}
+          - {tekst: "U Karlovcima je osnovana bogoslovija", godina: 1794, naziv: "Karlovačka bogoslovija", traka: ideje}
+        pomoc:
+          - "Sabor je održan dok je rat još trajao."
+          - "Bogoslovija je osnovana u miru."
+          - "Iz lekcije: rat 1788–1791, a sabor godinu dana pre njegovog kraja."
+        objasnjenje: "Josif II 1780, početak rata 1788, Temišvarski sabor 1790, Svištovski mir 1791, bogoslovija 1794."
+        iz_udzbenika: {strana: 109, odeljak: "Cela lekcija", tekst: "Rat je počeo 1788, sabor je održan 1790, mir je sklopljen 1791, a bogoslovija je osnovana 1794."}
+
+      - id: l08-pov-poredjaj-mir-i-granice
+        vrsta: poredjaj
+        tezina: lako
+        pojmovi: [beogradski-mir, kocina-krajina, svistovski-mir, mletacka-republika]
+        pitanje: "Poređaj ratove, mirove i promene granica od najranijih do najkasnijih."
+        stavke:
+          - {tekst: "Beogradski mir određuje granicu dva carstva", godina: 1739, naziv: "Beogradski mir", traka: dogadjaji}
+          - {tekst: "Srpski dobrovoljci kreću u Kočinu krajinu", godina: 1788, do: 1791, naziv: "Kočina krajina", traka: dogadjaji}
+          - {tekst: "Svištovski mir vraća staru granicu", godina: 1791, naziv: "Svištovski mir", traka: dogadjaji}
+          - {tekst: "Dalmacija i Boka kotorska prelaze pod Austriju", godina: 1797, naziv: "Ukidanje Mletačke republike", traka: dogadjaji}
+        pomoc:
+          - "Da bi se stara granica vratila, morala je već da postoji."
+          - "Između dva mira bio je rat."
+          - "Iz lekcije: poslednju promenu izazvao je Napoleon."
+        objasnjenje: "Beogradski mir 1739, Kočina krajina od 1788, Svištovski mir 1791, a 1797. primorje prelazi pod Austriju."
+        iz_udzbenika: {strana: 109, odeljak: "Cela lekcija", tekst: "Granica iz 1739. obnovljena je 1791, a 1797. Austrija dobija mletačke oblasti."}
+
+      - id: l08-pov-poredjaj-zivot-crkve
+        vrsta: poredjaj
+        tezina: tesko
+        pojmovi: [pecka-patrijarsija, stefan-stratimirovic, beogradski-mir, karlovacka-gimnazija]
+        pitanje: "Poređaj događaje važne za srpsku crkvu i školu od najranijeg do najkasnijeg."
+        stavke:
+          - {tekst: "Rođen je budući mitropolit Stefan Stratimirović", godina: 1757, do: 1836, naziv: "Stefan Stratimirović (život)", traka: vladari}
+          - {tekst: "Ukinuta je Pećka patrijaršija", godina: 1766, naziv: "Ukidanje Pećke patrijaršije", traka: dogadjaji}
+          - {tekst: "Srpsko plemstvo prvi put učestvuje na crkveno-narodnom saboru", godina: 1790, naziv: "Temišvarski sabor", traka: dogadjaji}
+          - {tekst: "Osnovana je najstarija srpska gimnazija", godina: 1791, naziv: "Karlovačka gimnazija", traka: ideje}
+        pomoc:
+          - "Mitropolit je izabran na saboru kada je imao 33 godine."
+          - "Patrijaršija je ukinuta dok je on bio dečak."
+          - "Iz lekcije: gimnazija je osnovana njegovim zalaganjem, dakle posle izbora."
+        objasnjenje: "Stratimirović je rođen 1757, patrijaršija je ukinuta 1766, sabor je održan 1790, a gimnazija osnovana 1791."
+        iz_udzbenika: {strana: 106, odeljak: "Cela lekcija", tekst: "Stratimirović (1757–1836) izabran je 1790. za mitropolita i zalagao se za Karlovačku gimnaziju (1791); Pećka patrijaršija ukinuta je 1766."}
+
+      - id: l08-pov-uporedi-dva-carstva
+        vrsta: uporedi
+        tezina: srednje
+        pojmovi: [habzburska-monarhija, osmansko-carstvo, gradjanstvo, knezinska-samouprava, raja]
+        a: "Srbi u Habzburškoj monarhiji"
+        b: "Srbi u Osmanskom carstvu"
+        pitanje: "Na šta se odnosi tvrdnja: na prvo (Srbi u Habzburškoj monarhiji), na drugo (Srbi u Osmanskom carstvu), na oba ili ni na jedno?"
+        tvrdnje:
+          - {tekst: "Imali su razvijeno građanstvo u kraljevskim gradovima.", odgovor: a, zasto: "Građanstvo se razvilo u Novom Sadu, Somboru, Subotici i Temišvaru."}
+          - {tekst: "Većina ih je bila raja.", odgovor: b, zasto: "Raja je naziv za zavisno stanovništvo Osmanskog carstva."}
+          - {tekst: "Sela su im bila udružena u knežine sa oborknezovima.", odgovor: b, zasto: "Knežinska samouprava postojala je u Beogradskom pašaluku."}
+          - {tekst: "Živeli su pod stranom vlašću.", odgovor: oba, zasto: "Srbi nisu imali svoju državu ni sa jedne strane granice."}
+          - {tekst: "Mnogi su bili zavisni seljaci.", odgovor: oba, zasto: "I kmetovi u monarhiji i raja u Osmanskom carstvu bili su zavisni seljaci."}
+          - {tekst: "Imali su svoju samostalnu državu.", odgovor: nijedan, zasto: "Do srpske države tek će voditi ustanak."}
+        pomoc:
+          - "Prepoznaj reči koje pripadaju osmanskom svetu."
+          - "Gde su bili slobodni kraljevski gradovi?"
+          - "Iz lekcije: raja i knežine – jug, građanstvo i gimnazije – sever."
+        objasnjenje: "Na severu su građanstvo i škole, na jugu raja i knežinska samouprava, a svi žive pod stranom vlašću."
+        iz_udzbenika: {strana: 108, odeljak: "Cela lekcija", tekst: "U monarhiji su Srbi bili krajišnici, zavisni seljaci, građani i plemići, a u Osmanskom carstvu većinom raja, uz knežinsku samoupravu u Beogradskom pašaluku."}
+
+      - id: l08-pov-uporedi-krajina-pasaluk
+        vrsta: uporedi
+        tezina: tesko
+        pojmovi: [vojna-krajina, beogradski-pasaluk, krajisnici, knezinska-samouprava]
+        a: "Vojna krajina"
+        b: "Beogradski pašaluk"
+        pitanje: "Na šta se odnosi tvrdnja: na prvo (Vojna krajina), na drugo (Beogradski pašaluk), na oba ili ni na jedno?"
+        tvrdnje:
+          - {tekst: "Oblašću je neposredno upravljao bečki dvor.", odgovor: a, zasto: "Vojna krajina je bila pod bečkom upravom."}
+          - {tekst: "Dažbine su se plaćale spahijama.", odgovor: b, zasto: "Spahije su bile u Osmanskom carstvu."}
+          - {tekst: "Seljaci su bili oslobođeni poreza zbog vojne službe.", odgovor: a, zasto: "To je bila povlastica krajišnika."}
+          - {tekst: "Starešina knežine posredovao je kod vlasti.", odgovor: b, zasto: "Oborknez je posredovao kod turskih vlasti."}
+          - {tekst: "Oblast se nalazila blizu granice dva carstva.", odgovor: oba, zasto: "Dva carstva su se dodirivala na Savi i Dunavu."}
+          - {tekst: "Oblašću su upravljali Mlečani.", odgovor: nijedan, zasto: "Venecija je vladala primorjem."}
+        pomoc:
+          - "Jedna oblast je habzburška, druga osmanska."
+          - "Spahije i oborknezovi pripadaju istoj strani granice."
+          - "Iz lekcije: u Krajini nije bilo feudalnih poseda, a u pašaluku je raja plaćala dažbine."
+        objasnjenje: "Vojna krajina je habzburška oblast slobodnih seljaka-vojnika, a Beogradski pašaluk osmanska oblast raje i knežina."
+        iz_udzbenika: {strana: 108, odeljak: "Cela lekcija", tekst: "Vojna krajina bila je pod bečkim dvorom, bez feudalnih poseda; u Beogradskom pašaluku postojala je knežinska samouprava."}
+
+      - id: l08-pov-povezi-licnosti
+        vrsta: povezi
+        tezina: lako
+        pojmovi: [dositej-obradovic, stefan-stratimirovic, koca-andjelkovic, napoleon-bonaparta]
+        pitanje: "Poveži ličnost sa onim po čemu je važna u ovoj lekciji."
+        parovi:
+          - ["Dositej Obradović", "zalagao se za jezik blizak narodnom"]
+          - ["Stefan Stratimirović", "kao mitropolit je podizao škole"]
+          - ["Koča Anđelković", "predvodio je srpske dobrovoljce"]
+          - ["Napoleon", "ukinuo je Mletačku republiku"]
+        pomoc:
+          - "Jedan je pisac, jedan crkveni poglavar, a dvojica su vojskovođe."
+          - "Jedan od njih nije Srbin."
+          - "Iz lekcije: po jednom od njih nazvan je austrijsko-turski rat."
+        objasnjenje: "Dositej – jezik, Stratimirović – škole, Koča – dobrovoljci, Napoleon – kraj Mletačke republike."
+        iz_udzbenika: {strana: 106, odeljak: "Cela lekcija", tekst: "U lekciji se pominju prosvetitelj Dositej, mitropolit Stratimirović, kapetan Koča i Napoleon."}
+
+      - id: l08-pov-povezi-pojam-objasnjenje
+        vrsta: povezi
+        tezina: lako
+        pojmovi: [privilegije, knezina, frajkori, porodicna-zadruga, crkveno-narodni-sabori]
+        pitanje: "Poveži pojam sa objašnjenjem."
+        parovi:
+          - ["privilegije", "povlastice Srba u Habzburškoj monarhiji"]
+          - ["knežina", "više udruženih sela u pašaluku"]
+          - ["frajkori", "dobrovoljci u austrijskoj službi"]
+          - ["porodična zadruga", "velika rodbinska zajednica"]
+          - ["crkveno-narodni sabor", "skup predstavnika Srba uz carevu dozvolu"]
+        pomoc:
+          - "Prvo reši pojmove čije ime samo sebe objašnjava."
+          - "Jedan od pojmova je nemačkog porekla i vezan je za rat."
+          - "Iz lekcije: jedan pojam pripada Osmanskom carstvu – onaj sa selima."
+        objasnjenje: "Svaki pojam opisuje jedan deo života Srba pod stranom vlašću."
+        iz_udzbenika: {strana: 108, odeljak: "Cela lekcija", tekst: "Ključni pojmovi lekcije: privilegije, knežina, frajkori, zadruga i crkveno-narodni sabori."}
+
+      - id: l08-pov-izbor-godina-1791
+        vrsta: izbor
+        tezina: srednje
+        pojmovi: [svistovski-mir, karlovacka-gimnazija]
+        pitanje: "Koja dva događaja su se dogodila 1791. godine? (više tačnih)"
+        odgovori:
+          - {tekst: "Osnovana je Karlovačka gimnazija", tacan: true}
+          - {tekst: "Sklopljen je Svištovski mir", tacan: true}
+          - {tekst: "Ukinuta je Pećka patrijaršija", tacan: false, zasto: "Patrijaršija je ukinuta 1766, četvrt veka ranije."}
+          - {tekst: "Umrla je Marija Terezija", tacan: false, zasto: "Marija Terezija je vladala do 1780."}
+          - {tekst: "Osnovana je gimnazija u Novom Sadu", tacan: false, zasto: "Novosadska gimnazija je osnovana 1810."}
+        osa: {naziv: "Svištovski mir", od: 1791, traka: dogadjaji}
+        pomoc:
+          - "Jedan događaj završava rat, a drugi se tiče obrazovanja."
+          - "Stratimirović je tada mitropolit već godinu dana."
+          - "Iz lekcije: te godine se završila Kočina krajina."
+        objasnjenje: "Godine 1791. sklopljen je Svištovski mir i osnovana Karlovačka gimnazija."
+        iz_udzbenika: {strana: 109, odeljak: "Cela lekcija", tekst: "Iste, 1791. godine završen je austrijsko-turski rat i osnovana Karlovačka gimnazija."}
+
+      - id: l08-pov-tn-crkva-posle-1766
+        vrsta: tacno_netacno
+        tezina: lako
+        pojmovi: [pecka-patrijarsija, karlovacka-mitropolija]
+        tvrdnja: "Posle ukidanja Pećke patrijaršije Srbi više nigde nisu imali svoju crkvenu organizaciju."
+        tacno: false
+        ispravke:
+          - {tekst: "U Habzburškoj monarhiji i dalje je postojala Karlovačka mitropolija.", tacan: true}
+          - {tekst: "U Beogradskom pašaluku osnovana je Karlovačka bogoslovija.", tacan: false, zasto: "Bogoslovija je osnovana 1794. u Sremskim Karlovcima, u Habzburškoj monarhiji."}
+          - {tekst: "Pećka patrijaršija je samo preseljena u Temišvar.", tacan: false, zasto: "Patrijaršija je ukinuta; u Temišvaru je održan sabor."}
+        osa: {naziv: "Ukidanje Pećke patrijaršije", od: 1766, traka: dogadjaji}
+        pomoc:
+          - "Srbi nisu živeli samo u Osmanskom carstvu."
+          - "Ko je čuvao privilegije Srba severno od Save i Dunava?"
+          - "Iz lekcije: 1790. je biran novi karlovački mitropolit."
+        objasnjenje: "Netačno – Srbi u Habzburškoj monarhiji imali su Karlovačku mitropoliju."
+        iz_udzbenika: {strana: 106, odeljak: "Cela lekcija", tekst: "Srpska crkva u Habzburškoj monarhiji bila je organizovana u Karlovačku mitropoliju i posle 1766."}
+
+      - id: l08-pov-zakljuci-putnik
+        vrsta: zakljuci
+        tezina: srednje
+        pojmovi: [mletacka-republika, habzburska-monarhija, osmansko-carstvo]
+        pitanje: "Trgovac 1795. godine putuje iz Dalmacije u Novi Sad, a zatim u Beograd. U kojim državama se nalaze ta tri mesta, tim redom?"
+        odgovori:
+          - {tekst: "Mletačka republika, Habzburška monarhija, Osmansko carstvo", tacan: true}
+          - {tekst: "Habzburška monarhija, Habzburška monarhija, Osmansko carstvo", tacan: false, zasto: "Dalmacija je pod Austriju prešla tek posle 1797."}
+          - {tekst: "Mletačka republika, Osmansko carstvo, Habzburška monarhija", tacan: false, zasto: "Novi Sad je bio u Habzburškoj monarhiji, a Beograd u Osmanskom carstvu."}
+          - {tekst: "Osmansko carstvo, Mletačka republika, Habzburška monarhija", tacan: false, zasto: "Dalmacija nije bila osmanska, a Novi Sad nije na moru."}
+        pomoc:
+          - "Korak 1: Da li je 1795. pre ili posle ukidanja Mletačke republike?"
+          - "Korak 2: Koji grad je severno, a koji južno od granice na Savi i Dunavu?"
+          - "Iz lekcije: Novi Sad je bio slobodni kraljevski grad."
+        objasnjenje: "Dalmacija je 1795. još mletačka, Novi Sad je habzburški, a Beograd osmanski."
+        iz_udzbenika: {strana: 104, odeljak: "Cela lekcija", tekst: "Dalmacija je do 1797. pripadala Mletačkoj republici, Novi Sad Habzburškoj monarhiji, a Beograd Osmanskom carstvu."}
+
+      - id: l08-pov-zakljuci-priprema-ustanka
+        vrsta: zakljuci
+        tezina: tesko
+        pojmovi: [kocina-krajina, knezinska-samouprava, oborknez, trgovci]
+        pitanje: "Šta je od navedenog najviše pomoglo Srbima iz Beogradskog pašaluka da se pripreme za ustanak?"
+        odgovori:
+          - {tekst: "Ugledne domaće vođe i iskustvo iz rata", tacan: true}
+          - {tekst: "Autonomija u Banatu i plemićke titule", tacan: false, zasto: "Autonomija nije dobijena, a titule su dobijali oficiri u Habzburškoj monarhiji."}
+          - {tekst: "Pećka patrijaršija i pomoć Venecije", tacan: false, zasto: "Patrijaršija je ukinuta 1766, a Venecija im nije pomagala."}
+          - {tekst: "Poseban položaj i plata krajišnika", tacan: false, zasto: "Krajišnici su živeli u Habzburškoj monarhiji, a ne u pašaluku."}
+        osa: {naziv: "Kočina krajina", od: 1788, do: 1791, traka: dogadjaji}
+        pomoc:
+          - "Korak 1: Šta je potrebno za ustanak? Ljudi koji umeju da vode i da se bore."
+          - "Korak 2: Šta su Srbi iz pašaluka naučili između 1788. i 1791?"
+          - "Iz lekcije: seti se oborknezova, trgovaca i frajkora."
+        objasnjenje: "Knezovi i trgovci dali su vođe, a Kočina krajina ratno iskustvo."
+        iz_udzbenika: {strana: 109, odeljak: "Cela lekcija", tekst: "Od knezova i trgovaca nastao je sloj koji će predvoditi borbu, a učešće u ratu 1788–1791. donelo je iskustvo."}
+
+      - id: l08-pov-lanac-ka-ustanku
+        vrsta: lanac
+        tezina: tesko
+        pojmovi: [knezinska-samouprava, oborknez, trgovci]
+        karike:
+          - "Srpska sela imaju knežine, a jača i trgovina"
+          - "?"
+          - "Narod ima ko da predvodi u borbi za oslobođenje"
+        praznina: 1
+        odgovori:
+          - {tekst: "Nastaje sloj uglednih knezova i trgovaca", tacan: true}
+          - {tekst: "Srpski knezovi se sele u Veneciju", tacan: false, zasto: "Lekcija ne govori o tome, a tada narod ne bi imao vođe."}
+          - {tekst: "Ukida se knežinska samouprava", tacan: false, zasto: "Bez samouprave ne bi bilo ni uglednih srpskih starešina."}
+          - {tekst: "Spahije postaju srpski seljaci", tacan: false, zasto: "Spahije su bile deo osmanske vlasti."}
+        pomoc:
+          - "Ko postaje ugledan tamo gde sela imaju svoje starešine i gde se trguje?"
+          - "Traži kariku koja objašnjava odakle dolaze vođe."
+          - "Iz lekcije: u pašaluku nije bilo razvijenog građanstva, ali je nastao drugi važan sloj."
+        objasnjenje: "Iz knežinske samouprave i trgovine nastao je sloj ljudi koji će predvoditi oslobodilačku borbu."
+        iz_udzbenika: {strana: 108, odeljak: "Cela lekcija", tekst: "Od seoskih knezova i trgovaca razvio se sloj koji će predvoditi borbu za oslobođenje."}
+
+      - id: l08-pov-ko-sam-marija-terezija
+        vrsta: ko_sam
+        tezina: lako
+        pojmovi: [marija-terezija, karlovacka-mitropolija]
+        tragovi:
+          - "Vladala sam Habzburškom monarhijom četrdeset godina."
+          - "Moje reforme su srpske škole pretvorile u državne."
+          - "Moje ime piše na povelji grada Sombora."
+        odgovori:
+          - {tekst: "Marija Terezija", tacan: true}
+          - {tekst: "Marija Antoaneta", tacan: false, zasto: "Ona je bila francuska kraljica."}
+          - {tekst: "Josif II", tacan: false, zasto: "Josif II je vladao samo deset godina, od 1780. do 1790."}
+          - {tekst: "Selim III", tacan: false, zasto: "Selim III je bio osmanski sultan."}
+        osa: {naziv: "Vladavina Marije Terezije", od: 1740, do: 1780, traka: vladari}
+        objasnjenje: "To je Marija Terezija, koja je vladala od 1740. do 1780."
+        iz_udzbenika: {strana: 106, odeljak: "Cela lekcija", tekst: "Marija Terezija (1740–1780) sprovela je reforme koje su promenile položaj srpske crkve i škola."}
+
+      - id: l08-pov-objasni-poredjenje
+        vrsta: objasni
+        tezina: srednje
+        pojmovi: [habzburska-monarhija, osmansko-carstvo, gradjanstvo, raja, knezinska-samouprava]
+        pitanje: "Uporedi život Srba u Habzburškoj monarhiji i u Osmanskom carstvu: navedi šta je slično, a šta različito."
+        uzor: "I jedni i drugi živeli su pod stranom vlašću, a mnogi su bili zavisni seljaci. U Habzburškoj monarhiji Srbi su imali privilegije, Karlovačku mitropoliju, građanstvo i škole. U Osmanskom carstvu većina je bila raja, a Pećka patrijaršija je ukinuta 1766. Ipak, u Beogradskom pašaluku postojala je knežinska samouprava."
+        ideje:
+          - "Slično: Srbi žive pod stranom vlašću i mnogi su zavisni seljaci."
+          - "U Habzburškoj monarhiji imaju privilegije, mitropoliju i škole."
+          - "U Habzburškoj monarhiji postoji građanstvo."
+          - "U Osmanskom carstvu većina je raja, a patrijaršija je ukinuta."
+          - "U Beogradskom pašaluku postoji knežinska samouprava."
+        objasnjenje: "Zajednička je strana vlast, a razlike su u pravima, ustanovama i društvenim slojevima."
+        iz_udzbenika: {strana: 108, odeljak: "Cela lekcija", tekst: "U monarhiji su Srbi imali privilegije, mitropoliju, građanstvo i škole, a u Osmanskom carstvu su većinom bili raja, uz knežinsku samoupravu u pašaluku."}
