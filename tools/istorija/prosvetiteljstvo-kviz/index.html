@@ -1414,7 +1414,7 @@ function renderOsa() {   // every placed event, by lane; a range is a bar, one y
   }).join('');
   main.innerHTML = '<div class="sum" style="max-width:1200px"><h1>Moja vremenska osa</h1><p class="lead">Svaki tačno rešen zadatak sa datumom stavlja svoj događaj na osu (bledo = otkriven odgovor). Na osi: <b>' + placed.length + '</b> od ' + total + ' događaja iz lekcije.</p>' +
     '<div class="osa-wrap"><div class="osa">' + lanes + '<div class="ticks">' + ticks + '</div></div></div>' +
-    (placed.length ? '' : '<p class="placeholder">Osa je još prazna — reši zadatke „Kada?” i „Poređaj” u Učenju.</p>') + '</div>';
+    (placed.length ? '' : '<p class="placeholder">Osa je još prazna — reši zadatke „Kada?” i „Poređaj” u kvizu.</p>') + '</div>';
 }
 function renderZnanje() {   // mastery per concept: due now / not practised / learning / mastered
   const Z = state.znanje || {}, now = Date.now(), all = [...new Set(ITEMS.flatMap(z => z.pojmovi || []))];
@@ -1427,7 +1427,7 @@ function renderZnanje() {   // mastery per concept: due now / not practised / le
     '<table class="tbl"><tbody>' + ps.sort((a, b) => name(a).localeCompare(name(b), 'sr')).map(p => '<tr><td>' + esc(name(p)) + '</td><td>' + box(Z[p]) + '</td><td class="num">' + (Z[p] ? when(Z[p]) : '—') + '</td></tr>').join('') + '</tbody></table>' : '';
   main.innerHTML = '<div class="sum"><h1>Moje znanje</h1><p class="lead">Svaki pojam iz lekcije ima nivo (0–4 kvadratića). Tačno iz prve podiže nivo i pojam se vraća sve kasnije (posle 1, 3, 7, 14 dana); greška ga vraća na početak, pa ga vežbaš već u sledećoj sesiji — i to kroz drugu vrstu zadatka.</p>' +
     '<p><b>' + g.sav.length + '</b> savladano · <b>' + g.uci.length + '</b> u učenju · <b class="zn-due">' + g.due.length + '</b> na redu · ' + g.nov.length + ' još nisi vežbao</p>' +
-    table('Na redu za ponavljanje', g.due, 'Nova sesija učenja počinje ovim pojmovima.') + table('U učenju', g.uci) + table('Savladano', g.sav) + table('Još nisi vežbao', g.nov) + '</div>';
+    table('Na redu za ponavljanje', g.due, 'Novi kviz počinje ovim pojmovima.') + table('U učenju', g.uci) + table('Savladano', g.sav) + table('Još nisi vežbao', g.nov) + '</div>';
 }
 function sastavText(n) {
   const o = (SPEC.sastav || {}).odnos || [40, 40, 20];
