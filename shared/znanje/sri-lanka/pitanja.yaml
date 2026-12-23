@@ -1,0 +1,34 @@
+# Test-pitanja za: Šri Lanka. Vidi shared/znanje/README.md › pitanja.yaml.
+# Prvo pitanje je uvek glavni grad: karta ga u testu pokazuje tek posle odgovora.
+pitanja:
+  - tezina: lako
+    pitanje: "Koji je glavni grad Šri Lanke?"
+    odgovori:
+      - {tekst: "Kolombo", tacan: true}
+      - {tekst: "Male", tacan: false}
+      - {tekst: "Daka", tacan: false}
+      - {tekst: "Nju Delhi", tacan: false}
+
+  - tezina: srednje
+    pitanje: "Kako se Šri Lanka ranije zvala?"
+    odgovori:
+      - {tekst: "Cejlon", tacan: true}
+      - {tekst: "Persija", tacan: false}
+      - {tekst: "Siam", tacan: false}
+      - {tekst: "Bengal", tacan: false}
+
+  - tezina: tesko
+    pitanje: "Šta je tačno za položaj Šri Lanke?"
+    odgovori:
+      - {tekst: "To je ostrvo u Indijskom okeanu", tacan: true}
+      - {tekst: "Leži jugoistočno od Indije", tacan: true}
+      - {tekst: "Leži u Persijskom zalivu", tacan: false}
+      - {tekst: "Kopnom se graniči sa Indijom", tacan: false}
+
+bonus:
+  pitanje: "Šta je tačno za Šri Lanku?"
+  odgovori:
+    - {tekst: "Budizam je na ostrvo došao iz Indije", tacan: true}
+    - {tekst: "Tamili uglavnom žive na severu i uz obalu", tacan: true}
+    - {tekst: "Ostrvo je pustinjsko", tacan: false}
+    - {tekst: "Cela država je sastavljena od atola", tacan: false}

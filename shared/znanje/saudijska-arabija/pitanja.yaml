@@ -1,0 +1,34 @@
+# Test-pitanja za: Saudijska Arabija. Vidi shared/znanje/README.md › pitanja.yaml.
+# Prvo pitanje je uvek glavni grad: karta ga u testu pokazuje tek posle odgovora.
+pitanja:
+  - tezina: lako
+    pitanje: "Koji je glavni grad Saudijske Arabije?"
+    odgovori:
+      - {tekst: "Rijad", tacan: true}
+      - {tekst: "Meka", tacan: false}
+      - {tekst: "Abu Dabi", tacan: false}
+      - {tekst: "Doha", tacan: false}
+
+  - tezina: srednje
+    pitanje: "Na koja mora i zalive izlazi Saudijska Arabija?"
+    odgovori:
+      - {tekst: "Na Crveno more", tacan: true}
+      - {tekst: "Na Persijski zaliv", tacan: true}
+      - {tekst: "Na Sredozemno more", tacan: false}
+      - {tekst: "Na Bengalski zaliv", tacan: false}
+
+  - tezina: tesko
+    pitanje: "Koji su gradovi u Saudijskoj Arabiji najsvetiji gradovi islama?"
+    odgovori:
+      - {tekst: "Meka", tacan: true}
+      - {tekst: "Medina", tacan: true}
+      - {tekst: "Rijad", tacan: false}
+      - {tekst: "Džeda", tacan: false}
+
+bonus:
+  pitanje: "Šta je tačno za Saudijsku Arabiju?"
+  odgovori:
+    - {tekst: "Zauzima oko 80% Arabijskog poluostrva", tacan: true}
+    - {tekst: "Nafta je otkrivena 1938. godine", tacan: true}
+    - {tekst: "Najmanja je država na poluostrvu", tacan: false}
+    - {tekst: "Nema izlaz na more", tacan: false}

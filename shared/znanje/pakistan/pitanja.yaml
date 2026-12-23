@@ -1,0 +1,34 @@
+# Test-pitanja za: Pakistan. Vidi shared/znanje/README.md › pitanja.yaml.
+# Prvo pitanje je uvek glavni grad: karta ga u testu pokazuje tek posle odgovora.
+pitanja:
+  - tezina: lako
+    pitanje: "Koji je glavni grad Pakistana?"
+    odgovori:
+      - {tekst: "Islamabad", tacan: true}
+      - {tekst: "Karači", tacan: false}
+      - {tekst: "Kabul", tacan: false}
+      - {tekst: "Daka", tacan: false}
+
+  - tezina: srednje
+    pitanje: "Koja je najvažnija reka u Pakistanu?"
+    odgovori:
+      - {tekst: "Ind", tacan: true}
+      - {tekst: "Gang", tacan: false}
+      - {tekst: "Eufrat", tacan: false}
+      - {tekst: "Tigar", tacan: false}
+
+  - tezina: tesko
+    pitanje: "Šta je tačno za Pakistan?"
+    odgovori:
+      - {tekst: "Najveći grad je Karači, a ne glavni grad", tacan: true}
+      - {tekst: "Izlazi na Arapsko more", tacan: true}
+      - {tekst: "Izlazi na Bengalski zaliv", tacan: false}
+      - {tekst: "Nema izlaz na more", tacan: false}
+
+bonus:
+  pitanje: "Šta je tačno za Pakistan?"
+  odgovori:
+    - {tekst: "Na istoku se graniči sa Indijom", tacan: true}
+    - {tekst: "Obala je duga oko 1.000 km", tacan: true}
+    - {tekst: "Zvanično se zove Islamska Republika Pakistan", tacan: true}
+    - {tekst: "Granica sa Iranom ne postoji", tacan: false}

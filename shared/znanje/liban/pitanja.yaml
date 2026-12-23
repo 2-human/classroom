@@ -1,0 +1,34 @@
+# Test-pitanja za: Liban. Vidi shared/znanje/README.md › pitanja.yaml.
+# Prvo pitanje je uvek glavni grad: karta ga u testu pokazuje tek posle odgovora.
+pitanja:
+  - tezina: lako
+    pitanje: "Koji je glavni grad Libana?"
+    odgovori:
+      - {tekst: "Bejrut", tacan: true}
+      - {tekst: "Damask", tacan: false}
+      - {tekst: "Nikozija", tacan: false}
+      - {tekst: "Jerusalim", tacan: false}
+
+  - tezina: srednje
+    pitanje: "Koje su države kopneni susedi Libana?"
+    odgovori:
+      - {tekst: "Sirija", tacan: true}
+      - {tekst: "Izrael", tacan: true}
+      - {tekst: "Turska", tacan: false}
+      - {tekst: "Jordan", tacan: false}
+
+  - tezina: tesko
+    pitanje: "Šta je tačno za reljef Libana?"
+    odgovori:
+      - {tekst: "Kroz zemlju se pružaju planine Liban i Antiliban", tacan: true}
+      - {tekst: "Najviši vrh prelazi 3.000 m", tacan: true}
+      - {tekst: "Cela zemlja je pustinjska ravnica", tacan: false}
+      - {tekst: "Najviši vrh je Mont Everest", tacan: false}
+
+bonus:
+  pitanje: "Šta je tačno za Liban?"
+  odgovori:
+    - {tekst: "Glavni grad je ujedno i najveći", tacan: true}
+    - {tekst: "Reka Litani je jedna od najvažnijih reka", tacan: true}
+    - {tekst: "Nema izlaz na more", tacan: false}
+    - {tekst: "Reke su mu plovne celim tokom", tacan: false}

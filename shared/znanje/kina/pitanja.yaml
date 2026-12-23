@@ -1,0 +1,34 @@
+# Test-pitanja za: Kina. Vidi shared/znanje/README.md › pitanja.yaml.
+# Prvo pitanje je uvek glavni grad: karta ga u testu pokazuje tek posle odgovora.
+pitanja:
+  - tezina: lako
+    pitanje: "Koji je glavni grad Kine?"
+    odgovori:
+      - {tekst: "Peking", tacan: true}
+      - {tekst: "Šangaj", tacan: false}
+      - {tekst: "Tokio", tacan: false}
+      - {tekst: "Nju Delhi", tacan: false}
+
+  - tezina: srednje
+    pitanje: "Koje velike reke teku kroz Kinu?"
+    odgovori:
+      - {tekst: "Jangce", tacan: true}
+      - {tekst: "Huanghe", tacan: true}
+      - {tekst: "Eufrat", tacan: false}
+      - {tekst: "Tigar", tacan: false}
+
+  - tezina: tesko
+    pitanje: "Šta je tačno za Kinu?"
+    odgovori:
+      - {tekst: "Na jugozapadu je Tibetska visoravan", tacan: true}
+      - {tekst: "Mont Everest je na granici Kine i Nepala", tacan: true}
+      - {tekst: "Kina nema pustinja", tacan: false}
+      - {tekst: "Kina je ostrvska država", tacan: false}
+
+bonus:
+  pitanje: "Šta je tačno za Kinu?"
+  odgovori:
+    - {tekst: "Finansijski centar je Šangaj", tacan: true}
+    - {tekst: "U njoj su pustinje Gobi i Takla Makan", tacan: true}
+    - {tekst: "Glavni grad je Šangaj", tacan: false}
+    - {tekst: "Graniči se sa Irakom", tacan: false}

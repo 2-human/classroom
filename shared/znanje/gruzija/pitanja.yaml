@@ -1,0 +1,34 @@
+# Test-pitanja za: Gruzija. Vidi shared/znanje/README.md › pitanja.yaml.
+# Prvo pitanje je uvek glavni grad: karta ga u testu pokazuje tek posle odgovora.
+pitanja:
+  - tezina: lako
+    pitanje: "Koji je glavni grad Gruzije?"
+    odgovori:
+      - {tekst: "Tbilisi", tacan: true}
+      - {tekst: "Jerevan", tacan: false}
+      - {tekst: "Baku", tacan: false}
+      - {tekst: "Ankara", tacan: false}
+
+  - tezina: srednje
+    pitanje: "Na koje more izlazi Gruzija?"
+    odgovori:
+      - {tekst: "Na Crno more", tacan: true}
+      - {tekst: "Na Sredozemno more", tacan: false}
+      - {tekst: "Na Egejsko more", tacan: false}
+      - {tekst: "Nema izlaz na more", tacan: false}
+
+  - tezina: tesko
+    pitanje: "Šta je tačno za reljef Gruzije?"
+    odgovori:
+      - {tekst: "Na severu je planinski venac Velikog Kavkaza", tacan: true}
+      - {tekst: "Najviši vrh prelazi 5.000 m", tacan: true}
+      - {tekst: "Zemlja je pustinjska ravnica", tacan: false}
+      - {tekst: "Himalaji su na njenoj granici", tacan: false}
+
+bonus:
+  pitanje: "Šta je tačno za Gruziju?"
+  odgovori:
+    - {tekst: "Glavne reke su Kura i Rioni", tacan: true}
+    - {tekst: "Najviša planina je Šhara", tacan: true}
+    - {tekst: "Najviša planina je Damavand", tacan: false}
+    - {tekst: "Graniči se sa Iranom", tacan: false}

@@ -1,0 +1,34 @@
+# Test-pitanja za: Butan. Vidi shared/znanje/README.md › pitanja.yaml.
+# Prvo pitanje je uvek glavni grad: karta ga u testu pokazuje tek posle odgovora.
+pitanja:
+  - tezina: lako
+    pitanje: "Koji je glavni grad Butana?"
+    odgovori:
+      - {tekst: "Timbu", tacan: true}
+      - {tekst: "Katmandu", tacan: false}
+      - {tekst: "Daka", tacan: false}
+      - {tekst: "Male", tacan: false}
+
+  - tezina: srednje
+    pitanje: "Koja je državna religija u Butanu?"
+    odgovori:
+      - {tekst: "Budizam", tacan: true}
+      - {tekst: "Islam", tacan: false}
+      - {tekst: "Hrišćanstvo", tacan: false}
+      - {tekst: "Judaizam", tacan: false}
+
+  - tezina: tesko
+    pitanje: "Šta je tačno za položaj Butana?"
+    odgovori:
+      - {tekst: "Leži na istočnim Himalajima", tacan: true}
+      - {tekst: "Nema izlaz na more", tacan: true}
+      - {tekst: "Izlazi na Bengalski zaliv", tacan: false}
+      - {tekst: "Graniči se sa Nepalom", tacan: false}
+
+bonus:
+  pitanje: "Šta je tačno za Butan?"
+  odgovori:
+    - {tekst: "Sa tri strane ga okružuje Indija", tacan: true}
+    - {tekst: "Druga religija po broju vernika je hinduizam", tacan: true}
+    - {tekst: "Zemlja je pretežno ravničarska", tacan: false}
+    - {tekst: "Službeni jezik je hindi", tacan: false}

@@ -1,0 +1,34 @@
+# Test-pitanja za: Oman. Vidi shared/znanje/README.md › pitanja.yaml.
+# Prvo pitanje je uvek glavni grad: karta ga u testu pokazuje tek posle odgovora.
+pitanja:
+  - tezina: lako
+    pitanje: "Koji je glavni grad Omana?"
+    odgovori:
+      - {tekst: "Maskat", tacan: true}
+      - {tekst: "Sana", tacan: false}
+      - {tekst: "Abu Dabi", tacan: false}
+      - {tekst: "Manama", tacan: false}
+
+  - tezina: srednje
+    pitanje: "Sa kojim se državama graniči Oman?"
+    odgovori:
+      - {tekst: "Sa Jemenom", tacan: true}
+      - {tekst: "Sa Saudijskom Arabijom", tacan: true}
+      - {tekst: "Sa Ujedinjenim Arapskim Emiratima", tacan: true}
+      - {tekst: "Sa Irakom", tacan: false}
+
+  - tezina: tesko
+    pitanje: "Šta je tačno za Oman?"
+    odgovori:
+      - {tekst: "Uređen je kao sultanat", tacan: true}
+      - {tekst: "Izlazi na Arapsko more", tacan: true}
+      - {tekst: "Izlazi na Crveno more", tacan: false}
+      - {tekst: "Uređen je kao savez emirata", tacan: false}
+
+bonus:
+  pitanje: "Šta je tačno za prirodu i stanovništvo Omana?"
+  odgovori:
+    - {tekst: "Veći deo zemlje je ravna pustinja", tacan: true}
+    - {tekst: "Najviši vrh je Šams", tacan: true}
+    - {tekst: "Preovlađuje ibadizam, posebna struja islama", tacan: true}
+    - {tekst: "Planine zauzimaju samu sredinu zemlje", tacan: false}

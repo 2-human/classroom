@@ -1,0 +1,34 @@
+# Test-pitanja za: Irak. Vidi shared/znanje/README.md › pitanja.yaml.
+# Prvo pitanje je uvek glavni grad: karta ga u testu pokazuje tek posle odgovora.
+pitanja:
+  - tezina: lako
+    pitanje: "Koji je glavni grad Iraka?"
+    odgovori:
+      - {tekst: "Bagdad", tacan: true}
+      - {tekst: "Teheran", tacan: false}
+      - {tekst: "Damask", tacan: false}
+      - {tekst: "Kuvajt", tacan: false}
+
+  - tezina: srednje
+    pitanje: "Koje dve velike reke teku kroz Irak?"
+    odgovori:
+      - {tekst: "Tigar", tacan: true}
+      - {tekst: "Eufrat", tacan: true}
+      - {tekst: "Ind", tacan: false}
+      - {tekst: "Gang", tacan: false}
+
+  - tezina: tesko
+    pitanje: "Šta je tačno za položaj Iraka?"
+    odgovori:
+      - {tekst: "Ima kratku obalu na Persijskom zalivu", tacan: true}
+      - {tekst: "Na istoku se graniči sa Iranom", tacan: true}
+      - {tekst: "Izlazi na Sredozemno more", tacan: false}
+      - {tekst: "Nema izlaz na more", tacan: false}
+
+bonus:
+  pitanje: "Šta je tačno za Irak?"
+  odgovori:
+    - {tekst: "Obuhvata staru Mesopotamiju", tacan: true}
+    - {tekst: "Pustinjski deo leži zapadno od Eufrata", tacan: true}
+    - {tekst: "Na jugu se graniči sa Kuvajtom", tacan: true}
+    - {tekst: "Najveći grad je Dubai", tacan: false}

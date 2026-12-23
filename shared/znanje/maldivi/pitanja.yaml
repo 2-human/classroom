@@ -1,0 +1,34 @@
+# Test-pitanja za: Maldivi. Vidi shared/znanje/README.md › pitanja.yaml.
+# Prvo pitanje je uvek glavni grad: karta ga u testu pokazuje tek posle odgovora.
+pitanja:
+  - tezina: lako
+    pitanje: "Koji je glavni grad Maldiva?"
+    odgovori:
+      - {tekst: "Male", tacan: true}
+      - {tekst: "Kolombo", tacan: false}
+      - {tekst: "Manama", tacan: false}
+      - {tekst: "Maskat", tacan: false}
+
+  - tezina: srednje
+    pitanje: "Od čega se sastoje Maldivi?"
+    odgovori:
+      - {tekst: "Od koralnih ostrva i atola", tacan: true}
+      - {tekst: "Od jednog velikog ostrva", tacan: false}
+      - {tekst: "Od poluostrva i planina", tacan: false}
+      - {tekst: "Od rečne delte", tacan: false}
+
+  - tezina: tesko
+    pitanje: "Zašto porast nivoa mora ugrožava Maldive?"
+    odgovori:
+      - {tekst: "Ostrva su samo malo iznad nivoa mora", tacan: true}
+      - {tekst: "Ostrva su aktivni vulkani", tacan: false}
+      - {tekst: "Ostrva su visoke planine", tacan: false}
+      - {tekst: "Ostrva su daleko od okeana", tacan: false}
+
+bonus:
+  pitanje: "Šta je tačno za Maldive?"
+  odgovori:
+    - {tekst: "Naseljeno je oko 200 ostrva", tacan: true}
+    - {tekst: "Atola ima 26", tacan: true}
+    - {tekst: "Leže u Indijskom okeanu", tacan: true}
+    - {tekst: "Naseljena su sva ostrva", tacan: false}

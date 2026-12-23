@@ -1,0 +1,34 @@
+# Test-pitanja za: Jermenija. Vidi shared/znanje/README.md › pitanja.yaml.
+# Prvo pitanje je uvek glavni grad: karta ga u testu pokazuje tek posle odgovora.
+pitanja:
+  - tezina: lako
+    pitanje: "Koji je glavni grad Jermenije?"
+    odgovori:
+      - {tekst: "Jerevan", tacan: true}
+      - {tekst: "Tbilisi", tacan: false}
+      - {tekst: "Baku", tacan: false}
+      - {tekst: "Teheran", tacan: false}
+
+  - tezina: srednje
+    pitanje: "Šta je tačno za položaj Jermenije?"
+    odgovori:
+      - {tekst: "Nema izlaz na more", tacan: true}
+      - {tekst: "Graniči se sa Gruzijom", tacan: true}
+      - {tekst: "Izlazi na Crno more", tacan: false}
+      - {tekst: "Izlazi na Kaspijsko jezero", tacan: false}
+
+  - tezina: tesko
+    pitanje: "Po čemu je Jermenija poznata u istoriji hrišćanstva?"
+    odgovori:
+      - {tekst: "Prva je proglasila hrišćanstvo državnom religijom", tacan: true}
+      - {tekst: "U njoj je rođen Isus Hrist", tacan: false}
+      - {tekst: "Poslednja je u Evropi primila hrišćanstvo", tacan: false}
+      - {tekst: "U njoj je sedište pape", tacan: false}
+
+bonus:
+  pitanje: "Šta je tačno za Jermeniju?"
+  odgovori:
+    - {tekst: "Najviša planina je Aragac", tacan: true}
+    - {tekst: "Na jugu ima kratku granicu sa Iranom", tacan: true}
+    - {tekst: "Najviša planina je Mont Everest", tacan: false}
+    - {tekst: "Najniža tačka je ispod nivoa mora", tacan: false}

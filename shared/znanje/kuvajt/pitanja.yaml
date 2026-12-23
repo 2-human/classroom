@@ -1,0 +1,34 @@
+# Test-pitanja za: Kuvajt. Vidi shared/znanje/README.md › pitanja.yaml.
+# Prvo pitanje je uvek glavni grad: karta ga u testu pokazuje tek posle odgovora.
+pitanja:
+  - tezina: lako
+    pitanje: "Koji je glavni grad Kuvajta?"
+    odgovori:
+      - {tekst: "Kuvajt", tacan: true}
+      - {tekst: "Bagdad", tacan: false}
+      - {tekst: "Manama", tacan: false}
+      - {tekst: "Doha", tacan: false}
+
+  - tezina: srednje
+    pitanje: "Koje su države kopneni susedi Kuvajta?"
+    odgovori:
+      - {tekst: "Irak", tacan: true}
+      - {tekst: "Saudijska Arabija", tacan: true}
+      - {tekst: "Iran", tacan: false}
+      - {tekst: "Katar", tacan: false}
+
+  - tezina: tesko
+    pitanje: "Šta je tačno za Kuvajt?"
+    odgovori:
+      - {tekst: "Država i glavni grad imaju isto ime", tacan: true}
+      - {tekst: "Leži na vrhu Persijskog zaliva", tacan: true}
+      - {tekst: "Leži na obali Crvenog mora", tacan: false}
+      - {tekst: "Najveći deo zemlje su visoke planine", tacan: false}
+
+bonus:
+  pitanje: "Šta je tačno za Kuvajt?"
+  odgovori:
+    - {tekst: "Najveće ostrvo je Bubijan", tacan: true}
+    - {tekst: "U ratu su zapaljena naftna polja, a gašenje je trajalo mesecima", tacan: true}
+    - {tekst: "Okupirao ga je Oman", tacan: false}
+    - {tekst: "Nema nijedno ostrvo", tacan: false}

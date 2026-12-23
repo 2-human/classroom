@@ -1,0 +1,34 @@
+# Test-pitanja za: Nepal. Vidi shared/znanje/README.md › pitanja.yaml.
+# Prvo pitanje je uvek glavni grad: karta ga u testu pokazuje tek posle odgovora.
+pitanja:
+  - tezina: lako
+    pitanje: "Koji je glavni grad Nepala?"
+    odgovori:
+      - {tekst: "Katmandu", tacan: true}
+      - {tekst: "Timbu", tacan: false}
+      - {tekst: "Nju Delhi", tacan: false}
+      - {tekst: "Islamabad", tacan: false}
+
+  - tezina: srednje
+    pitanje: "Koji se vrh nalazi na granici Nepala i Kine?"
+    odgovori:
+      - {tekst: "Mont Everest", tacan: true}
+      - {tekst: "K2", tacan: false}
+      - {tekst: "Ararat", tacan: false}
+      - {tekst: "Damavand", tacan: false}
+
+  - tezina: tesko
+    pitanje: "Šta je tačno za položaj Nepala?"
+    odgovori:
+      - {tekst: "Nema izlaz na more", tacan: true}
+      - {tekst: "Graniči se samo sa Kinom i Indijom", tacan: true}
+      - {tekst: "Graniči se sa Butanom", tacan: false}
+      - {tekst: "Izlazi na Bengalski zaliv", tacan: false}
+
+bonus:
+  pitanje: "Šta je tačno za Nepal?"
+  odgovori:
+    - {tekst: "Ima osam od deset najviših planina sveta", tacan: true}
+    - {tekst: "Osnivač budizma rođen je u Lumbiniju", tacan: true}
+    - {tekst: "Everest se na nepalskom zove Karakorum", tacan: false}
+    - {tekst: "Nepal nema ravnica", tacan: false}

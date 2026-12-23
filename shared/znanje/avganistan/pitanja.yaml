@@ -1,0 +1,34 @@
+# Test-pitanja za: Avganistan. Vidi shared/znanje/README.md › pitanja.yaml.
+# Prvo pitanje je uvek glavni grad: karta ga u testu pokazuje tek posle odgovora.
+pitanja:
+  - tezina: lako
+    pitanje: "Koji je glavni grad Avganistana?"
+    odgovori:
+      - {tekst: "Kabul", tacan: true}
+      - {tekst: "Islamabad", tacan: false}
+      - {tekst: "Teheran", tacan: false}
+      - {tekst: "Katmandu", tacan: false}
+
+  - tezina: srednje
+    pitanje: "Šta je tačno za položaj Avganistana?"
+    odgovori:
+      - {tekst: "Nema izlaz na more", tacan: true}
+      - {tekst: "Na istoku i jugu se graniči sa Pakistanom", tacan: true}
+      - {tekst: "Izlazi na Arapsko more", tacan: false}
+      - {tekst: "Graniči se sa Turskom", tacan: false}
+
+  - tezina: tesko
+    pitanje: "Koji planinski venac se pruža kroz Avganistan?"
+    odgovori:
+      - {tekst: "Hindukuš", tacan: true}
+      - {tekst: "Alpi", tacan: false}
+      - {tekst: "Zagros", tacan: false}
+      - {tekst: "Kavkaz", tacan: false}
+
+bonus:
+  pitanje: "Sa kojim se državama Avganistan graniči na severu?"
+  odgovori:
+    - {tekst: "Sa Turkmenistanom", tacan: true}
+    - {tekst: "Sa Uzbekistanom", tacan: true}
+    - {tekst: "Sa Tadžikistanom", tacan: true}
+    - {tekst: "Sa Mongolijom", tacan: false}

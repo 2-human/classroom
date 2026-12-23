@@ -1,0 +1,34 @@
+# Test-pitanja za: Katar. Vidi shared/znanje/README.md › pitanja.yaml.
+# Prvo pitanje je uvek glavni grad: karta ga u testu pokazuje tek posle odgovora.
+pitanja:
+  - tezina: lako
+    pitanje: "Koji je glavni grad Katara?"
+    odgovori:
+      - {tekst: "Doha", tacan: true}
+      - {tekst: "Manama", tacan: false}
+      - {tekst: "Abu Dabi", tacan: false}
+      - {tekst: "Kuvajt", tacan: false}
+
+  - tezina: srednje
+    pitanje: "Koja je država jedini kopneni sused Katara?"
+    odgovori:
+      - {tekst: "Saudijska Arabija", tacan: true}
+      - {tekst: "Bahrein", tacan: false}
+      - {tekst: "Oman", tacan: false}
+      - {tekst: "Irak", tacan: false}
+
+  - tezina: tesko
+    pitanje: "Šta je tačno za položaj Katara?"
+    odgovori:
+      - {tekst: "Leži na poluostrvu", tacan: true}
+      - {tekst: "Okružuje ga Persijski zaliv", tacan: true}
+      - {tekst: "Leži na ostrvu", tacan: false}
+      - {tekst: "Izlazi na Crveno more", tacan: false}
+
+bonus:
+  pitanje: "Šta je tačno za Katar?"
+  odgovori:
+    - {tekst: "U glavnom gradu živi više od 80% stanovnika", tacan: true}
+    - {tekst: "Ima jednu od najvećih rezervi prirodnog gasa", tacan: true}
+    - {tekst: "Nafta je otkrivena 1939. godine", tacan: true}
+    - {tekst: "Najbogatiji je šumama", tacan: false}

@@ -1,0 +1,255 @@
+# Spisak država i glavnih gradova je školski spisak pojmova za nemu kartu „Jugozapadna i Južna Azija” (26 država),
+# istim redom. Kina (id 0) nije na spisku: služi samo za uvodni demo.
+title: Jugozapadna i Južna Azija — države i glavni gradovi
+title_short: Jugozapadna i Južna Azija
+locale: sr
+nivo: osnovna
+razred: 7
+randomize_numbers: true
+description: 'Učenik prevlači 26 država Jugozapadne i Južne Azije na nemu kartu; u testu za svaku odgovara na pitanje o glavnom gradu i još dva pitanja.'
+map:
+  extent:
+    lon: [24, 99]
+    lat: [-2, 46]
+  mid_lat_for_aspect: 25.0
+  geo_data: ../../../shared/data/countries.geojson
+  # Atoli Maldiva: u podacima karte su samo dva, i to nevidljivo mala
+  islets: [[73.0, 6.9], [73.0, 5.6], [73.4, 4.2], [72.9, 3.0], [73.3, 1.9], [73.3, 0.6], [73.1, -0.6]]
+style:
+  colors:
+    sea: '#cfe6f2'
+    land: '#f3ecd8'
+    border: '#8a8170'
+    coast: '#5b5446'
+    mountain: '#9c5a2c'
+    river: '#2f7fb5'
+    circle_edge: '#b1271f'
+    circle_fill: '#ffffff'
+ui:
+  header_title: Jugozapadna i Južna Azija — države i glavni gradovi
+  header_subtitle: "U svaki kvadrat na karti upiši <b>broj</b> države sa spiska."
+  header_subtitle_drag: "<b>Prevuci</b> svaku državu sa spiska na njeno mesto na karti: dovoljno je da je spustiš bilo gde unutar njenih granica. Kad pogodiš, država se oboji zeleno. Male države (Bahrein, Katar, Liban, Maldivi) lakše ćeš pogoditi ako <b>uvećaš kartu</b> dugmetom +. Gore biraš <b>mod</b>: u <b>Učenju</b> svaka greška otkriva po jedan hint, a kad pogodiš, na karti se pojavi glavni grad i izlazi opis države. U <b>Testu</b> nema hintova ni opisa: kad državu tačno postaviš, dobijaš tri pitanja, od kojih je prvo uvek <b>glavni grad</b>, a posle njih i bonus pitanje. Kod nekih pitanja ima više tačnih odgovora. U testu se broje greške i za pogrešno mesto i za pogrešan odgovor."
+  list_heading: Spisak država
+  legend_mountains: ▲ braon linije = planine
+  legend_rivers: — plave linije = reke
+  legend_circles: "▢ = mesto države"
+  stat_correct: Mapa
+  stat_answers: Pitanja
+  stat_miss: Greške
+  btn_reset: Počni ispočetka
+  btn_borders_on: 'Granice: uključene'
+  btn_borders_off: 'Granice: isključene'
+  btn_borders_locked_title: Granice se menjaju samo na početku, pre prevlačenja prvog pojma.
+  btn_export_csv: Preuzmi rezultate (CSV)
+  mode_label: Pitanja
+  mode_all: Sve ({n})
+  mode_random: '{n} nasumičnih'
+  toggle_features: Planine i reke
+  toggle_borders: Granice
+  toggle_bw: Crno-belo
+  toggle_drag: Prevuci pojmove
+  resume_indicator: Nastavak prethodne sesije — tvoj progres je sačuvan.
+  zoom_hint: 'Zumiraj: dugmad +/−, točkić miša ili dvoklik · Prevuci za pomeranje'
+  msg_correct: Tačno!
+  msg_wrong: Pogrešno — pokušaj ponovo
+  msg_revealed: Iskorišćeno 10 pokušaja — lokacija je otkrivena.
+  msg_win: '🎉 Bravo! Sve tačno ({total}/{total}) · ukupno grešaka: {miss}'
+  pdf_title_quiz: JUGOZAPADNA I JUŽNA AZIJA — nema karta
+  pdf_title_answer: JUGOZAPADNA I JUŽNA AZIJA — nema karta (REŠENJA)
+  pdf_legend_heading: "Upiši broj države u krug, a pored imena glavni grad:"
+  pdf_legend_symbols: ○ mesto države
+  filter_placeholder: Nađi državu
+  panel_idle: "Prevuci državu na kartu — ovde se prikazuje opis (Učenje) ili pitanja (Test)."
+  res_term: Država
+terms:
+- id: 0
+  name: Kina
+  slug: kina
+  demo: true
+  country: CHN
+  label_at: [88.0, 37.5]
+  capital: {name: Peking, at: [116.4, 39.9], natpis: desno}
+- id: 1
+  name: Turska
+  slug: turska
+  country: TUR
+  label_at: [36.5, 38.6]
+  capital: {name: Ankara, at: [32.86, 39.93], natpis: desno}
+- id: 2
+  name: Kipar
+  slug: kipar
+  country: [CYP, CYN]
+  label_at: [33.2, 35.0]
+  capital: {name: Nikozija, at: [33.37, 35.17], natpis: levo}
+  accept:
+    radius_deg: 0.6
+- id: 3
+  name: Sirija
+  slug: sirija
+  country: SYR
+  label_at: [38.6, 35.1]
+  capital: {name: Damask, at: [36.3, 33.5], natpis: desno}
+- id: 4
+  name: Liban
+  slug: liban
+  country: LBN
+  label_at: [35.9, 33.95]
+  pdf_label_at: [34.0, 33.3]
+  capital: {name: Bejrut, at: [35.5, 33.89], natpis: levo}
+  accept:
+    radius_deg: 0.45
+- id: 5
+  name: Izrael
+  slug: izrael
+  country: ISR
+  label_at: [34.85, 31.0]
+  capital: {name: Jerusalim, at: [35.21, 31.77], natpis: levo}
+  accept:
+    radius_deg: 0.45
+    bbox: [34.9, 31.55, 35.3, 32.0]   # Jerusalim i okolina
+- id: 6
+  name: Jordan
+  slug: jordan
+  country: JOR
+  label_at: [37.0, 31.2]
+  capital: {name: Aman, at: [35.93, 31.95], natpis: desno}
+- id: 7
+  name: Irak
+  slug: irak
+  country: IRQ
+  label_at: [43.3, 33.0]
+  capital: {name: Bagdad, at: [44.39, 33.33], natpis: desno}
+- id: 8
+  name: Iran
+  slug: iran
+  country: IRN
+  label_at: [54.5, 32.3]
+  capital: {name: Teheran, at: [51.42, 35.69], natpis: desno}
+- id: 9
+  name: Saudijska Arabija
+  slug: saudijska-arabija
+  country: SAU
+  label_at: [44.7, 23.8]
+  capital: {name: Rijad, at: [46.71, 24.65], natpis: desno}
+- id: 10
+  name: Jemen
+  slug: jemen
+  country: YEM
+  label_at: [48.6, 15.9]
+  capital: {name: Sana, at: [44.21, 15.35], natpis: desno}
+- id: 11
+  name: Oman
+  slug: oman
+  country: OMN
+  label_at: [57.0, 21.3]
+  capital: {name: Maskat, at: [58.41, 23.6], natpis: desno}
+- id: 12
+  name: Ujedinjeni Arapski Emirati
+  slug: ujedinjeni-arapski-emirati
+  country: ARE
+  label_at: [54.5, 23.6]
+  capital: {name: Abu Dabi, at: [54.37, 24.47], natpis: desno}
+- id: 13
+  name: Katar
+  slug: katar
+  country: QAT
+  label_at: [51.2, 25.3]
+  pdf_label_at: [52.6, 26.4]
+  capital: {name: Doha, at: [51.53, 25.29], natpis: desno}
+  accept:
+    radius_deg: 0.5
+- id: 14
+  name: Bahrein
+  slug: bahrein
+  country: BHR
+  label_at: [50.55, 26.05]
+  pdf_label_at: [50.9, 27.9]
+  capital: {name: Manama, at: [50.58, 26.22], natpis: gore}
+  accept:
+    radius_deg: 0.6
+- id: 15
+  name: Kuvajt
+  slug: kuvajt
+  country: KWT
+  label_at: [47.6, 29.35]
+  capital: {name: Kuvajt, at: [47.98, 29.37], natpis: desno}
+  accept:
+    radius_deg: 0.4
+- id: 16
+  name: Gruzija
+  slug: gruzija
+  country: GEO
+  label_at: [43.5, 42.2]
+  capital: {name: Tbilisi, at: [44.8, 41.72], natpis: desno}
+- id: 17
+  name: Jermenija
+  slug: jermenija
+  country: ARM
+  label_at: [44.9, 40.3]
+  capital: {name: Jerevan, at: [44.51, 40.18], natpis: levo}
+  accept:
+    radius_deg: 0.3
+- id: 18
+  name: Azerbejdžan
+  slug: azerbejdzan
+  country: AZE
+  label_at: [47.6, 40.4]
+  capital: {name: Baku, at: [49.87, 40.41], natpis: desno}
+- id: 19
+  name: Avganistan
+  slug: avganistan
+  country: AFG
+  label_at: [66.0, 33.8]
+  capital: {name: Kabul, at: [69.17, 34.53], natpis: desno}
+- id: 20
+  name: Pakistan
+  slug: pakistan
+  country: PAK
+  label_at: [68.3, 29.0]
+  capital: {name: Islamabad, at: [73.05, 33.69], natpis: dole}
+- id: 21
+  name: Indija
+  slug: indija
+  country: IND
+  label_at: [79.0, 21.8]
+  capital: {name: Nju Delhi, at: [77.21, 28.61], natpis: dole}
+- id: 22
+  name: Nepal
+  slug: nepal
+  country: NPL
+  label_at: [83.5, 28.5]
+  capital: {name: Katmandu, at: [85.32, 27.72], natpis: dole}
+  accept:
+    radius_deg: 0.3
+- id: 23
+  name: Butan
+  slug: butan
+  country: BTN
+  label_at: [90.4, 27.45]
+  capital: {name: Timbu, at: [89.64, 27.47], natpis: gore}
+  accept:
+    radius_deg: 0.5
+- id: 24
+  name: Bangladeš
+  slug: banglades
+  country: BGD
+  label_at: [89.8, 24.0]
+  capital: {name: Daka, at: [90.41, 23.81], natpis: desno}
+  accept:
+    radius_deg: 0.3
+- id: 25
+  name: Šri Lanka
+  slug: sri-lanka
+  country: LKA
+  label_at: [80.7, 7.6]
+  capital: {name: Kolombo, at: [79.86, 6.93], natpis: levo}
+  accept:
+    radius_deg: 0.5
+- id: 26
+  name: Maldivi
+  slug: maldivi
+  country: MDV
+  label_at: [73.3, 3.4]
+  capital: {name: Male, at: [73.51, 4.18], natpis: desno}
+  accept:
+    bbox: [71.0, -1.5, 75.5, 7.8]

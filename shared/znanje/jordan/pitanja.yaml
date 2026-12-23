@@ -1,0 +1,34 @@
+# Test-pitanja za: Jordan. Vidi shared/znanje/README.md › pitanja.yaml.
+# Prvo pitanje je uvek glavni grad: karta ga u testu pokazuje tek posle odgovora.
+pitanja:
+  - tezina: lako
+    pitanje: "Koji je glavni grad Jordana?"
+    odgovori:
+      - {tekst: "Aman", tacan: true}
+      - {tekst: "Bagdad", tacan: false}
+      - {tekst: "Rijad", tacan: false}
+      - {tekst: "Jerusalim", tacan: false}
+
+  - tezina: srednje
+    pitanje: "Sa kojim se državama graniči Jordan?"
+    odgovori:
+      - {tekst: "Sa Irakom", tacan: true}
+      - {tekst: "Sa Saudijskom Arabijom", tacan: true}
+      - {tekst: "Sa Sirijom", tacan: true}
+      - {tekst: "Sa Turskom", tacan: false}
+
+  - tezina: tesko
+    pitanje: "Kako Jordan izlazi na more?"
+    odgovori:
+      - {tekst: "Preko kratke obale Akapskog zaliva na jugu", tacan: true}
+      - {tekst: "Preko duge obale Sredozemnog mora", tacan: false}
+      - {tekst: "Preko Persijskog zaliva", tacan: false}
+      - {tekst: "Nema nikakav izlaz na more", tacan: false}
+
+bonus:
+  pitanje: "Šta je tačno za Jordan?"
+  odgovori:
+    - {tekst: "Najniža tačka je obala Mrtvog mora", tacan: true}
+    - {tekst: "Reka Jarmuk čini deo granice sa Sirijom", tacan: true}
+    - {tekst: "Najviši vrh prelazi 4.000 m", tacan: false}
+    - {tekst: "Uređen je kao carevina", tacan: false}

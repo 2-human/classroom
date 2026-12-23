@@ -1,0 +1,34 @@
+# Test-pitanja za: Indija. Vidi shared/znanje/README.md › pitanja.yaml.
+# Prvo pitanje je uvek glavni grad: karta ga u testu pokazuje tek posle odgovora.
+pitanja:
+  - tezina: lako
+    pitanje: "Koji je glavni grad Indije?"
+    odgovori:
+      - {tekst: "Nju Delhi", tacan: true}
+      - {tekst: "Mumbaj", tacan: false}
+      - {tekst: "Daka", tacan: false}
+      - {tekst: "Kolombo", tacan: false}
+
+  - tezina: srednje
+    pitanje: "Koje su religije nastale u Indiji?"
+    odgovori:
+      - {tekst: "Hinduizam", tacan: true}
+      - {tekst: "Budizam", tacan: true}
+      - {tekst: "Islam", tacan: false}
+      - {tekst: "Hrišćanstvo", tacan: false}
+
+  - tezina: tesko
+    pitanje: "Šta je tačno za reljef i reke Indije?"
+    odgovori:
+      - {tekst: "Na severu su Himalaji", tacan: true}
+      - {tekst: "Gang protiče kroz nizije na severu zemlje", tacan: true}
+      - {tekst: "Na jugu je visoravan Dekan", tacan: true}
+      - {tekst: "Tigar i Eufrat teku kroz Indiju", tacan: false}
+
+bonus:
+  pitanje: "Šta je tačno za Indiju?"
+  odgovori:
+    - {tekst: "Mumbaj je finansijski centar zemlje", tacan: true}
+    - {tekst: "Pripadaju joj ostrva Andamani i Nikobari", tacan: true}
+    - {tekst: "U Agri je Tadž Mahal", tacan: true}
+    - {tekst: "Na istoku se graniči sa Iranom", tacan: false}

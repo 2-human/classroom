@@ -1,0 +1,34 @@
+# Test-pitanja za: Izrael. Vidi shared/znanje/README.md › pitanja.yaml.
+# Prvo pitanje je uvek glavni grad: karta ga u testu pokazuje tek posle odgovora.
+pitanja:
+  - tezina: lako
+    pitanje: "Koji je glavni grad Izraela?"
+    odgovori:
+      - {tekst: "Jerusalim", tacan: true}
+      - {tekst: "Aman", tacan: false}
+      - {tekst: "Bejrut", tacan: false}
+      - {tekst: "Damask", tacan: false}
+
+  - tezina: srednje
+    pitanje: "Na koja mora izlazi Izrael?"
+    odgovori:
+      - {tekst: "Na Sredozemno more", tacan: true}
+      - {tekst: "Na Crveno more", tacan: true}
+      - {tekst: "Na Crno more", tacan: false}
+      - {tekst: "Na Arapsko more", tacan: false}
+
+  - tezina: tesko
+    pitanje: "Šta je tačno za Mrtvo more?"
+    odgovori:
+      - {tekst: "To je veoma slano jezero", tacan: true}
+      - {tekst: "Leži između Izraela i Jordana", tacan: true}
+      - {tekst: "To je zaliv Sredozemnog mora", tacan: false}
+      - {tekst: "To je najviše jezero na svetu", tacan: false}
+
+bonus:
+  pitanje: "Šta je tačno za Izrael?"
+  odgovori:
+    - {tekst: "Na jugu je pustinja Negev", tacan: true}
+    - {tekst: "Mnoge države ne priznaju Jerusalim kao glavni grad", tacan: true}
+    - {tekst: "Na jugozapadu se graniči sa Egiptom", tacan: true}
+    - {tekst: "Graniči se sa Iranom", tacan: false}

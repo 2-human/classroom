@@ -1,0 +1,34 @@
+# Test-pitanja za: Sirija. Vidi shared/znanje/README.md › pitanja.yaml.
+# Prvo pitanje je uvek glavni grad: karta ga u testu pokazuje tek posle odgovora.
+pitanja:
+  - tezina: lako
+    pitanje: "Koji je glavni grad Sirije?"
+    odgovori:
+      - {tekst: "Damask", tacan: true}
+      - {tekst: "Bejrut", tacan: false}
+      - {tekst: "Aman", tacan: false}
+      - {tekst: "Bagdad", tacan: false}
+
+  - tezina: srednje
+    pitanje: "Sa kojim se državama graniči Sirija?"
+    odgovori:
+      - {tekst: "Sa Turskom", tacan: true}
+      - {tekst: "Sa Irakom", tacan: true}
+      - {tekst: "Sa Libanom", tacan: true}
+      - {tekst: "Sa Iranom", tacan: false}
+
+  - tezina: tesko
+    pitanje: "Koja je najvažnija reka u Siriji?"
+    odgovori:
+      - {tekst: "Eufrat", tacan: true}
+      - {tekst: "Nil", tacan: false}
+      - {tekst: "Ind", tacan: false}
+      - {tekst: "Gang", tacan: false}
+
+bonus:
+  pitanje: "Šta je tačno za Siriju?"
+  odgovori:
+    - {tekst: "Na zapadu izlazi na Sredozemno more", tacan: true}
+    - {tekst: "Najviša planina je Hermon", tacan: true}
+    - {tekst: "Najviša planina je Ararat", tacan: false}
+    - {tekst: "Službeni jezik je turski", tacan: false}

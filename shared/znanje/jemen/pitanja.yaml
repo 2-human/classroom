@@ -1,0 +1,34 @@
+# Test-pitanja za: Jemen. Vidi shared/znanje/README.md › pitanja.yaml.
+# Prvo pitanje je uvek glavni grad: karta ga u testu pokazuje tek posle odgovora.
+pitanja:
+  - tezina: lako
+    pitanje: "Koji je glavni grad Jemena?"
+    odgovori:
+      - {tekst: "Sana", tacan: true}
+      - {tekst: "Maskat", tacan: false}
+      - {tekst: "Rijad", tacan: false}
+      - {tekst: "Manama", tacan: false}
+
+  - tezina: srednje
+    pitanje: "Koje su države kopneni susedi Jemena?"
+    odgovori:
+      - {tekst: "Saudijska Arabija", tacan: true}
+      - {tekst: "Oman", tacan: true}
+      - {tekst: "Katar", tacan: false}
+      - {tekst: "Irak", tacan: false}
+
+  - tezina: tesko
+    pitanje: "Koji moreuz se nalazi kod Jemena?"
+    odgovori:
+      - {tekst: "Bab el Mandeb", tacan: true}
+      - {tekst: "Bosfor", tacan: false}
+      - {tekst: "Ormuski moreuz", tacan: false}
+      - {tekst: "Gibraltarski moreuz", tacan: false}
+
+bonus:
+  pitanje: "Šta je tačno za Jemen?"
+  odgovori:
+    - {tekst: "Pripada mu ostrvo Sokotra", tacan: true}
+    - {tekst: "Vlada je zbog rata privremeno u Adenu", tacan: true}
+    - {tekst: "Leži na severu Arabijskog poluostrva", tacan: false}
+    - {tekst: "Najveća je država na poluostrvu", tacan: false}

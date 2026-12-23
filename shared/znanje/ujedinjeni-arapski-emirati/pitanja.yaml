@@ -1,0 +1,34 @@
+# Test-pitanja za: Ujedinjeni Arapski Emirati. Vidi shared/znanje/README.md › pitanja.yaml.
+# Prvo pitanje je uvek glavni grad: karta ga u testu pokazuje tek posle odgovora.
+pitanja:
+  - tezina: lako
+    pitanje: "Koji je glavni grad Ujedinjenih Arapskih Emirata?"
+    odgovori:
+      - {tekst: "Abu Dabi", tacan: true}
+      - {tekst: "Dubai", tacan: false}
+      - {tekst: "Doha", tacan: false}
+      - {tekst: "Maskat", tacan: false}
+
+  - tezina: srednje
+    pitanje: "Od koliko emirata se sastoje Ujedinjeni Arapski Emirati?"
+    odgovori:
+      - {tekst: "Od sedam", tacan: true}
+      - {tekst: "Od tri", tacan: false}
+      - {tekst: "Od pet", tacan: false}
+      - {tekst: "Od dvanaest", tacan: false}
+
+  - tezina: tesko
+    pitanje: "Šta je tačno za Ujedinjene Arapske Emirate?"
+    odgovori:
+      - {tekst: "Dubai je najnaseljeniji grad", tacan: true}
+      - {tekst: "Leže na obali Persijskog zaliva", tacan: true}
+      - {tekst: "Dubai je glavni grad", tacan: false}
+      - {tekst: "Leže na obali Crvenog mora", tacan: false}
+
+bonus:
+  pitanje: "Šta je tačno za privredu i položaj Emirata?"
+  odgovori:
+    - {tekst: "Imaju velike rezerve nafte i gasa", tacan: true}
+    - {tekst: "Sve više zarađuju od turizma", tacan: true}
+    - {tekst: "Graniče se sa Omanom i Saudijskom Arabijom", tacan: true}
+    - {tekst: "Kopnom se graniče sa Iranom", tacan: false}

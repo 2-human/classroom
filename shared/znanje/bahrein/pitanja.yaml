@@ -1,0 +1,34 @@
+# Test-pitanja za: Bahrein. Vidi shared/znanje/README.md › pitanja.yaml.
+# Prvo pitanje je uvek glavni grad: karta ga u testu pokazuje tek posle odgovora.
+pitanja:
+  - tezina: lako
+    pitanje: "Koji je glavni grad Bahreina?"
+    odgovori:
+      - {tekst: "Manama", tacan: true}
+      - {tekst: "Doha", tacan: false}
+      - {tekst: "Kuvajt", tacan: false}
+      - {tekst: "Male", tacan: false}
+
+  - tezina: srednje
+    pitanje: "Gde se nalazi Bahrein?"
+    odgovori:
+      - {tekst: "Na ostrvima u Persijskom zalivu", tacan: true}
+      - {tekst: "Na poluostrvu u Crvenom moru", tacan: false}
+      - {tekst: "U Sredozemnom moru", tacan: false}
+      - {tekst: "U unutrašnjosti Arabijskog poluostrva", tacan: false}
+
+  - tezina: tesko
+    pitanje: "Sa kojom je državom Bahrein povezan mostom?"
+    odgovori:
+      - {tekst: "Sa Saudijskom Arabijom", tacan: true}
+      - {tekst: "Sa Iranom", tacan: false}
+      - {tekst: "Sa Kuvajtom", tacan: false}
+      - {tekst: "Sa Omanom", tacan: false}
+
+bonus:
+  pitanje: "Šta je tačno za Bahrein?"
+  odgovori:
+    - {tekst: "Uređen je kao kraljevina", tacan: true}
+    - {tekst: "U prošlosti su ostrvom vladali i Portugalci", tacan: true}
+    - {tekst: "Veći je od Katara", tacan: false}
+    - {tekst: "Nikada nije bio pod stranom vlašću", tacan: false}

@@ -1,0 +1,34 @@
+# Test-pitanja za: Kipar. Vidi shared/znanje/README.md › pitanja.yaml.
+# Prvo pitanje je uvek glavni grad: karta ga u testu pokazuje tek posle odgovora.
+pitanja:
+  - tezina: lako
+    pitanje: "Koji je glavni grad Kipra?"
+    odgovori:
+      - {tekst: "Nikozija", tacan: true}
+      - {tekst: "Bejrut", tacan: false}
+      - {tekst: "Atina", tacan: false}
+      - {tekst: "Manama", tacan: false}
+
+  - tezina: srednje
+    pitanje: "U kom moru leži Kipar?"
+    odgovori:
+      - {tekst: "U Sredozemnom moru", tacan: true}
+      - {tekst: "U Crnom moru", tacan: false}
+      - {tekst: "U Crvenom moru", tacan: false}
+      - {tekst: "U Arapskom moru", tacan: false}
+
+  - tezina: tesko
+    pitanje: "Šta je tačno za ostrvo Kipar?"
+    odgovori:
+      - {tekst: "Treće je po veličini u Sredozemnom moru", tacan: true}
+      - {tekst: "Leži južno od Turske", tacan: true}
+      - {tekst: "Najveće je ostrvo Sredozemnog mora", tacan: false}
+      - {tekst: "Leži u Persijskom zalivu", tacan: false}
+
+bonus:
+  pitanje: "Šta je tačno za Kipar?"
+  odgovori:
+    - {tekst: "Valuta je evro", tacan: true}
+    - {tekst: "Ostrvo je politički podeljeno", tacan: true}
+    - {tekst: "Od Kipra su veća ostrva Sicilija i Sardinija", tacan: true}
+    - {tekst: "Ceo Kipar je deo Turske", tacan: false}

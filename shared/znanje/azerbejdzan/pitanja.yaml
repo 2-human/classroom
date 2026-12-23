@@ -1,0 +1,34 @@
+# Test-pitanja za: Azerbejdžan. Vidi shared/znanje/README.md › pitanja.yaml.
+# Prvo pitanje je uvek glavni grad: karta ga u testu pokazuje tek posle odgovora.
+pitanja:
+  - tezina: lako
+    pitanje: "Koji je glavni grad Azerbejdžana?"
+    odgovori:
+      - {tekst: "Baku", tacan: true}
+      - {tekst: "Tbilisi", tacan: false}
+      - {tekst: "Jerevan", tacan: false}
+      - {tekst: "Kabul", tacan: false}
+
+  - tezina: srednje
+    pitanje: "Na koju vodu izlazi Azerbejdžan?"
+    odgovori:
+      - {tekst: "Na Kaspijsko jezero", tacan: true}
+      - {tekst: "Na Crno more", tacan: false}
+      - {tekst: "Na Persijski zaliv", tacan: false}
+      - {tekst: "Na Sredozemno more", tacan: false}
+
+  - tezina: tesko
+    pitanje: "Kako se zove deo Azerbejdžana odvojen od ostatka zemlje?"
+    odgovori:
+      - {tekst: "Nahčivan", tacan: true}
+      - {tekst: "Musandam", tacan: false}
+      - {tekst: "Istočna Trakija", tacan: false}
+      - {tekst: "Kašmir", tacan: false}
+
+bonus:
+  pitanje: "Šta je tačno za Azerbejdžan?"
+  odgovori:
+    - {tekst: "Najniža tačka je ispod nivoa mora", tacan: true}
+    - {tekst: "Na jugu se graniči sa Iranom", tacan: true}
+    - {tekst: "Do 1991. bio je u sastavu Sovjetskog Saveza", tacan: true}
+    - {tekst: "Manji je od Jermenije", tacan: false}

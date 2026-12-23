@@ -1,0 +1,34 @@
+# Test-pitanja za: Iran. Vidi shared/znanje/README.md › pitanja.yaml.
+# Prvo pitanje je uvek glavni grad: karta ga u testu pokazuje tek posle odgovora.
+pitanja:
+  - tezina: lako
+    pitanje: "Koji je glavni grad Irana?"
+    odgovori:
+      - {tekst: "Teheran", tacan: true}
+      - {tekst: "Bagdad", tacan: false}
+      - {tekst: "Baku", tacan: false}
+      - {tekst: "Kabul", tacan: false}
+
+  - tezina: srednje
+    pitanje: "Na koje vode izlazi Iran?"
+    odgovori:
+      - {tekst: "Na Kaspijsko jezero", tacan: true}
+      - {tekst: "Na Persijski zaliv", tacan: true}
+      - {tekst: "Na Omanski zaliv", tacan: true}
+      - {tekst: "Na Crveno more", tacan: false}
+
+  - tezina: tesko
+    pitanje: "Šta je tačno za reljef Irana?"
+    odgovori:
+      - {tekst: "Veći deo zauzima Iranska visoravan", tacan: true}
+      - {tekst: "Zagros i Elburs su planine u Iranu", tacan: true}
+      - {tekst: "Najveći deo je nizija uz Gang", tacan: false}
+      - {tekst: "Himalaji prolaze kroz Iran", tacan: false}
+
+bonus:
+  pitanje: "Šta je tačno za Iran?"
+  odgovori:
+    - {tekst: "Ranije se zvao Persija", tacan: true}
+    - {tekst: "Službeni jezik je persijski", tacan: true}
+    - {tekst: "Službeni jezik je arapski", tacan: false}
+    - {tekst: "Manji je po površini od Iraka", tacan: false}

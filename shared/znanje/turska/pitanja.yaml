@@ -1,0 +1,34 @@
+# Test-pitanja za: Turska. Vidi shared/znanje/README.md › pitanja.yaml.
+# Prvo pitanje je uvek glavni grad: karta ga u testu pokazuje tek posle odgovora.
+pitanja:
+  - tezina: lako
+    pitanje: "Koji je glavni grad Turske?"
+    odgovori:
+      - {tekst: "Ankara", tacan: true}
+      - {tekst: "Istanbul", tacan: false}
+      - {tekst: "Damask", tacan: false}
+      - {tekst: "Teheran", tacan: false}
+
+  - tezina: srednje
+    pitanje: "Na koja mora izlazi Turska?"
+    odgovori:
+      - {tekst: "Crno more", tacan: true}
+      - {tekst: "Egejsko more", tacan: true}
+      - {tekst: "Sredozemno more", tacan: true}
+      - {tekst: "Crveno more", tacan: false}
+
+  - tezina: tesko
+    pitanje: "Šta je tačno za položaj Turske?"
+    odgovori:
+      - {tekst: "Leži i u Evropi i u Aziji", tacan: true}
+      - {tekst: "Moreuzi Bosfor i Dardaneli su na njenoj teritoriji", tacan: true}
+      - {tekst: "Nema izlaz na more", tacan: false}
+      - {tekst: "Graniči se sa Saudijskom Arabijom", tacan: false}
+
+bonus:
+  pitanje: "Šta je tačno za Tursku?"
+  odgovori:
+    - {tekst: "Njen najveći grad nije i glavni grad", tacan: true}
+    - {tekst: "Na zapadu se graniči sa Grčkom i Bugarskom", tacan: true}
+    - {tekst: "Valuta je evro", tacan: false}
+    - {tekst: "Službeni jezik je arapski", tacan: false}
