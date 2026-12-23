@@ -65,7 +65,30 @@ def load_spec(path):
         for t in spec["terms"]
         if t.get("geometry", {}).get("type") == "river"
     ]
+    _resolve_countries(spec)
     return spec
+
+
+def _resolve_countries(spec):
+    """Terms with `country: ISO` (or a list of ADM0_A3 codes drawn as one country) get their outline
+    from the GeoJSON: `_rings` for drawing, and `accept.polygons` so a drop anywhere inside the
+    borders is right (on top of any other `accept` criterion, e.g. a radius for tiny countries)."""
+    terms = [t for t in spec["terms"] if t.get("country")]
+    if not terms:
+        return
+    outlines = {}
+    for f in load_geojson(spec["map"]["_geo_data_resolved"])["features"]:
+        g = f["geometry"]
+        polys = [g["coordinates"]] if g["type"] == "Polygon" else g["coordinates"]
+        outlines.setdefault(f["properties"]["ADM0_A3"], []).extend(p[0] for p in polys)
+    for t in terms:
+        codes = t["country"] if isinstance(t["country"], list) else [t["country"]]
+        missing = [c for c in codes if c not in outlines]
+        if missing:
+            raise SystemExit(f"{t['name']}: no country {missing} in the map data")
+        t["_rings"] = [ring for c in codes for ring in outlines[c]]
+        t["accept"] = {**(t.get("accept") or {}),
+                       "polygons": [[[round(x, 2), round(y, 2)] for x, y in ring] for ring in t["_rings"]]}
 
 
 def _default_style():
@@ -259,7 +282,7 @@ __SHELL_CSS__
  .link-btn{border:none;background:transparent;color:#6b6456;text-decoration:underline;cursor:pointer;padding:0;font:inherit;font-size:12.5px}
  .link-btn:hover{background:transparent;color:#b1271f}
  .cell:has(.ans.correct){cursor:pointer}
- /* Demo term (Srbija): gray legend item + small-caps badge; click runs the demo */
+ /* Demo term: gray legend item + small-caps badge; click runs the demo */
  ol.terms li.demo-item{color:#777;font-style:italic}
  ol.terms li.demo-item b{color:#9a9a9a}
  .demo-badge{font-variant:small-caps;font-style:normal;font-size:10px;letter-spacing:.05em;color:#fff;background:#9a9a9a;border-radius:6px;padding:0 6px;margin-left:5px}
@@ -344,6 +367,16 @@ __SHELL_CSS__
     revealed (drawn) only when that term is correctly placed. Borders never show. */
  svg .feat-mtn, svg .feat-mtn-mark, svg .feat-riv { display: none }
  svg .feat-mtn.revealed, svg .feat-mtn-mark.revealed, svg .feat-riv.revealed { display: inline }
+ /* Countries: the outline fills in when the country is placed. The capital (dot + name) appears with
+    it; in the test only after the question about the capital (the first one) has been answered. */
+ svg .feat-country, svg .feat-capital { display: none; pointer-events: none }
+ svg .feat-country { fill: #d8ecd2; stroke: #1f7a3a; stroke-width: 1 }
+ svg .feat-country.revealed, svg .feat-capital.revealed { display: inline }
+ body.test-mode svg .feat-capital:not(.known) { display: none }
+ svg .feat-capital circle { fill: #b1271f; stroke: #fff; stroke-width: .8 }
+ svg .feat-capital text { font: 700 11px system-ui,Segoe UI,Roboto,Arial,sans-serif; fill: #3a3528; stroke: #fff; stroke-width: 2.6; paint-order: stroke }
+ body.bw svg .feat-country { fill: #ddd; stroke: #000 } body.bw svg .feat-capital circle { fill: #000 }
+ svg .islet { fill: var(--land); stroke: var(--bord); stroke-width: .8 }
  svg .border-path { display: none }
  /* Country borders: shown by default; toggled (only before the first term) via #bordersBtn. */
  body.show-borders svg .border-path { display: inline }
@@ -535,7 +568,7 @@ __SHELL_CSS__
   <input class="app-filter" id="app-filter" type="search" placeholder="__FILTER_PH__" aria-label="__FILTER_PH__">
   <div class="sec">__LIST_HEADING__ <span class="cnt" id="navCount"></span></div>
   <ol class="terms">__LEG__</ol>
-  <p class="keyline"><span class="m">__LEG_MOUNTAINS__</span><br><span class="r">__LEG_RIVERS__</span><br>__LEG_CIRCLES__</p>
+  <p class="keyline">__KEYLINE__</p>
  </nav>
  <main class="app-main mapcol">
   <nav class="mtabs" id="mainTabs" aria-label="__TAB_MAP__ / __TAB_RESULTS__">
@@ -555,6 +588,7 @@ __SHELL_CSS__
     <svg viewBox="0 0 __W__ __H__" xmlns="http://www.w3.org/2000/svg">
      <path d="__LAND_PATH__" fill="var(--land)" stroke="none"/>
      <path class="border-path" d="__STROKE__" fill="none" stroke="var(--bord)" stroke-width="0.6"/>
+     __COUNTRIES__
      __RIV__
      __MTN__
      __MARKS__
@@ -629,9 +663,10 @@ const panelBody = document.getElementById('panelBody');
 const panelFoot = document.getElementById('panelFoot');
 const panelClose = document.getElementById('panelClose');
 
-// Demo terms (Srbija) are excluded from scoring, visibility and numbering.
+// Demo terms are excluded from scoring, visibility and numbering.
 const QUIZ_TERMS = ALL_TERMS.filter(t => !t.demo);
 const DEMO_TERM = ALL_TERMS.find(t => t.demo) || null;
+const DEMO_NAME = DEMO_TERM ? esc(DEMO_TERM.name) : '';
 
 let currentMode = 'all';
 let visibleIds = QUIZ_TERMS.map(t => t.id);
@@ -718,7 +753,7 @@ function applyVisibility(ids) {
   cTotal.textContent = ids.length;
 }
 
-// During the demo, the demo term (Srbija) is counted too, so the counters
+// During the demo, the demo term is counted too, so the counters
 // visibly react to its placements/answers; otherwise it is excluded.
 function countedIds() {
   if (DEMO_TERM && document.body.classList.contains('demo-running')) {
@@ -728,7 +763,7 @@ function countedIds() {
 }
 
 function recountCorrectMiss() {
-  const ids = countedIds();   // includes the demo term during the demo (→ 43), else 42
+  const ids = countedIds();   // includes the demo term during the demo (+1)
   let correct = 0, miss = 0;
   for (const id of ids) {
     const inp = inputsById.get(id);
@@ -1089,6 +1124,8 @@ function legendMarksHTML(canonId) {
   return h;
 }
 function updateLegendMarks(canonId) {
+  const cap = document.querySelector('svg .feat-capital[data-term="' + canonId + '"]');
+  if (cap) { const p = getQP(canonId); cap.classList.toggle('known', !p.solved.length || !!(p.solved[0] || p.wrong[0])); }
   const li = legendItems.get(canonId);
   if (!li) return;
   let span = li.querySelector('.qmarks');
@@ -1515,6 +1552,7 @@ function isDropAcceptable(term, lon, lat) {
   const acc = term.accept;
   if (acc) {
     if (acc.polygon && pointInPolygon(lon, lat, acc.polygon)) return true;
+    if (acc.polygons && acc.polygons.some(p => pointInPolygon(lon, lat, p))) return true;
     if (acc.bbox) {
       const [lon0, lat0, lon1, lat1] = acc.bbox;
       if (lon >= lon0 && lon <= lon1 && lat >= lat0 && lat <= lat1) return true;
@@ -1620,7 +1658,7 @@ legendList.addEventListener('pointerdown', e => {
   if (!document.body.classList.contains('drag-mode')) return;
   const li = e.target.closest('li');
   if (!li || li.classList.contains('placed')) return;
-  if (li.dataset.demo) { e.preventDefault(); startDemo(); return; }  // Srbija → run demo
+  if (li.dataset.demo) { e.preventDefault(); startDemo(); return; }  // demo term → run demo
   e.preventDefault();
   const canonId = parseInt(li.dataset.id, 10);
   dragSourceCanonId = canonId;
@@ -1792,7 +1830,7 @@ function endPtr(e) {
 wrap.addEventListener('pointerup', endPtr);
 wrap.addEventListener('pointercancel', endPtr);
 
-// --- guided demo (Srbija) ---
+// --- guided demo ---
 let demoDone = false;
 let demoCursorEl = null, demoBubbleEl = null, demoStepIndex = 0;
 
@@ -1817,9 +1855,9 @@ function demoCursorToEl(el) {
   demoCursorToClient(r.left + r.width / 2, r.top + r.height / 2);
 }
 
-// --- demo actions (operate on the Srbija term, id 0) ---
+// --- demo actions (operate on the demo term, id 0) ---
 function demoDropWrongAt(bx, by) {
-  // The Srbija marker (number 0) lands at this wrong map spot.
+  // The demo marker (number 0) lands at this wrong map spot.
   const [cx, cy] = baseToClient(bx, by);
   demoCursorToClient(cx, cy);
   applyDrop(DEMO_TERM.id, false, bx, by);
@@ -1833,7 +1871,7 @@ function demoDropCorrect() {
 }
 function demoEnterTest() { setTestMode(true, {}); }
 function demoEnsureQuiz() {
-  // Make sure the test-mode quiz panel for Srbija is open before answering.
+  // Make sure the test-mode quiz panel for the demo term is open before answering.
   if (!panelBody.querySelector('.quiz')) showPanelFor(DEMO_TERM.id);
 }
 function demoAnswerQuestion(qi, correct) {
@@ -1879,11 +1917,11 @@ function demoZoomDemo() {
 const DEMO_STEPS = [
   // --- podešavanja pre početka ---
   { l: 'Granice', t: 'Pre početka možeš <b>uključiti/isključiti državne granice</b> ovim dugmetom. To je moguće samo na startu — čim postaviš prvi pojam, opcija se zaključava.', a: demoFlashBorders, at: 'borders' },
-  { l: 'Broj pitanja', t: 'Ovde biraš obim vežbe: <b>svih 42</b> pojma, ili <b>nasumično 20 / 10 / 5</b>.', a: null, at: 'modesel' },
+  { l: 'Broj pitanja', t: 'Ovde biraš obim vežbe: <b>sve pojmove</b> (' + QUIZ_TERMS.length + '), ili <b>nasumično 20 / 10 / 5</b>.', a: null, at: 'modesel' },
   { l: 'Zumiranje', t: 'Mapu zumiraš dugmadima <b>+ / −</b>, a <b>⟳</b> vraća prikaz. Mapa može i da se prevlači.', a: demoZoomDemo, at: 'zoom' },
   { l: 'Ceo ekran', t: 'Dugme <b>⛶</b> otvara mapu preko celog ekrana; istim dugmetom se vraćaš nazad.', a: null, at: 'full' },
   // --- mod Učenje ---
-  { l: 'Učenje', t: 'Prevlačim pojam <b>Srbija</b> na pogrešno mesto — broj <b>0</b> pada tu (crveno). Greška se broji i otvara prvi <b>hint</b>.', a: () => demoDropWrongAt(MW * 0.20, MH * 0.28), at: 'map' },
+  { l: 'Učenje', t: 'Prevlačim pojam <b>' + DEMO_NAME + '</b> na pogrešno mesto — broj <b>0</b> pada tu (crveno). Greška se broji i otvara prvi <b>hint</b>.', a: () => demoDropWrongAt(MW * 0.20, MH * 0.28), at: 'map' },
   { l: 'Hintovi', t: 'Spuštam <b>0</b> na drugo pogrešno mesto — otkriva se sledeći, konkretniji hint. (Posle 10 pokušaja mesto se samo otkriva.)', a: () => demoDropWrongAt(MW * 0.31, MH * 0.56), at: 'map' },
   { l: 'Tačno', t: 'Sad <b>0</b> ide na tačno mesto — iscrta se baš taj pojam, a u panelu se prikaže <b>pun opis</b>. Dugme <b>Opis</b> ga kasnije ponovo otvara.', a: demoDropCorrect, at: 'desc' },
   { l: 'Test mod', t: 'Prelazim u <b>Test</b> mod. Ovde nema hintova ni opisa — posle tačnog lociranja dobijaš pitanja.', a: demoEnterTest, at: 'mode' },
@@ -1897,7 +1935,7 @@ const DEMO_STEPS = [
   // --- alati posle kviza ---
   { l: 'Rezultati', t: 'U testu kartica <b>Rezultati</b> pokazuje, za svaki pojam, lociranje, greške i odgovore na pitanja. Po završetku tu je i dugme <b>Preuzmi rezultate (CSV)</b>.', a: null, at: 'analysis' },
   { l: 'Ispočetka', t: 'U meniju <b>⋯</b> je <b>Počni ispočetka</b> — briše sve i kreće iz početka.', a: null, at: 'reset' },
-  { l: 'Kraj', t: 'To je ceo tok — podešavanja, učenje, test, bonus i analiza. Srbija sada nestaje sa spiska. Srećno!', a: null, at: 'mode' },
+  { l: 'Kraj', t: 'To je ceo tok — podešavanja, učenje, test, bonus i analiza. ' + DEMO_NAME + ' sada nestaje sa spiska. Srećno!', a: null, at: 'mode' },
 ];
 
 function demoPositionBubble(at) {
@@ -1950,7 +1988,7 @@ function renderDemoStep(i) {
   };
 }
 
-function demoResetSrbija() {
+function demoResetTerm() {
   const inp = inputsById.get(DEMO_TERM.id);
   if (!inp) return;
   const cell = inp.parentElement;
@@ -1969,9 +2007,9 @@ function demoResetSrbija() {
 function startDemo() {
   if (demoDone || document.body.classList.contains('demo-running')) return;
   document.body.classList.add('demo-running');
-  // make sure we start clean, in learn mode, with Srbija unplaced
+  // make sure we start clean, in learn mode, with the demo term unplaced
   if (isTestMode()) setTestMode(false, {});
-  demoResetSrbija();
+  demoResetTerm();
   apply();
   recountCorrectMiss();
   demoCursorEl = document.createElement('div');
@@ -1992,7 +2030,7 @@ function endDemo() {
   if (demoBubbleEl) { demoBubbleEl.remove(); demoBubbleEl = null; }
   document.body.classList.remove('demo-running');
   demoDone = true;
-  // reset board to a clean learn-mode quiz, then permanently hide Srbija
+  // reset board to a clean learn-mode quiz, then permanently hide the demo term
   if (isTestMode()) setTestMode(false, {}); else { applyAnswers({}); recountCorrectMiss(); apply(); }
   bordersOn = true; bordersLocked = false; updateBordersUI();   // back to default after the demo
   closePanel();
@@ -2757,6 +2795,24 @@ def render_html(spec, output_path, map_width_px=1160.0):
         for tid, p in spec["_rivers"]
     )
 
+    # Tiny islands the country outlines leave out or draw too small to notice
+    country_svg = "".join('<circle class="islet" cx="%.1f" cy="%.1f" r="2"/>' % px(*pt)
+                          for pt in spec["map"].get("islets", []))
+    for t in spec["terms"]:
+        if not t.get("_rings"):
+            continue
+        d = " ".join("M" + " L".join("%.1f,%.1f" % px(*pt) for pt in ring) + "Z" for ring in t["_rings"])
+        country_svg += f'<path class="feat-country" data-term="{t["id"]}" d="{d}"/>'
+    for t in spec["terms"]:   # after every outline, so no neighbour covers a name
+        cap = t.get("capital")
+        if not cap:
+            continue
+        x, y = px(*cap["at"])
+        dx, dy, anchor = {"desno": (6, 4, "start"), "levo": (-6, 4, "end"),
+                          "gore": (0, -7, "middle"), "dole": (0, 15, "middle")}[cap.get("natpis", "desno")]
+        country_svg += (f'<g class="feat-capital" data-term="{t["id"]}"><circle cx="{x:.1f}" cy="{y:.1f}" r="3.2"/>'
+                        f'<text x="{x + dx:.1f}" y="{y + dy:.1f}" text-anchor="{anchor}">{_html.escape(cap["name"])}</text></g>')
+
     boxes = ""
     for t in spec["terms"]:
         lon, lat = t["label_at"]
@@ -2795,7 +2851,7 @@ def render_html(spec, output_path, map_width_px=1160.0):
                 "label_at": t.get("label_at"),
                 "geometry": t.get("geometry"),
                 "accept": t.get("accept"),
-                # Demo term (Srbija) — not counted; clicking its legend item runs the demo
+                # Demo term — not counted; clicking its legend item runs the demo
                 "demo": bool(t.get("demo", False)),
                 # Learn-mode side-panel content (None → client placeholder)
                 "desc": descriptions.get(t["id"]),
@@ -2829,6 +2885,7 @@ def render_html(spec, output_path, map_width_px=1160.0):
         "__W__": f"{W:.0f}", "__H__": f"{H:.0f}",
         "__LAND_PATH__": " ".join(land_paths),
         "__STROKE__": " ".join(stroke_paths),
+        "__COUNTRIES__": country_svg,
         "__RIV__": riv_svg, "__MTN__": mtn_svg, "__MARKS__": mtn_marks,
         "__BOXES__": boxes, "__LEG__": leg_rows,
         "__HDR_TITLE__": ui["header_title"],
@@ -2852,9 +2909,10 @@ def render_html(spec, output_path, map_width_px=1160.0):
         "__TGL_BW__": ui["toggle_bw"],
         "__TGL_DRAG__": ui["toggle_drag"],
         "__LIST_HEADING__": ui["list_heading"],
-        "__LEG_MOUNTAINS__": ui["legend_mountains"],
-        "__LEG_RIVERS__": ui["legend_rivers"],
-        "__LEG_CIRCLES__": ui["legend_circles"],
+        "__KEYLINE__": "<br>".join(
+            ([f'<span class="m">{ui["legend_mountains"]}</span>'] if spec["_mountains"] else [])
+            + ([f'<span class="r">{ui["legend_rivers"]}</span>'] if spec["_rivers"] else [])
+            + [ui["legend_circles"]]),
         "__ZHINT__": ui["zoom_hint"],
         "__RESUME_MSG__": ui["resume_indicator"],
         "__TOTAL__": str(n_quiz),
@@ -2974,11 +3032,16 @@ def render_pdf(spec, output_path, answer=False):
     for s in axm.spines.values():
         s.set_edgecolor("#6b6456"); s.set_linewidth(1.2)
 
-    # Demo terms (Srbija) are interactive-only; never drawn on the printable PDF.
+    # Demo terms are interactive-only; never drawn on the printable PDF.
     pdf_terms = [t for t in spec["terms"] if not t.get("demo")]
+    for lon, lat in spec["map"].get("islets", []):
+        axm.plot(lon, lat, "o", ms=2.2, mfc=colors["land"], mec=colors["border"], mew=0.5, zorder=3)
     r = 0.95
     for t in pdf_terms:
         lon, lat = t["label_at"]
+        if t.get("pdf_label_at"):   # tiny country: circle set aside, joined to its place by a line
+            axm.plot([lon, t["pdf_label_at"][0]], [lat, t["pdf_label_at"][1]], color=colors["circle_edge"], lw=0.9, zorder=4)
+            lon, lat = t["pdf_label_at"]
         c = Circle((lon, lat), r, facecolor=colors["circle_fill"],
                    edgecolor=colors["circle_edge"], lw=1.4, zorder=5)
         axm.add_patch(c)
@@ -2993,8 +3056,9 @@ def render_pdf(spec, output_path, answer=False):
              fontsize=10.5, fontweight="bold", va="top", color="#3a3528",
              transform=axl.transAxes)
     n = len(pdf_terms)
-    col_split = (n + 1) // 2
-    y0, dy = 0.955, 0.0445
+    capitals = any(t.get("capital") for t in pdf_terms)   # one column: "Country — capital" needs the width
+    col_split = n if capitals else (n + 1) // 2
+    y0, dy = 0.955, 0.0445 if not capitals else min(0.0445, 0.9 / n)
     for i, t in enumerate(pdf_terms):
         col = 0 if i < col_split else 1
         row = i if i < col_split else i - col_split
@@ -3002,7 +3066,10 @@ def render_pdf(spec, output_path, answer=False):
         y = y0 - row * dy
         axl.text(x, y, f"{t['id']}.", fontsize=8.6, fontweight="bold",
                  va="top", color=colors["circle_edge"], transform=axl.transAxes)
-        axl.text(x + 0.045, y, t["name"], fontsize=8.3, va="top",
+        label = t["name"]
+        if t.get("capital"):
+            label += " — " + (t["capital"]["name"] if answer else "_" * 24)
+        axl.text(x + 0.045, y, label, fontsize=8.3, va="top",
                  color="#2b2b2b", transform=axl.transAxes)
     axl.text(0.0, 0.03, ui["pdf_legend_symbols"],
              fontsize=8, va="bottom", color="#555", transform=axl.transAxes)
