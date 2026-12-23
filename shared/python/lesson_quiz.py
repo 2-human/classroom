@@ -320,7 +320,7 @@ def _textbook_images(spec, output_path, embed=False):
     captions, data = {}, {}
     refs = [z.get("iz_udzbenika") for deo in spec["delovi"] for z in deo["zadaci"]]
     refs.append((spec.get("sastav") or {}).get("iz_udzbenika"))   # shared by the generated items
-    for img in {(r or {}).get("slika") for r in refs} - {None}:
+    for img in sorted({(r or {}).get("slika") for r in refs} - {None}):
         md = folder / pathlib.Path(img).with_suffix(".md")
         if md.exists():
             m = re.search(r"^# (.+)$", md.read_text(), re.M)
@@ -740,6 +740,8 @@ const norm = s => String(s || '').toLowerCase().replace(/đ/g, 'dj').normalize('
   .replace(/[„”“"'%]/g, '').replace(/,/g, '.').replace(/\s+/g, ' ').trim();
 function seeded(str) { let h = 2166136261; for (const c of str) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); } return () => ((h = Math.imul(h ^ (h >>> 15), 2246822507) ^ Math.imul(h ^ (h >>> 13), 3266489909)) >>> 0) / 4294967296; }
 function shuffled(arr, key) { const r = seeded(key), a = arr.map((x, i) => [x, i]); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+// For pairs, sequences and word banks: never the authored (= right) order.
+function mixed(arr, key) { const a = shuffled(arr, key); if (a.length > 1 && a.every(([, i], k) => i === k)) a.push(a.shift()); return a; }
 let msgT = null;
 function toast(t, ok) { const m = document.getElementById('msg'); m.textContent = t; m.style.background = ok ? '#1f7a3a' : '#b1271f'; m.classList.add('show'); clearTimeout(msgT); msgT = setTimeout(() => m.classList.remove('show'), 1300); }
 
@@ -1354,7 +1356,7 @@ function renderCloze(z, s) {
   }).join('');
   const used = Object.values(ui.val);
   main.innerHTML = frame(z, s, '<h2 class="q">' + fmt(z.pitanje || 'Dopuni rečenicu.') + '</h2><div class="cloze">' + html + '</div>' +
-    (bank && !done ? '<div class="bank">' + z.ponudjene.map(w => '<button type="button"' + (used.includes(w) ? ' class="used"' : '') + ' data-w="' + esc(w) + '">' + esc(w) + '</button>').join('') + '</div>' : ''));
+    (bank && !done ? '<div class="bank">' + mixed(z.ponudjene, z.id).map(([w]) => '<button type="button"' + (used.includes(w) ? ' class="used"' : '') + ' data-w="' + esc(w) + '">' + esc(w) + '</button>').join('') + '</div>' : ''));
   if (!done) actions([['btnCheck', 'Proveri', 'ok']]);
   main.querySelectorAll('button.blank').forEach(b => b.addEventListener('click', () => { const i = +b.dataset.b; if (ui.val[i]) delete ui.val[i]; ui.cur = i; ui.bad = []; save(); renderItem(false); }));
   main.querySelectorAll('input.blank').forEach(inp => {
@@ -1390,7 +1392,7 @@ function renderCloze(z, s) {
 
 function renderMatch(z, s) {
   const ui = s.ui; ui.done = ui.done || [];
-  const done = isDone(s), right = shuffled(z.parovi.map(p => p[1]), z.id);
+  const done = isDone(s), right = mixed(z.parovi.map(p => p[1]), z.id);
   const num = i => ui.done.indexOf(i) + 1;
   main.innerHTML = frame(z, s, '<h2 class="q">' + fmt(z.pitanje) + '</h2><div class="match"><div class="col">' +
     z.parovi.map((p, i) => { const m = ui.done.includes(i), rv = done && !m;
@@ -1452,7 +1454,7 @@ function renderDate(z, s) {   // one year (`godina`) or a range (`od`, `do`), ±
 function renderOrder(z, s) {   // stavke are authored in the right order; the pupil fills slots 1…n
   const ui = s.ui, n = z.stavke.length, done = isDone(s);
   ui.seq = ui.seq || Array(n).fill(null); ui.lock = ui.lock || {};
-  const pool = shuffled(z.stavke, z.id).filter(([, i]) => !ui.seq.includes(i));
+  const pool = mixed(z.stavke, z.id).filter(([, i]) => !ui.seq.includes(i));
   const slots = z.stavke.map((_, p) => {
     const i = done && !ui.lock[p] ? p : ui.seq[p], it = i != null ? z.stavke[i] : null;
     const cls = ui.lock[p] ? 'lock' : done ? 'rev' : it ? 'fill' : '';
