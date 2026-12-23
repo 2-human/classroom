@@ -6,7 +6,7 @@ locale: sr
 nivo: osnovna
 razred: 7
 randomize_numbers: true
-description: 'Učenik prevlači 26 država Jugozapadne i Južne Azije na nemu kartu; u testu za svaku odgovara na pitanje o glavnom gradu i još dva pitanja.'
+description: 'Učenik prevlači 26 država Jugozapadne i Južne Azije na nemu kartu; za svaku zatim odgovara na pitanje o glavnom gradu i još dva pitanja.'
 map:
   extent:
     lon: [24, 99]
@@ -28,7 +28,7 @@ style:
 ui:
   header_title: Jugozapadna i Južna Azija — države i glavni gradovi
   header_subtitle: "U svaki kvadrat na karti upiši <b>broj</b> države sa spiska."
-  header_subtitle_drag: "<b>Prevuci</b> svaku državu sa spiska na njeno mesto na karti: dovoljno je da je spustiš bilo gde unutar njenih granica. Kad pogodiš, država se oboji zeleno. Male države (Bahrein, Katar, Liban, Maldivi) lakše ćeš pogoditi ako <b>uvećaš kartu</b> dugmetom +. Gore biraš <b>mod</b>: u <b>Učenju</b> svaka greška otkriva po jedan hint, a kad pogodiš, na karti se pojavi glavni grad i izlazi opis države. U <b>Testu</b> nema hintova ni opisa: kad državu tačno postaviš, dobijaš tri pitanja, od kojih je prvo uvek <b>glavni grad</b>, a posle njih i bonus pitanje. Kod nekih pitanja ima više tačnih odgovora. U testu se broje greške i za pogrešno mesto i za pogrešan odgovor."
+  header_subtitle_drag: "<b>Prevuci</b> svaku državu sa spiska na njeno mesto na karti: dovoljno je da je spustiš bilo gde unutar njenih granica. Kad pogodiš, država se oboji zeleno. Male države (Bahrein, Katar, Liban, Maldivi) lakše ćeš pogoditi ako <b>uvećaš kartu</b> dugmetom +. Kad državu tačno postaviš, dobijaš tri pitanja, od kojih je prvo uvek <b>glavni grad</b>: posle odgovora on se pojavi na karti. Posle sva tri pitanja otključava se i bonus. Kod nekih pitanja ima više tačnih odgovora. Broje se greške i za pogrešno mesto i za pogrešan odgovor."
   list_heading: Spisak država
   legend_mountains: ▲ braon linije = planine
   legend_rivers: — plave linije = reke
@@ -59,7 +59,7 @@ ui:
   pdf_legend_heading: "Upiši broj države u krug, a pored imena glavni grad:"
   pdf_legend_symbols: ○ mesto države
   filter_placeholder: Nađi državu
-  panel_idle: "Prevuci državu na kartu — ovde se prikazuje opis (Učenje) ili pitanja (Test)."
+  panel_idle: "Prevuci državu na kartu — ovde se otvaraju pitanja o njoj."
   res_term: Država
 terms:
 - id: 0

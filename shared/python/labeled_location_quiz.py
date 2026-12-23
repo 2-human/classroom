@@ -146,16 +146,8 @@ def _ui_default():
         "pdf_legend_heading": "Terms:",
         "pdf_legend_symbols": "▲ mountains    — rivers    ○ location",
         "panel_close": "Zatvori",
-        "panel_placeholder": "Opis uskoro.",
-        "panel_idle": "Prevuci pojam na kartu — ovde se prikazuje opis (Učenje) ili pitanja (Test).",
+        "panel_idle": "Prevuci pojam na kartu — ovde se otvaraju pitanja o njemu.",
         "panel_source_label": "Izvor:",
-        "panel_hint_heading": "Hint",
-        "panel_hint_prompt": "Hint se otkriva sa svakom greškom — pokušaj da postaviš pojam.",
-        "panel_hints_done": "Svi hintovi iskorišćeni — evo opisa:",
-        "panel_no_hint": "Nema hinta za ovaj pojam (još).",
-        "mode_switch_label": "Mod",
-        "mode_learn": "Učenje",
-        "mode_test": "Test",
         "btn_desc": "Opis",
         "btn_desc_ok": "Razumem",
         "stat_answers": "Pitanja",
@@ -166,7 +158,7 @@ def _ui_default():
         "q_incorrect": "Netačno (tačni odgovori su označeni).",
         "bonus_label": "Bonus",
         "bonus_locked": "Reši sva 3 pitanja da otključaš bonus.",
-        "bonus_note": "Da bi odgovorio na bonus pitanje, potrebno je da istražuješ o geografskom pojmu u ponuđenim izvorima.",
+        "bonus_note": "Da bi odgovorio na bonus pitanje, potrebno je da istražuješ o geografskom pojmu u izvorima navedenim na dnu.",
         "test_no_questions": "Nema test-pitanja za ovaj pojam.",
         "analysis_title": "Analiza učinka",
         "analysis_run": "Analiziraj",
@@ -179,10 +171,9 @@ def _ui_default():
         "analysis_loading": "Generišem analizu…",
         "analysis_no_key": "Za analizu je potreban Claude API ključ. Klikni 'API ključ', unesi ga (čuva se lokalno), pa ponovo 'Analiziraj'.",
         "analysis_error": "Greška pri analizi:",
-        "analysis_empty": "Nema dovoljno podataka — prvo uradi bar nešto u testu.",
+        "analysis_empty": "Nema dovoljno podataka — prvo reši bar nešto.",
         "m_confirm": "Potvrdi",
         "m_next": "Sledeći pojam ›",
-        "m_next_desc": "Dalje na opis ›",
         "m_next_q": "Dalje na pitanja ›",
         "filter_placeholder": "Nađi pojam",
         "tab_map": "Karta",
@@ -241,23 +232,21 @@ __SHELL_CSS__
  .resume-banner{display:none;margin:0 0 8px;background:#fffbe6;border:1px solid #f0d878;border-radius:8px;padding:6px 10px;font-size:12.5px;color:#7a5a00}
  .resume-banner.show{display:block}
  /* Three panels (hub_shell): .qcol = navigation (term list), .mapcol = main (map / results),
-    .panelcol = drawer (description in Učenje, questions in Test; opens on demand) */
+    .panelcol = drawer (questions about the placed term; opens on demand) */
  .qcol{padding:10px 12px 40px}
  .mapcol{padding:0}
  .drawer-head > div{flex:1 1 auto;min-width:0}
- .drawer-head .vrsta{display:inline-block;margin-top:4px;font-size:11.5px;color:#6b6456;background:#f3ecd8;border:1px solid #e1d8c2;border-radius:10px;padding:1px 8px;text-transform:capitalize}
  .panelbody{font-size:13px;line-height:1.55;color:#2b2b2b}
  .panelbody h4{font-size:12.5px;color:#3a3528;margin:12px 0 4px}
  .panelbody p{margin:0 0 8px} .panelbody ul{margin:0 0 8px;padding-left:18px} .panelbody li{margin:2px 0}
- .panelbody ol.hints{margin:4px 0 8px;padding-left:20px} .panelbody ol.hints li{margin:6px 0;line-height:1.5}
  .panelbody .placeholder{color:#9b9387;font-style:italic}
  .panelfoot{font-size:11px;color:#6b6456}
  .panelfoot a{color:#6b6456}
  /* "Kako se igra" — the title/description, shown in the drawer (first visit + "Opis" in the ⋯ menu) */
  .intro p{font-size:14px;color:#4a4434;line-height:1.6;margin:0}
  .desc-ok{margin-top:18px}
- /* Main tabs (Test): Karta · Rezultati */
- body:not(.test-mode) #mainTabs, body.mobile #mainTabs{display:none}
+ /* Main tabs: Karta · Rezultati */
+ body.mobile #mainTabs{display:none}
  .results{padding:18px 22px 40px;max-width:1100px}
  .results h2{font-size:16px;color:#3a3528;margin:0 0 6px}
  .results .lead{color:#6b6456;font-size:13px;margin:0 0 12px}
@@ -266,9 +255,8 @@ __SHELL_CSS__
  .res-q{letter-spacing:2px;white-space:nowrap}
  /* AI analysis is for teachers: shown only when the page is opened with ?nastavnik */
  body:not(.teacher) .teacher-only{display:none!important}
- /* Performance analysis (test mode, Rezultati tab) */
+ /* Performance analysis (Rezultati tab) */
  .analysis{margin:18px 0 0;padding:14px 16px;border:1px solid #e1d8c2;border-radius:10px;background:#fff}
- body:not(.test-mode) .analysis{display:none}
  .analysis-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:10px}
  .analysis-head h2{margin:0;font-size:16px;color:#3a3528;flex:1}
  .analysis-key{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px;font-size:13px}
@@ -299,21 +287,11 @@ __SHELL_CSS__
  #demoBubble .demo-ctrls{margin-top:9px;display:flex;gap:8px;justify-content:flex-end}
  #demoBubble button{font:inherit;font-size:12px;padding:4px 12px;border-radius:7px;cursor:pointer;border:1px solid #fff;background:#fff;color:#2b2b2b}
  #demoBubble button.demo-skip{background:transparent;color:#ccc;border-color:#666}
- /* Mode switch (Učenje / Test) */
- .mode-switch{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:#3a3528}
- .ms-btn{font:inherit;padding:5px 12px;border:1px solid #6b6456;background:#fff;color:#3a3528;cursor:pointer;min-width:6em;text-align:center}
- .ms-btn:first-of-type{border-radius:8px 0 0 8px} .ms-btn:last-of-type{border-radius:0 8px 8px 0;border-left:none}
- .ms-btn:hover{background:#f3ecd8;color:#3a3528}
- .ms-btn.active{background:#3a3528;color:#fff;border-color:#3a3528}
- /* Učenje mod: bez statistike (tačno / greške / pobeda / izvoz) — ovde se uči, ne boduje */
- body:not(.test-mode) #statCorrect, body:not(.test-mode) #statMiss, body:not(.test-mode) #statAnswers,
- body:not(.test-mode) #win, body:not(.test-mode) #exportCsv { display: none !important; }
- /* Per-term answer-state markers in the legend (test mode): 3 questions + bonus */
+ /* Per-term answer-state markers in the legend: 3 questions + bonus */
  .qmarks{margin-left:6px;font-size:11px;letter-spacing:1px;white-space:nowrap}
  .qm-todo{color:#b9b2a0} .qm-ok{color:#1f7a3a} .qm-bad{color:#b1271f}
  .qm-bonus{margin-left:3px}
- body:not(.test-mode) .qmarks{display:none}
- /* Test-mode quiz inside the panel */
+ /* Questions inside the panel */
  .quiz .q,.quiz .bonus{border:1px solid #e1d8c2;border-radius:8px;padding:9px 11px;margin:0 0 10px;background:#fcfaf4}
  .quiz .q-head{margin-bottom:7px}
  .quiz .q-tezina{display:inline-block;font-size:10.5px;text-transform:uppercase;letter-spacing:.04em;color:#6b6456;background:#f3ecd8;border:1px solid #e1d8c2;border-radius:9px;padding:1px 7px;margin-right:6px}
@@ -367,12 +345,12 @@ __SHELL_CSS__
     revealed (drawn) only when that term is correctly placed. Borders never show. */
  svg .feat-mtn, svg .feat-mtn-mark, svg .feat-riv { display: none }
  svg .feat-mtn.revealed, svg .feat-mtn-mark.revealed, svg .feat-riv.revealed { display: inline }
- /* Countries: the outline fills in when the country is placed. The capital (dot + name) appears with
-    it; in the test only after the question about the capital (the first one) has been answered. */
+ /* Countries: the outline fills in when the country is placed. The capital (dot + name)
+    appears only after the question about it (always the first one) has been answered. */
  svg .feat-country, svg .feat-capital { display: none; pointer-events: none }
  svg .feat-country { fill: #d8ecd2; stroke: #1f7a3a; stroke-width: 1 }
  svg .feat-country.revealed, svg .feat-capital.revealed { display: inline }
- body.test-mode svg .feat-capital:not(.known) { display: none }
+ svg .feat-capital:not(.known) { display: none }
  svg .feat-capital circle { fill: #b1271f; stroke: #fff; stroke-width: .8 }
  svg .feat-capital text { font: 700 11px system-ui,Segoe UI,Roboto,Arial,sans-serif; fill: #3a3528; stroke: #fff; stroke-width: 2.6; paint-order: stroke }
  body.bw svg .feat-country { fill: #ddd; stroke: #000 } body.bw svg .feat-capital circle { fill: #000 }
@@ -458,11 +436,13 @@ __SHELL_CSS__
  body.mobile header{padding:8px 12px}
  body.mobile .bar{gap:6px 8px;align-items:center;flex:1 1 auto;justify-content:flex-start;margin-left:0}
  body.mobile #statCorrect,body.mobile #statMiss,body.mobile #statAnswers,body.mobile #bonusStat{font-size:11px;padding:3px 7px}
- /* stats grouping: own row under the header in mobile portrait test; inline in landscape */
+ /* stats grouping: beside the ⋯ menu; on a phone they wrap into two short rows */
+ body:not(.mobile) .stats-group{flex-wrap:nowrap;white-space:nowrap}   /* one header row: the path shortens instead */
+ body:not(.mobile) .bar-right{flex-shrink:0}
+ #win{order:9;width:0;min-width:100%;box-sizing:border-box;text-align:center}   /* its own row under the stats */
  .stats-group{display:inline-flex;gap:8px;align-items:center;flex-wrap:wrap}
- body:not(.test-mode) .stats-group{display:none}
- body.mobile.test-mode .stats-group{display:flex;flex-basis:100%;gap:6px;order:9}
- @media (orientation:landscape){ body.mobile.test-mode .stats-group{flex-basis:auto;order:0} }
+ body.mobile #mobileMenuBtn{order:2}
+ body.mobile .stats-group{flex:1 1 0;min-width:0;gap:5px 6px}
  #mobileBack,#mobileMenuBtn{display:none;align-items:center;justify-content:center;font-size:20px;line-height:1;padding:5px 10px;min-width:auto}
  body.mobile #mobileMenuBtn{display:inline-flex}
  /* Back-to-list is only an option BEFORE the term is placed (slot kept to avoid shift). */
@@ -481,19 +461,6 @@ __SHELL_CSS__
  .m-bottombar button{width:100%;padding:13px;font-size:15px;border-radius:10px}
  #mPotvrdi:disabled,#mNext:disabled{opacity:.45;border-color:#bbb;color:#bbb;background:#fff;cursor:default}
  body.mobile #msg{bottom:80px}   /* sit above the bottom action bar, not over the button */
- /* hint bottom-sheet */
- #mobileHint{display:none;position:fixed;left:0;right:0;bottom:74px;z-index:58;background:#2b2b2b;color:#fff;
-   max-height:33vh;overflow:auto;padding:12px 36px 14px 14px;border-radius:12px 12px 0 0;box-shadow:0 -4px 16px rgba(0,0,0,.35);font-size:13px;line-height:1.5}
- body.mobile.m-map.m-hint-on:not(.m-hint-min) #mobileHint{display:block}
- #mobileHint h4{margin:0 0 6px;font-size:12px;color:#ffd27a;text-transform:uppercase;letter-spacing:.05em}
- #mobileHint ol{margin:0;padding-left:18px} #mobileHint li{margin:5px 0}
- #mobileHint .m-hint-min{position:absolute;top:8px;right:8px;border:none;background:rgba(255,255,255,.15);color:#fff;width:26px;height:26px;border-radius:7px;font-size:16px;line-height:1;cursor:pointer;padding:0}
- #mobileHint .m-hint-min:hover{background:rgba(255,255,255,.28);color:#fff}
- /* minimized hint → square button under the zoom buttons */
- #hintRestore{display:none}
- body.mobile.m-map.m-hint-on.m-hint-min #hintRestore{display:flex;align-items:center;justify-content:center;grid-column:2}
- #hintRestore{background:#2b2b2b;color:#ffd27a;border-color:#2b2b2b}
- #hintRestore:hover{background:#3a3a3a;color:#ffd27a}
  /* provisional pin (mobile place) */
  body.mobile .cell.m-provisional{display:block!important}
  body.mobile .cell.m-provisional .ans{box-shadow:0 0 0 3px rgba(177,39,31,.25)}
@@ -516,9 +483,6 @@ __SHELL_CSS__
  <button id="mobileBack" type="button" aria-label="Nazad">&lsaquo;</button>
  __BRAND_CRUMBS__
  <div class="bar bar-right">
-  <span class="mode-switch">__MODE_SWITCH_LABEL__:
-   <button type="button" id="modeLearn" class="ms-btn active">__MODE_LEARN__</button><button type="button" id="modeTest" class="ms-btn">__MODE_TEST__</button>
-  </span>
   <button id="mobileMenuBtn" type="button" aria-label="Meni">&#8943;</button>
   <span class="stats-group">
   <span class="stat" id="statCorrect">__LBL_CORRECT__: <b class="ok" id="cCorrect">0</b> / <b id="cTotal">__TOTAL__</b></span>
@@ -560,7 +524,6 @@ __SHELL_CSS__
 </div>
 <div id="mobileMapBar" class="m-bottombar"><button id="mPotvrdi" type="button" class="secondary" disabled>__M_CONFIRM__</button></div>
 <div id="mobileResultBar" class="m-bottombar"><button id="mNext" type="button" class="secondary">__M_NEXT__</button></div>
-<div id="mobileHint"></div>
 <template id="introTpl"><div class="intro"><p>__HDR_SUB_DRAG__</p><button type="button" class="desc-ok" data-intro-ok>__BTN_DESC_OK__</button></div></template>
 <div class="app-grid layout">
  <nav class="app-nav qcol" id="app-nav" aria-label="__LIST_HEADING__">
@@ -581,7 +544,6 @@ __SHELL_CSS__
     <button id="zin" title="+">+</button>
     <button id="zfull" title="Ceo ekran" aria-label="Ceo ekran">&#9974;</button>
     <button id="zout" title="−">−</button>
-    <button id="hintRestore" title="Prikaži hint" aria-label="Prikaži hint">&#128161;</button>
    </div>
    <div class="zhint">__ZHINT__</div>
    <div id="stage">
@@ -620,7 +582,7 @@ __SHELL_CSS__
  </main>
  <aside class="app-drawer panelcol" id="panelcol" aria-hidden="true">
   <div class="drawer-head panelhead">
-   <div><h2 id="panelTitle"></h2><span class="vrsta" id="panelVrsta" style="display:none"></span></div>
+   <div><h2 id="panelTitle"></h2></div>
    <button class="drawer-close panel-x" id="panelClose" title="__PANEL_CLOSE__" aria-label="__PANEL_CLOSE__">&times;</button>
   </div>
   <div class="drawer-body panelbody" id="panelBody"></div>
@@ -658,7 +620,6 @@ const layoutEl = document.querySelector('.layout');
 const navCount = document.getElementById('navCount');
 const tabResults = document.getElementById('tabResults');
 const panelTitle = document.getElementById('panelTitle');
-const panelVrsta = document.getElementById('panelVrsta');
 const panelBody = document.getElementById('panelBody');
 const panelFoot = document.getElementById('panelFoot');
 const panelClose = document.getElementById('panelClose');
@@ -779,7 +740,7 @@ function recountCorrectMiss() {
   if (correct === ids.length && ids.length > 0) {
     showWin(correct, miss);
   } else {
-    win.style.display = 'none';
+    win.style.display = 'none'; setHeaderTop();
     exportBtn.style.display = 'none';
   }
 }
@@ -787,26 +748,14 @@ function recountCorrectMiss() {
 function showWin(correct, miss) {
   win.style.display = 'inline-block';
   win.textContent = MSG_WIN_TPL.replace(/\{total\}/g, correct).replace('{miss}', miss);
+  setHeaderTop();   // the message adds a header row
   exportBtn.style.display = 'inline-block';
 }
 
-// --- info side panel (full description when solved; progressive hints while wrong) ---
-const PANEL_PLACEHOLDER = __PANEL_PLACEHOLDER__;
+// --- drawer: questions about the placed term ---
 const PANEL_SOURCE_LBL = __PANEL_SOURCE_LBL__;
 const PANEL_IDLE = __PANEL_IDLE__;
-const PANEL_HINT_HEADING = __PANEL_HINT_HEADING__;
-const PANEL_HINT_PROMPT = __PANEL_HINT_PROMPT__;
-const PANEL_HINTS_DONE = __PANEL_HINTS_DONE__;
-const PANEL_NO_HINT = __PANEL_NO_HINT__;
 
-function panelSetVrsta(d) {
-  if (d && d.vrsta) {
-    panelVrsta.textContent = d.vrsta.replace(/_/g, ' ');
-    panelVrsta.style.display = 'inline-block';
-  } else {
-    panelVrsta.style.display = 'none';
-  }
-}
 function panelSetFoot(d) {
   if (d && d.sources && d.sources.length) {
     panelFoot.innerHTML = PANEL_SOURCE_LBL + ' ' + d.sources.map(s =>
@@ -824,63 +773,6 @@ function panelOpenEl() {
   pc.setAttribute('aria-hidden', 'false');
 }
 
-// Render the panel according to the term's current state:
-//   solved            → full description (Sažetak + činjenice + vrsta + izvor)
-//   unsolved + hints  → first `miss` hints (subtle → concrete); once hints run
-//                       out, the next miss reveals the full description
-//   unsolved + none   → quiet "no hint" placeholder
-function showPanelFor(canonId) {
-  const term = ALL_TERMS.find(t => t.id === canonId);
-  if (!term) return;
-  if (isTestMode()) { showTestPanel(canonId, term); return; }
-  const d = term.desc;
-  const inp = inputsById.get(canonId);
-  const solved = inp && inp.classList.contains('correct');
-  const miss = inp ? (parseInt(inp.dataset.miss, 10) || 0) : 0;
-  const hints = (d && d.hints) ? d.hints : [];
-  panelTitle.textContent = term.name;
-
-  if (solved) {
-    panelSetVrsta(d);
-    panelBody.innerHTML = (d && d.html) ? d.html : '<p class="placeholder">' + PANEL_PLACEHOLDER + '</p>';
-    panelSetFoot(d);
-    panelOpenEl();
-    return;
-  }
-  if (hints.length) {
-    if (miss === 0) {
-      panelVrsta.style.display = 'none';
-      panelBody.innerHTML = '<p class="placeholder">' + PANEL_HINT_PROMPT + '</p>';
-      panelFoot.style.display = 'none';
-    } else if (miss > hints.length) {
-      panelSetVrsta(d);
-      panelBody.innerHTML = '<p class="placeholder">' + PANEL_HINTS_DONE + '</p>' + ((d && d.html) ? d.html : '');
-      panelSetFoot(d);
-    } else {
-      panelVrsta.style.display = 'none';
-      const shown = hints.slice(0, miss);
-      panelBody.innerHTML = '<h4>' + PANEL_HINT_HEADING + '</h4><ol class="hints">' +
-        shown.map(h => '<li>' + h + '</li>').join('') + '</ol>';
-      panelFoot.style.display = 'none';
-    }
-    panelOpenEl();
-    return;
-  }
-  panelVrsta.style.display = 'none';
-  panelBody.innerHTML = '<p class="placeholder">' + PANEL_NO_HINT + '</p>';
-  panelFoot.style.display = 'none';
-  panelOpenEl();
-}
-
-// Auto-open the panel on a wrong attempt only when the term actually has hints
-// (terms without hints stay quiet — only shake + miss badge).
-function maybeHintPanel(canonId) {
-  if (isTestMode()) return;  // no hints in test mode (wrong location still counts)
-  if (MOBILE()) { mShowHint(canonId); return; }   // mobile: bottom-sheet hint
-  const t = ALL_TERMS.find(t => t.id === canonId);
-  if (t && t.desc && t.desc.hints && t.desc.hints.length) showPanelFor(canonId);
-}
-
 function closePanel() {
   layoutEl.classList.remove('panel-open');
   const pc = document.getElementById('panelcol');
@@ -893,7 +785,7 @@ function closePanel() {
 
 panelClose.addEventListener('click', () => { if (panelBody.querySelector('.intro')) hideDescModal(); else closePanel(); });
 
-// Click any marker on the map to open its panel (full text if solved, else hints).
+// Click any marker on the map to open its questions (once the term is placed).
 document.getElementById('overlay').addEventListener('click', e => {
   const cell = e.target.closest('.cell');
   if (!cell) return;
@@ -901,14 +793,12 @@ document.getElementById('overlay').addEventListener('click', e => {
   if (inp) showPanelFor(parseInt(inp.dataset.id, 10));
 });
 
-// --- test mode (Učenje / Test) ---
+// --- questions ---
 const BTN_PROVERI = __BTN_PROVERI__;
 const Q_CORRECT = __Q_CORRECT__, Q_WRONG = __Q_WRONG__, Q_INCORRECT = __Q_INCORRECT__;
 const BONUS_LABEL = __BONUS_LABEL__, BONUS_LOCKED = __BONUS_LOCKED__;
 const BONUS_NOTE = __BONUS_NOTE__;
 const TEST_NO_Q = __TEST_NO_Q__;
-const modeLearn = document.getElementById('modeLearn');
-const modeTest = document.getElementById('modeTest');
 const bonusStat = document.getElementById('bonusStat');
 const cBonus = document.getElementById('cBonus');
 const cBonusTotal = document.getElementById('cBonusTotal');
@@ -916,7 +806,6 @@ const statAnswers = document.getElementById('statAnswers');
 const cAnswers = document.getElementById('cAnswers');
 const cAnswersTotal = document.getElementById('cAnswersTotal');
 
-function isTestMode() { return document.body.classList.contains('test-mode'); }
 function esc(s) { return String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
 
 // Per-term quiz progress. A question is single-attempt: once answered it is
@@ -1004,21 +893,25 @@ function renderQuiz(canonId, quiz) {
   return h + '</div>';
 }
 
-// Test-mode panel: questions appear only after the term is correctly located.
-function showTestPanel(canonId, term) {
-  panelTitle.textContent = term.name;
-  panelVrsta.style.display = 'none';
-  panelFoot.style.display = 'none';
+// The drawer opens only after the term is correctly located.
+function showPanelFor(canonId) {
+  const term = ALL_TERMS.find(t => t.id === canonId);
   const inp = inputsById.get(canonId);
-  const solved = inp && inp.classList.contains('correct');
-  if (!solved) return;  // don't reveal questions before correct placement
+  if (!term || !inp || !inp.classList.contains('correct')) return;
+  panelTitle.textContent = term.name;
   if (!term.quiz || !term.quiz.questions || !term.quiz.questions.length) {
+    panelFoot.style.display = 'none';
     panelBody.innerHTML = '<p class="placeholder">' + TEST_NO_Q + '</p>';
-    panelOpenEl();
-    return;
+  } else {
+    panelBody.innerHTML = renderQuiz(canonId, term.quiz);
+    showBonusSources(term);
   }
-  panelBody.innerHTML = renderQuiz(canonId, term.quiz);
   panelOpenEl();
+}
+// The bonus question is researched in the sources: list them once it is unlocked.
+function showBonusSources(term) {
+  const p = getQP(term.id);
+  panelSetFoot(term.quiz.bonus && p.solved.every((s, i) => s || p.wrong[i]) ? term.desc : null);
 }
 
 function markBlockSolved(block, options) {
@@ -1067,12 +960,12 @@ function maybeUnlockBonus(canonId) {
       b.classList.remove('locked');
       const m = b.querySelector('.bonus-lock-msg');
       if (m) m.remove();
+      showBonusSources(ALL_TERMS.find(t => t.id === canonId));
     }
   }
 }
 
 function recountBonus() {
-  if (!isTestMode()) { bonusStat.style.display = 'none'; return; }
   let solved = 0, total = 0;
   for (const id of countedIds()) {
     const t = ALL_TERMS.find(x => x.id === id);
@@ -1089,7 +982,6 @@ function recountBonus() {
 
 // Count of correctly answered main questions across the counted terms.
 function recountAnswers() {
-  if (!isTestMode()) { statAnswers.style.display = 'none'; return; }
   let solved = 0, total = 0;
   for (const id of countedIds()) {
     const t = ALL_TERMS.find(x => x.id === id);
@@ -1105,7 +997,7 @@ function recountAnswers() {
 }
 
 // Legend markers for a term: ● tačno / ✕ pogrešno / ○ nedovršeno per question,
-// and ★/✕/☆ for the bonus. Shown next to a placed term in test mode.
+// and ★/✕/☆ for the bonus. Shown next to a placed term.
 function legendMarksHTML(canonId) {
   const t = ALL_TERMS.find(x => x.id === canonId);
   if (!t || !t.quiz || !t.quiz.questions) return '';
@@ -1132,7 +1024,7 @@ function updateLegendMarks(canonId) {
   const inp = inputsById.get(canonId);
   const placed = inp && inp.classList.contains('correct');
   const t = ALL_TERMS.find(x => x.id === canonId);
-  const show = isTestMode() && placed && t && t.quiz && t.quiz.questions;
+  const show = placed && t && t.quiz && t.quiz.questions;
   if (!show) { if (span) span.remove(); return; }
   if (!span) { span = document.createElement('span'); span.className = 'qmarks'; li.appendChild(span); }
   span.innerHTML = legendMarksHTML(canonId);
@@ -1192,30 +1084,6 @@ panelBody.addEventListener('click', e => {
   maybeAutoAnalyze();
 });
 
-function setTestMode(on, opts) {
-  opts = opts || {};
-  document.body.classList.toggle('test-mode', on);
-  modeTest.classList.toggle('active', on);
-  modeLearn.classList.toggle('active', !on);
-  closePanel();
-  if (!on && !tabResults.hidden) showMainTab('map');
-  if (!opts.restore) {
-    // Switching modes resets the board (different scoring model).
-    quizProgress.clear();
-    if (currentMode !== 'all') setMode(currentMode, { restoreIds: shuffleIds(parseInt(currentMode, 10)) });
-    else setMode('all', {});
-    resumeBanner.classList.remove('show');
-  }
-  recountBonus();
-  recountAnswers();
-  refreshAllLegendMarks();
-  if (typeof setHeaderTop === 'function') setHeaderTop();   // test mode adds a stats row → re-measure header
-  if (typeof mUpdateNextState === 'function') mUpdateNextState();
-  saveState();
-}
-modeLearn.addEventListener('click', () => { if (isTestMode()) setTestMode(false, {}); });
-modeTest.addEventListener('click', () => { if (!isTestMode()) setTestMode(true, {}); });
-
 function check(inp) {
   if (inp.parentElement.classList.contains('hidden')) return;
   if (inp.classList.contains('correct')) return;
@@ -1228,6 +1096,7 @@ function check(inp) {
     inp.readOnly = true;
     showMsg(MSG_CORRECT, true);
     revealGeometry(parseInt(inp.dataset.id, 10));
+    updateLegendMarks(parseInt(inp.dataset.id, 10));
     showPanelFor(parseInt(inp.dataset.id, 10));
     recountCorrectMiss();
   } else {
@@ -1238,7 +1107,6 @@ function check(inp) {
     badge.style.display = 'block';
     inp.classList.add('wrong');
     showMsg(MSG_WRONG, false);
-    maybeHintPanel(parseInt(inp.dataset.id, 10));
     recountCorrectMiss();
     setTimeout(() => {
       inp.classList.remove('wrong');
@@ -1279,7 +1147,6 @@ function saveState() {
   const state = {
     v: STATE_VERSION,
     mode: currentMode,
-    testMode: isTestMode(),
     demoDone: demoDone,
     borders: bordersOn,
     visible: visibleIds,
@@ -1350,7 +1217,7 @@ function applyAnswers(answers) {
       cell.dataset.sy = String(a.py);
       if (!a.c) inp.classList.add('wrong-placed');
     }
-    // Restore test-mode quiz progress
+    // Restore answered questions
     if (a.qz) {
       const qp = getQP(parseInt(inp.dataset.id, 10));
       qp.solved = a.qz.slice();
@@ -1645,7 +1512,6 @@ function applyDrop(canonicalId, accepted, baseX, baseY) {
     badge.style.display = 'block';
     if (lm >= MAX_LOC_ATTEMPTS) { revealLocation(canonicalId); return; }  // give up → reveal
     showMsg(MSG_WRONG, false);
-    maybeHintPanel(canonicalId);
   }
   apply();
   recountCorrectMiss();
@@ -1869,9 +1735,8 @@ function demoDropCorrect() {
   demoCursorToClient(cx, cy);
   applyDrop(DEMO_TERM.id, true, bx, by);
 }
-function demoEnterTest() { setTestMode(true, {}); }
 function demoEnsureQuiz() {
-  // Make sure the test-mode quiz panel for the demo term is open before answering.
+  // Make sure the question panel for the demo term is open before answering.
   if (!panelBody.querySelector('.quiz')) showPanelFor(DEMO_TERM.id);
 }
 function demoAnswerQuestion(qi, correct) {
@@ -1920,33 +1785,27 @@ const DEMO_STEPS = [
   { l: 'Broj pitanja', t: 'Ovde biraš obim vežbe: <b>sve pojmove</b> (' + QUIZ_TERMS.length + '), ili <b>nasumično 20 / 10 / 5</b>.', a: null, at: 'modesel' },
   { l: 'Zumiranje', t: 'Mapu zumiraš dugmadima <b>+ / −</b>, a <b>⟳</b> vraća prikaz. Mapa može i da se prevlači.', a: demoZoomDemo, at: 'zoom' },
   { l: 'Ceo ekran', t: 'Dugme <b>⛶</b> otvara mapu preko celog ekrana; istim dugmetom se vraćaš nazad.', a: null, at: 'full' },
-  // --- mod Učenje ---
-  { l: 'Učenje', t: 'Prevlačim pojam <b>' + DEMO_NAME + '</b> na pogrešno mesto — broj <b>0</b> pada tu (crveno). Greška se broji i otvara prvi <b>hint</b>.', a: () => demoDropWrongAt(MW * 0.20, MH * 0.28), at: 'map' },
-  { l: 'Hintovi', t: 'Spuštam <b>0</b> na drugo pogrešno mesto — otkriva se sledeći, konkretniji hint. (Posle 10 pokušaja mesto se samo otkriva.)', a: () => demoDropWrongAt(MW * 0.31, MH * 0.56), at: 'map' },
-  { l: 'Tačno', t: 'Sad <b>0</b> ide na tačno mesto — iscrta se baš taj pojam, a u panelu se prikaže <b>pun opis</b>. Dugme <b>Opis</b> ga kasnije ponovo otvara.', a: demoDropCorrect, at: 'desc' },
-  { l: 'Test mod', t: 'Prelazim u <b>Test</b> mod. Ovde nema hintova ni opisa — posle tačnog lociranja dobijaš pitanja.', a: demoEnterTest, at: 'mode' },
-  { l: 'Test: greška 1', t: 'I u testu pogrešno lociranje broji grešku — <b>0</b> na prvo pogrešno mesto.', a: () => demoDropWrongAt(MW * 0.22, MH * 0.30), at: 'map' },
-  { l: 'Test: greška 2', t: '...pa <b>0</b> na drugo pogrešno mesto.', a: () => demoDropWrongAt(MW * 0.33, MH * 0.58), at: 'map' },
-  { l: 'Test: tačno', t: 'Pa <b>0</b> na tačno mesto — otvaraju se tri pitanja.', a: demoDropCorrect, at: 'map' },
+  // --- kviz ---
+  { l: 'Greška', t: 'Prevlačim pojam <b>' + DEMO_NAME + '</b> na pogrešno mesto — broj <b>0</b> pada tu (crveno) i broji se greška.', a: () => demoDropWrongAt(MW * 0.22, MH * 0.30), at: 'map' },
+  { l: 'Nova greška', t: 'Spuštam <b>0</b> na drugo pogrešno mesto. Posle 10 pokušaja mesto se samo otkriva.', a: () => demoDropWrongAt(MW * 0.33, MH * 0.58), at: 'map' },
+  { l: 'Tačno', t: 'Sad <b>0</b> ide na tačno mesto — pojam se iscrta na karti i otvaraju se <b>tri pitanja</b>.', a: demoDropCorrect, at: 'map' },
   { l: 'Pitanje 1', t: 'Prvo pitanje odgovaram tačno.', a: () => demoAnswerQuestion(0, true), at: 'panel' },
   { l: 'Pitanje 2', t: 'Drugo pitanje namerno pogrešim — pitanje se <b>zaključa</b>: pogrešan odgovor pocrveni, a tačni se označe zeleno. Ispravka nije moguća; broji se greška.', a: () => demoAnswerQuestion(1, false), at: 'panel' },
   { l: 'Pitanje 3', t: 'Treće pitanje odgovaram tačno. Sva tri su odgovorena — otključava se <b>bonus</b>.', a: () => demoAnswerQuestion(2, true), at: 'panel' },
-  { l: 'Bonus', t: 'Za bonus treba pregledati <b>sve izvore</b> iz kojih je nastao opis. Odgovaram tačno.', a: demoBonus, at: 'panel' },
+  { l: 'Bonus', t: 'Za bonus treba istražiti <b>izvore</b> navedene na dnu fioke. Odgovaram tačno.', a: demoBonus, at: 'panel' },
   // --- alati posle kviza ---
-  { l: 'Rezultati', t: 'U testu kartica <b>Rezultati</b> pokazuje, za svaki pojam, lociranje, greške i odgovore na pitanja. Po završetku tu je i dugme <b>Preuzmi rezultate (CSV)</b>.', a: null, at: 'analysis' },
+  { l: 'Rezultati', t: 'Kartica <b>Rezultati</b> pokazuje, za svaki pojam, lociranje, greške i odgovore na pitanja. Po završetku tu je i dugme <b>Preuzmi rezultate (CSV)</b>.', a: null, at: 'analysis' },
   { l: 'Ispočetka', t: 'U meniju <b>⋯</b> je <b>Počni ispočetka</b> — briše sve i kreće iz početka.', a: null, at: 'reset' },
-  { l: 'Kraj', t: 'To je ceo tok — podešavanja, učenje, test, bonus i analiza. ' + DEMO_NAME + ' sada nestaje sa spiska. Srećno!', a: null, at: 'mode' },
+  { l: 'Kraj', t: 'To je ceo tok — podešavanja, karta, pitanja, bonus i rezultati. ' + DEMO_NAME + ' sada nestaje sa spiska. Srećno!', a: null, at: 'map' },
 ];
 
 function demoPositionBubble(at) {
   // The bubble has a fixed size/position via CSS (bottom-left, over the legend),
   // so the "Dalje" button stays in the exact same spot on every step.
   // Here we only move the animated pointer to the relevant control.
-  // Borders, question count, Opis and reset live in the ⋯ menu: open it for those steps.
-  HubShell.setMenu(document.getElementById('barMenu'), ['borders', 'modesel', 'desc', 'reset'].includes(at));
-  if (at === 'mode') {
-    demoCursorToEl(modeTest);
-  } else if (at === 'panel') {
+  // Borders, question count and reset live in the ⋯ menu: open it for those steps.
+  HubShell.setMenu(document.getElementById('barMenu'), ['borders', 'modesel', 'reset'].includes(at));
+  if (at === 'panel') {
     const visible = [...panelBody.querySelectorAll('.q-proveri')]
       .find(b => b.offsetParent !== null);
     if (visible) demoCursorToEl(visible);
@@ -1959,8 +1818,6 @@ function demoPositionBubble(at) {
     demoCursorToEl(document.getElementById('zin'));
   } else if (at === 'full') {
     demoCursorToEl(document.getElementById('zfull'));
-  } else if (at === 'desc') {
-    demoCursorToEl(descBtn);
   } else if (at === 'reset') {
     demoCursorToEl(resetBtn);
   } else if (at === 'analysis') {
@@ -2007,8 +1864,7 @@ function demoResetTerm() {
 function startDemo() {
   if (demoDone || document.body.classList.contains('demo-running')) return;
   document.body.classList.add('demo-running');
-  // make sure we start clean, in learn mode, with the demo term unplaced
-  if (isTestMode()) setTestMode(false, {});
+  // make sure we start with the demo term unplaced
   demoResetTerm();
   apply();
   recountCorrectMiss();
@@ -2030,8 +1886,9 @@ function endDemo() {
   if (demoBubbleEl) { demoBubbleEl.remove(); demoBubbleEl = null; }
   document.body.classList.remove('demo-running');
   demoDone = true;
-  // reset board to a clean learn-mode quiz, then permanently hide the demo term
-  if (isTestMode()) setTestMode(false, {}); else { applyAnswers({}); recountCorrectMiss(); apply(); }
+  // reset the board to a clean quiz, then permanently hide the demo term
+  if (!tabResults.hidden) showMainTab('map');
+  applyAnswers({}); recountCorrectMiss(); recountBonus(); apply();
   bordersOn = true; bordersLocked = false; updateBordersUI();   // back to default after the demo
   closePanel();
   hideDemoTerm();
@@ -2170,7 +2027,7 @@ async function runAnalysis() {
 function maybeAutoAnalyze() {
   if (MOBILE()) return;   // mobile analysis is phase 2
   if (!TEACHER) return;     // the API-key analysis is a teacher tool (?nastavnik)
-  if (!isTestMode() || analysisDone || analysisRunning) return;
+  if (analysisDone || analysisRunning) return;
   const f = buildAnalysisData().faza;
   const complete = f.lokUkupno > 0 && f.lokPostavljeno === f.lokUkupno &&
                    f.pitUkupno > 0 && (f.pitTacno + f.pitPogresno) === f.pitUkupno;
@@ -2197,7 +2054,7 @@ analysisKeyClear.addEventListener('click', () => {
   analysisKey.value = '';
 });
 
-// --- main tabs (Test): Karta · Rezultati ---
+// --- main tabs: Karta · Rezultati ---
 const RES_LBL = __RES_LBL__;
 const TEACHER = /(^|[?&#])nastavnik\b/.test(window.location.search + '#' + window.location.hash.slice(1));
 document.body.classList.toggle('teacher', TEACHER);
@@ -2256,11 +2113,9 @@ let introPrev = null;   // what the drawer showed before the intro, restored whe
 function showDescModal() {
   if (!panelBody.querySelector('.intro')) {
     introPrev = { open: layoutEl.classList.contains('panel-open'), title: panelTitle.textContent,
-                  body: panelBody.innerHTML, foot: panelFoot.innerHTML, footShown: panelFoot.style.display,
-                  vrsta: panelVrsta.style.display };
+                  body: panelBody.innerHTML, foot: panelFoot.innerHTML, footShown: panelFoot.style.display };
   }
   panelTitle.textContent = INTRO_TITLE;
-  panelVrsta.style.display = 'none';
   panelBody.innerHTML = document.getElementById('introTpl').innerHTML;
   panelFoot.style.display = 'none';
   document.body.classList.add('m-intro');
@@ -2274,7 +2129,6 @@ function hideDescModal() {
     document.body.classList.remove('m-intro');
     panelTitle.textContent = prev.title; panelBody.innerHTML = prev.body;
     panelFoot.innerHTML = prev.foot; panelFoot.style.display = prev.footShown;
-    panelVrsta.style.display = prev.vrsta;
   } else {
     closePanel();
   }
@@ -2291,14 +2145,13 @@ const mobileMenuBtn = document.getElementById('mobileMenuBtn');
 const mobileMenu = document.getElementById('mobileMenu');
 const mPotvrdi = document.getElementById('mPotvrdi');
 const mNext = document.getElementById('mNext');
-const mobileHintEl = document.getElementById('mobileHint');
 const mobileModeSel = document.getElementById('mobileMode');
 let mobileHeld = null;     // canonical id of the term "in hand"
 let mProvisional = null;   // { baseX, baseY, lon, lat }
-const M_CONFIRM_TXT = __M_CONFIRM_TXT__, M_NEXT_DESC = __M_NEXT_DESC__, M_NEXT_Q = __M_NEXT_Q__;
+const M_CONFIRM_TXT = __M_CONFIRM_TXT__, M_NEXT_Q = __M_NEXT_Q__;
 let mAwaitNext = false;    // placed correctly → button becomes "Dalje" (don't jump to result yet)
 let mAttemptId = null;     // term taken from the list; its result is committed only after
-                          // the full cycle (place → read description → "Sledeći pojam").
+                          // the full cycle (place → answer the questions → "Sledeći pojam").
                           // Leaving via the back arrow before that reverts it entirely.
 
 // Undo any drawn geometry / reveal-area for a single term.
@@ -2308,7 +2161,7 @@ function hideGeometry(canonId) {
 }
 
 // Fully revert a term to its pristine (untouched) state — used when the student
-// goes back to the list without finishing the read-description cycle, so neither
+// goes back to the list without finishing the answer cycle, so neither
 // a correct result, a placement, nor accumulated mistakes are committed.
 function mAbandonAttempt(id) {
   const inp = inputsById.get(id);
@@ -2333,25 +2186,9 @@ function mAbandonAttempt(id) {
   saveState();
 }
 
-function mShowHint(canonId) {
-  const t = ALL_TERMS.find(x => x.id === canonId);
-  const hints = (t && t.desc && t.desc.hints) ? t.desc.hints : [];
-  const inp = inputsById.get(canonId);
-  const miss = inp ? (parseInt(inp.dataset.locmiss, 10) || 0) : 0;
-  const shown = hints.slice(0, Math.min(miss, hints.length));
-  if (!shown.length) { mHideHint(); return; }
-  mobileHintEl.innerHTML = '<button class="m-hint-min" title="Smanji" aria-label="Smanji">&#9662;</button>' +
-    '<h4>' + PANEL_HINT_HEADING + '</h4><ol>' +
-    shown.map(h => '<li>' + h + '</li>').join('') + '</ol>';
-  document.body.classList.add('m-hint-on');
-  document.body.classList.remove('m-hint-min');   // a fresh hint pops the sheet back open
-}
-function mHideHint() { document.body.classList.remove('m-hint-on', 'm-hint-min'); }
-
 function mGoto(screen) {
   document.body.classList.remove('m-list', 'm-map', 'm-result');
   document.body.classList.add('m-' + screen);
-  mHideHint();
   if (screen !== 'map') { mProvisional = null; mAwaitNext = false; mPotvrdi.disabled = true; mPotvrdi.textContent = M_CONFIRM_TXT; mTermLabel.textContent = ''; document.body.classList.remove('m-unplaced'); }
   else { fit(); }   // map just became visible — measure it and fit the whole map
   if (screen === 'result') mUpdateNextState();
@@ -2376,18 +2213,15 @@ function mTapPlace(clientX, clientY) {
   inp.value = inp.dataset.correct;
   apply();
   mPotvrdi.disabled = false;
-  mHideHint();
 }
 
-// In Test mode the student returns to the list only after every question on the
-// result screen is answered; in Learn mode "Sledeći pojam" is always available.
+// The student returns to the list only after every question on the result screen is answered.
 function mAllAnswered(id) {
   const p = getQP(id);
   return p.solved.length > 0 && p.solved.every((s, i) => s || p.wrong[i]);
 }
 function mUpdateNextState() {
   if (!MOBILE()) return;
-  if (!isTestMode()) { mNext.disabled = false; return; }
   const q = panelBody.querySelector('.quiz');
   const id = q ? parseInt(q.dataset.canon, 10) : null;
   mNext.disabled = !(id != null && mAllAnswered(id));
@@ -2408,11 +2242,11 @@ function mConfirm() {
     document.body.classList.remove('m-unplaced');   // placed → back-to-list no longer offered
     if (inputsById.get(id).classList.contains('correct')) {
       // Correct (or revealed after 10 tries): stay on the map; the Potvrdi button
-      // becomes "Dalje na opis/pitanja" — the user reviews the map, then continues.
+      // becomes "Dalje na pitanja" — the user reviews the map, then continues.
       mobileHeld = null;
       mAwaitNext = true;
       mPotvrdi.disabled = false;
-      mPotvrdi.textContent = isTestMode() ? M_NEXT_Q : M_NEXT_DESC;
+      mPotvrdi.textContent = M_NEXT_Q;
     } else {
       mPotvrdi.disabled = true;   // wrong → re-tap the map to try again
     }
@@ -2423,7 +2257,7 @@ function mBack() {
   // Leaving the map before the cycle is complete = abandon: revert the whole
   // attempt (correct/wrong/misses/geometry) so the counter never keeps a result
   // for a term the student didn't finish. A committed correct answer is reached
-  // only through "Dalje" → description, where mAttemptId was already cleared.
+  // only through "Dalje" → questions, where mAttemptId was already cleared.
   if (document.body.classList.contains('m-map') && mAttemptId != null) {
     mAbandonAttempt(mAttemptId);
   }
@@ -2467,8 +2301,6 @@ mPotvrdi.addEventListener('click', () => {
 });
 mNext.addEventListener('click', () => mGoto('list'));
 mobileBack.addEventListener('click', mBack);
-mobileHintEl.addEventListener('click', e => { if (e.target.closest('.m-hint-min')) document.body.classList.add('m-hint-min'); });
-document.getElementById('hintRestore').addEventListener('click', () => document.body.classList.remove('m-hint-min'));
 mobileMenuBtn.addEventListener('click', e => { e.stopPropagation(); mobileMenu.classList.toggle('open'); });
 document.addEventListener('click', e => { if (!mobileMenu.contains(e.target) && e.target !== mobileMenuBtn) mCloseMenu(); });
 document.getElementById('mMenuOpis').addEventListener('click', () => { mCloseMenu(); showDescModal(); });
@@ -2490,7 +2322,7 @@ function applyMobileMode() {
     if (!document.body.classList.contains('m-map') && !document.body.classList.contains('m-result'))
       document.body.classList.add('m-list');
   } else {
-    document.body.classList.remove('m-list', 'm-map', 'm-result', 'm-hint-on');
+    document.body.classList.remove('m-list', 'm-map', 'm-result');
   }
 }
 
@@ -2525,7 +2357,9 @@ bordersBtn.addEventListener('click', toggleBorders);
 mMenuBorders.addEventListener('click', () => { toggleBorders(); mCloseMenu(); });
 
 // Restore state if present
-const saved = loadState();
+let saved = loadState();
+// A session saved in the former learn mode has placements without questions: start it over.
+if (saved && saved.testMode === false) { demoDone = !!saved.demoDone; saved = null; }
 if (saved) {
   bordersOn = saved.borders !== false;
   const demoKey = DEMO_TERM ? String(DEMO_TERM.id) : null;
@@ -2541,7 +2375,6 @@ if (saved) {
   setMode(saved.mode || 'all', { restoreIds: saved.visible, restoreMapping });
   applyAnswers(saved.answers || {});
   recountCorrectMiss();
-  if (saved.testMode) setTestMode(true, { restore: true });
   if (saved.demoDone) { demoDone = true; }
   resumeBanner.classList.add('show');
 } else {
@@ -2568,7 +2401,7 @@ fit();
 
 
 # ---------------------------------------------------------------------------
-# Knowledge base (shared/znanje) — side-panel descriptions
+# Knowledge base (shared/znanje) — kind, sources and questions of each term
 # ---------------------------------------------------------------------------
 
 import html as _html
@@ -2585,54 +2418,6 @@ def _find_znanje_dir(spec):
     return None
 
 
-def _md_inline(text):
-    """Minimal inline Markdown → HTML: escape, then **bold**, *italic*, strip [[wikilinks]]."""
-    text = _re.sub(r"\[\[([^\]]+)\]\]", r"\1", text)          # [[slug]] → slug
-    text = _html.escape(text)
-    text = _re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", text)
-    text = _re.sub(r"(?<!\*)\*(?!\*)(.+?)(?<!\*)\*(?!\*)", r"<em>\1</em>", text)
-    return text
-
-
-def _md_blocks_to_html(body):
-    """Convert a small Markdown fragment (paragraphs + '- ' bullet lists) to HTML."""
-    out, buf_list = [], []
-
-    def flush_list():
-        if buf_list:
-            out.append("<ul>" + "".join(f"<li>{_md_inline(x)}</li>" for x in buf_list) + "</ul>")
-            buf_list.clear()
-
-    para = []
-
-    def flush_para():
-        if para:
-            out.append("<p>" + _md_inline(" ".join(para)) + "</p>")
-            para.clear()
-
-    for raw in body.splitlines():
-        line = raw.rstrip()
-        if line.startswith("- "):
-            flush_para()
-            buf_list.append(line[2:].strip())
-        elif not line.strip():
-            flush_para(); flush_list()
-        else:
-            flush_list()
-            para.append(line.strip())
-    flush_para(); flush_list()
-    return "".join(out)
-
-
-def _extract_section(md_body, heading):
-    """Return the text under a '## {heading}' up to the next '## ' (or end)."""
-    m = _re.search(
-        r"^##\s+" + _re.escape(heading) + r"\s*$(.*?)(?=^##\s|\Z)",
-        md_body, _re.MULTILINE | _re.DOTALL,
-    )
-    return m.group(1).strip() if m else ""
-
-
 def _parse_frontmatter(text):
     """Split a Markdown file into (frontmatter_dict, body)."""
     if text.startswith("---"):
@@ -2646,11 +2431,10 @@ def _parse_frontmatter(text):
     return {}, text
 
 
-def _term_descriptions(spec):
-    """For each term with a `slug`, load shared/znanje/{slug}/index.md and build a
-    panel HTML snippet (Sažetak + Ključne činjenice) + vrsta + source attributions.
-    Returns {term_id: {"vrsta": str|None, "html": str, "sources": [{naziv,url}]}}.
-    Terms without a knowledge folder are omitted (client shows a placeholder)."""
+def _term_sources(spec):
+    """For each term with a `slug`, read its kind and source attributions from
+    shared/znanje/{slug}/index.md. Returns {term_id: {"vrsta": str|None, "sources": [{naziv,url}]}}.
+    Terms without a knowledge folder are omitted."""
     znanje = _find_znanje_dir(spec)
     result = {}
     if not znanje:
@@ -2662,23 +2446,7 @@ def _term_descriptions(spec):
         idx = znanje / slug / "index.md"
         if not idx.is_file():
             continue
-        fm, body = _parse_frontmatter(idx.read_text(encoding="utf-8"))
-        sazetak = _extract_section(body, "Sažetak")
-        cinjenice = _extract_section(body, "Ključne činjenice")
-        # Progressive hints (ordered, subtle → concrete); revealed one per wrong attempt.
-        hints = [
-            _md_inline(ln.strip()[2:].strip())
-            for ln in _extract_section(body, "Hintovi").splitlines()
-            if ln.strip().startswith("- ")
-        ]
-        html_parts = []
-        if sazetak:
-            html_parts.append(_md_blocks_to_html(sazetak))
-        if cinjenice:
-            html_parts.append('<h4>Ključne činjenice</h4>')
-            html_parts.append(_md_blocks_to_html(cinjenice))
-        if not html_parts:
-            continue
+        fm, _ = _parse_frontmatter(idx.read_text(encoding="utf-8"))
         # Source attributions from referenced izvori/*.md frontmatter
         sources = []
         for rel in (fm.get("izvori") or []):
@@ -2689,18 +2457,16 @@ def _term_descriptions(spec):
                     sources.append({"naziv": sfm["izvor"], "url": sfm.get("url", "")})
         result[t["id"]] = {
             "vrsta": fm.get("vrsta"),
-            "html": "".join(html_parts),
             "sources": sources,
-            "hints": hints,
         }
     return result
 
 
 def _term_questions(spec):
-    """For each term with a `slug`, load shared/znanje/{slug}/pitanja.yaml (test mode).
+    """For each term with a `slug`, load shared/znanje/{slug}/pitanja.yaml.
     Returns {term_id: {"questions": [...], "bonus": {...}|None}} where each question is
     {"tezina", "pitanje", "options": [{"t": text, "c": is_correct}]}. Terms without a
-    pitanja.yaml are omitted (test mode shows nothing for them)."""
+    pitanja.yaml are omitted (no questions for them)."""
     znanje = _find_znanje_dir(spec)
     result = {}
     if not znanje:
@@ -2841,7 +2607,7 @@ def render_html(spec, output_path, map_width_px=1160.0):
     #   label_at           — canonical center, fallback for drop check
     #   geometry.polyline  — used by accept.buffer_deg
     #   accept             — per-term drop acceptance criteria (any matching = correct)
-    descriptions = _term_descriptions(spec)
+    sources = _term_sources(spec)
     questions = _term_questions(spec)
     terms_json = _json.dumps(
         [
@@ -2853,9 +2619,9 @@ def render_html(spec, output_path, map_width_px=1160.0):
                 "accept": t.get("accept"),
                 # Demo term — not counted; clicking its legend item runs the demo
                 "demo": bool(t.get("demo", False)),
-                # Learn-mode side-panel content (None → client placeholder)
-                "desc": descriptions.get(t["id"]),
-                # Test-mode questions (None → no test content for this term)
+                # Kind (results table) and sources (listed under the bonus question)
+                "desc": sources.get(t["id"]),
+                # Questions (None → none for this term)
                 "quiz": questions.get(t["id"]),
             }
             for t in spec["terms"]
@@ -2934,16 +2700,8 @@ def render_html(spec, output_path, map_width_px=1160.0):
         "__BTN_DESC__": _html.escape(ui["btn_desc"]),
         "__BTN_DESC_OK__": _html.escape(ui["btn_desc_ok"]),
         "__PANEL_CLOSE__": _html.escape(ui["panel_close"], quote=True),
-        "__PANEL_PLACEHOLDER__": _json.dumps(ui["panel_placeholder"]),
         "__PANEL_IDLE__": _json.dumps(ui["panel_idle"]),
         "__PANEL_SOURCE_LBL__": _json.dumps(ui["panel_source_label"]),
-        "__PANEL_HINT_HEADING__": _json.dumps(ui["panel_hint_heading"]),
-        "__PANEL_HINT_PROMPT__": _json.dumps(ui["panel_hint_prompt"]),
-        "__PANEL_HINTS_DONE__": _json.dumps(ui["panel_hints_done"]),
-        "__PANEL_NO_HINT__": _json.dumps(ui["panel_no_hint"]),
-        "__MODE_SWITCH_LABEL__": _html.escape(ui["mode_switch_label"]),
-        "__MODE_LEARN__": _html.escape(ui["mode_learn"]),
-        "__MODE_TEST__": _html.escape(ui["mode_test"]),
         "__LBL_BONUS__": _html.escape(ui["stat_bonus"]),
         "__BTN_PROVERI__": _json.dumps(ui["btn_proveri"]),
         "__Q_CORRECT__": _json.dumps(ui["q_correct"]),
@@ -2968,7 +2726,6 @@ def render_html(spec, output_path, map_width_px=1160.0):
         "__M_CONFIRM__": _html.escape(ui["m_confirm"]),
         "__M_NEXT__": _html.escape(ui["m_next"]),
         "__M_CONFIRM_TXT__": _json.dumps(ui["m_confirm"]),
-        "__M_NEXT_DESC__": _json.dumps(ui["m_next_desc"]),
         "__M_NEXT_Q__": _json.dumps(ui["m_next_q"]),
     }
     html = _HTML_TPL

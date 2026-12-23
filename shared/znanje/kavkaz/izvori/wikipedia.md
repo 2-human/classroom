@@ -4,7 +4,7 @@ izvor: "Wikipedija (srpski)"
 url: https://sr.wikipedia.org/wiki/Кавкаске_планине
 datum_pristupa: 2026-06-04
 licenca: CC BY-SA 4.0
-napomena: "Parafraza + faktografija u sopstvenim rečima. Nije doslovan prepis. Glavni geografski članak (Kavkaske planine); odrednica „Кавказ" je višeznačna."
+napomena: "Parafraza + faktografija u sopstvenim rečima. Nije doslovan prepis. Glavni geografski članak (Kavkaske planine); odrednica „Кавказ” je višeznačna."
 ---
 
 # Kavkaske planine — Wikipedija (sr)

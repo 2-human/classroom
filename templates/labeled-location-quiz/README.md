@@ -22,7 +22,7 @@ Prva instanca ovog šablona: `tools/geografija/evropa-kviz/`.
    - `map.geo_data` — relativna putanja do GeoJSON sa granicama država (za geografske kvizove obično `../../../shared/data/countries.geojson`)
    - `ui` — svi vidljivi tekstovi na lokalu (lako je posrbiti ili prevesti)
    - `terms` — niz pojmova, svaki sa `id`, `name`, `label_at: [lon, lat]`; opciono `geometry` (planinski venac, reka)
-   - za države: `country: TUR` (oznaka ADM0_A3 iz GeoJSON-a, ili spisak oznaka) — prihvata se svako mesto unutar granica i država se oboji; `capital: {name, at: [lon, lat], natpis: desno|levo|gore|dole}` — glavni grad na karti (u Testu tek posle prvog pitanja, zato prvo pitanje treba da bude o njemu); `pdf_label_at` — pomeren krug za male države. Primer: `tools/geografija/jugozapadna-i-juzna-azija-kviz/`
+   - za države: `country: TUR` (oznaka ADM0_A3 iz GeoJSON-a, ili spisak oznaka) — prihvata se svako mesto unutar granica i država se oboji; `capital: {name, at: [lon, lat], natpis: desno|levo|gore|dole}` — glavni grad na karti (vidi se tek posle prvog pitanja, zato prvo pitanje treba da bude o njemu); `pdf_label_at` — pomeren krug za male države. Primer: `tools/geografija/jugozapadna-i-juzna-azija-kviz/`
    - `map.islets` — ostrvca koja se u podacima karte ne vide
 
 3. Rebuild:
@@ -57,7 +57,7 @@ Render logika u `classroom/shared/python/labeled_location_quiz.py` produkuje HTM
 - **localStorage persistencija** — učenik može slučajno da osveži stranicu; svi odgovori i greške se sačuvaju i vrate sa žutim banerom "Nastavak prethodne sesije". Dugme "Počni ispočetka" briše sačuvano stanje.
 - **Hub raspored** — zajednička školjka `shared/python/hub_shell.py` (tri panela: spisak pojmova · karta · fioka sa opisom/pitanjima, meni ⋯, putanja do kataloga). Na telefonu ista tri panela postaju tri ekrana (spisak → karta → rezultat).
 - **Mod selektor** — meni ⋯ ima "Pitanja: Sve (N) / 20 nasumičnih / 10 nasumičnih / 5 nasumičnih". Default je "Sve". Promena moda nasumično bira podskup termina (algoritam: Fisher-Yates). Opcije sa N >= ukupnog broja termina se sakrivaju (npr. ako kviz ima 8 termina, opcija "10 nasumičnih" se ne prikazuje).
-- **Rezultati + AI analiza** — u Test modu kartica "Rezultati" sa tabelom po pojmu; AI analiza samo uz `?nastavnik` u adresi.
+- **Rezultati + AI analiza** — kartica "Rezultati" sa tabelom po pojmu; AI analiza samo uz `?nastavnik` u adresi.
 - **CSV export** — dugme "Preuzmi rezultate (CSV)" se pojavi po završetku (kartica "Rezultati"); CSV format: `id, name, correct, miss_count`.
 - **@media print** — Ctrl+P daje čistu print verziju direktno iz browser-a (bez kontrola, bez zoom-a, bez bojica). PDF generator ostaje opcionalan ako je potreban formalniji output.
 - **Lokalizovani stringovi** — sav vidljiv tekst je u `spec.yaml.ui` sekciji. Za drugi jezik samo prepravi ui ključeve.

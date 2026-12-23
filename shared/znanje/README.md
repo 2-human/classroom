@@ -54,22 +54,19 @@ azurirano: 2026-06-04
 ### `## Hintovi` — progresivni hintovi za kviz
 
 Uređena lista (bullet `- `) hintova koji pomažu učeniku da **sam zaključi** gde je pojam,
-**redom od najsuptilnijeg ka najkonkretnijem**. Kviz ih otkriva jedan po jedan: sa svakom
-greškom izlazi sledeći hint u side-panelu. Pravila pisanja:
+**redom od najsuptilnijeg ka najkonkretnijem**. Kviz ih trenutno **ne prikazuje** (mod Učenje, koji
+ih je otkrivao, izbačen je 23. 12. 2026), pa za nove pojmove nisu obavezni. Pravila pisanja:
 
 - Prvi hint **ne sme** da bude očigledan ni da imenuje odgovor — navodi na razmišljanje
   (oblik, tip, odnos prema susedima), ne na lokaciju direktno.
 - Svaki sledeći je konkretniji; poslednji sme da bude jasno lociran, ali i dalje ne imenuje
   sam pojam.
-- Posle poslednjeg hinta, sledeća greška u kvizu otkriva **ceo opis** (faktički odgovor).
-- 2–4 hinta je obično dovoljno. Pojam bez `## Hintovi` sekcije = kviz ćuti na grešku
-  (nema generičkih hintova).
-- `vrsta`, izvori i pun opis se **ne** prikazuju dok je nerešeno — samo hintovi.
+- 2–4 hinta je obično dovoljno.
 
-## `pitanja.yaml` — test-pitanja (test mod kviza)
+## `pitanja.yaml` — pitanja za kviz
 
-Opciono, uz `index.md`. Kviz ima dva moda: **Učenje** (hintovi + opisi iz `index.md`) i
-**Test** (bez hintova/opisa; po tačnom lociranju pojma izlaze pitanja iz ovog fajla).
+Opciono, uz `index.md`. Po tačnom lociranju pojma na karti izlaze pitanja iz ovog fajla;
+kad se otključa bonus, na dnu fioke se navode izvori iz `index.md`.
 
 ```yaml
 # shared/znanje/{slug}/pitanja.yaml
@@ -90,10 +87,10 @@ bonus:                            # otključava se kad se sva 3 reše
   odgovori: [ {tekst, tacan} × 4 ]
 ```
 
-**Bodovanje u test modu** (sprovodi kviz, ne ovaj fajl):
+**Bodovanje** (sprovodi kviz, ne ovaj fajl):
 - Pogrešno lociranje pojma na karti = +1 greška.
 - Po pitanju: dugme „Proveri"; ako izbor **nije tačno jednak** skupu tačnih odgovora
-  (promašen tačan ili obeležen netačan) = **+1 greška**, pa pokušaj ponovo dok ne pogodiš.
+  (promašen tačan ili obeležen netačan) = **+1 greška** i pitanje se zaključava sa označenim tačnim odgovorima.
 - Bonus ima **odvojen skor**; pogrešan bonus se **ne** broji kao greška.
 
 Pitanja moraju biti **odgovorljiva iz materijala koji je u bazi** (`index.md` + `izvori/`).
